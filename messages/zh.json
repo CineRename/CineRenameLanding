@@ -11,18 +11,20 @@
     "faq": "常见问题",
     "downloadBeta": "免费下载",
     "alternatives": "替代方案",
-    "guides": "指南"
+    "guides": "指南",
+    "namingTool": "命名工具"
   },
   "hero": {
     "badge": "电影与电视剧自动批量重命名工具",
-    "title": "自动重命名电影与剧集，告别逐个手动修改。",
-    "titleLine1": "自动重命名电影与剧集，",
-    "titleLine2": "告别逐个手动修改。",
+    "title": "电影、电视剧与动漫自动重命名工具，专为 Plex、Jellyfin 与 Emby 打造",
+    "titleLine1": "电影、电视剧与动漫自动重命名工具",
+    "titleLine2": "专为 Plex、Jellyfin 与 Emby 打造",
     "subtitle": "拖入一个文件夹,获得整洁的媒体库。",
     "description": "CineRename 自动识别您的电影、电视剧和动漫，智能匹配官方标准名称，下载字幕并整理视频文件夹，完美契合 Plex、Jellyfin 与 Emby。",
     "cta": {
       "main": "免费下载 CineRename",
-      "secondary": "观看演示"
+      "secondary": "观看演示",
+      "namingTool": "在线测试命名工具"
     },
     "tagline": "拖入。释放。媒体库就绪。",
     "subTagline": "Plex、Jellyfin 和 Emby 可以获得它们期望的命名结构。",
@@ -705,6 +707,42 @@
     "vsRenameflow": {
       "title": "CineRename vs RenameFlow：原生桌面与 NAS 对比浏览器方案 (2026)",
       "description": "全面对比 CineRename 与 RenameFlow：原生 Rust 桌面与 Unraid/Docker 后台监控文件夹、内置字幕与重复检测，30 欧元终身授权（支持 20 台设备）对比 69 欧元网页方案。"
+    },
+    "namingTool": {
+      "title": "免费 Plex 与 Jellyfin 影片命名生成器 | CineRename",
+      "description": "在浏览器中免费在线测试与生成符合 Plex、Jellyfin、Emby、Kodi 与 Infuse 规范的电影、剧集、动漫及外挂字幕文件路径，100% 本地处理零上传。"
+    },
+    "about": {
+      "title": "关于 CineRename — Rust 原生媒体重命名工具",
+      "description": "了解开发者 Simon Deroche 以及为何采用 Rust、Tauri v2 与 Svelte 5 打造这款专为 Plex 与 Jellyfin 媒体库设计的跨平台本地优先重命名软件。"
+    },
+    "security": {
+      "title": "安全与隐私 — 100% 本地处理零视频上传 | CineRename",
+      "description": "详细了解 CineRename 的零上传本地架构、在线元数据请求明细、SHA-256 与 Minisign 签名校验机制，以及基于 SQLite 日志的一键安全撤销保护。"
+    },
+    "vsGrandMediaStation": {
+      "title": "CineRename 对比 Grand Media Station (2026)",
+      "description": "深度对比 CineRename 与 Grand Media Station：原生 macOS 与 Docker/Unraid NAS 支持、€30 与 $149.99 终身授权价格差异、14 天退款保障及多语言体验。"
+    },
+    "guideFixMatches": {
+      "title": "修复 Plex 与 Jellyfin 影片刮削错配指南 | CineRename",
+      "description": "彻底解决 Plex 与 Jellyfin 电影无法识别、剧集错配、Season 00 特别篇与 S01E01-E02 合集文件刮削失败问题，掌握标准 ID 标签与 Plex Dance 技巧。"
+    },
+    "guideSubtitles": {
+      "title": "Plex 与 Jellyfin 外挂字幕命名规范指南 | CineRename",
+      "description": "学习如何规范命名 .srt 与 .ass 外挂字幕，正确使用 ISO 语言代码以及 .forced 与 .sdh 标签，让 Plex、Jellyfin 与 Kodi 自动精准加载对应字幕轨道。"
+    },
+    "guideKodiEmbyInfuse": {
+      "title": "Kodi、Emby 与 Infuse (Apple TV) 命名与 NFO 指南",
+      "description": "全面掌握 Kodi、Emby 及 Apple TV/macOS 端 Infuse 的电影目录结构、剧集季数命名、TVDB/TMDB ID 标签格式以及本地 .nfo 元数据文件规范。"
+    },
+    "guideDuplicates": {
+      "title": "安全查找并清理 Plex 与 Jellyfin 重复影片 | CineRename",
+      "description": "借助 MediaInfo 编码与 HDR 码率分析精准识别 1080p 与 4K 重复影片及剧集，可视化预览对比后再清理，安全释放 NAS 与本地硬盘存储空间。"
+    },
+    "guideCrossPlatform": {
+      "title": "Mac、Windows 与 Linux 批量重命名电影与剧集指南",
+      "description": "了解如何在 macOS Apple Silicon、Windows 11 与 Linux 上通过 Homebrew、Microsoft Store、Snap 或 AppImage 极速批量重命名 MKV 电影与剧集。"
     }
   },
   "footer": {
@@ -2673,6 +2711,20 @@
           "繁杂陈旧的 90 年代风格界面",
           "无字幕管理与重复文件检测功能"
         ]
+      },
+      "grandmediastation": {
+        "badge": "Windows / Linux 套件",
+        "description": "一款集重命名、转码与 Whisper AI 字幕生成于一体的 Windows/Linux 桌面套件，售价 $7.99/月或 $149.99 终身，暂不支持 macOS 与 Docker。",
+        "pros": [
+          "内置本地 GPU Whisper 字幕生成与视频转码",
+          "支持桌面端 Plex、Jellyfin 与 Tautulli 集成",
+          "提供 25 次重命名试用额度与撤销功能"
+        ],
+        "cons": [
+          "缺少 macOS 客户端及 Docker、Unraid、NAS 无头版本",
+          "定价较高（$7.99/月或 $149.99 终身）且不支持退款",
+          "仅支持英文界面，定位较重而非轻量专注重命名工具"
+        ]
       }
     },
     "verdict": {
@@ -2726,7 +2778,8 @@
       "allComparisons": "全部单项软件对比",
       "howToText": "准备好切换了吗？按照我们的分步指南，为 Plex 与 Jellyfin 规范重命名电影和剧集。",
       "howToLink": "阅读重命名指南",
-      "seeRenameflow": "查看与 RenameFlow 的对比"
+      "seeRenameflow": "查看与 RenameFlow 的对比",
+      "seeGms": "查看完整 CineRename 对比 Grand Media Station"
     }
   },
   "howToRenamePage": {
@@ -2845,6 +2898,36 @@
         "title": "Unraid 与 Docker 自动媒体库重命名：原子移动、硬链接与 CLI",
         "description": "通过官方 Unraid 模板或 Docker Compose 一键部署 CineRename，正确映射路径避免跨盘拷贝，开启定时监控并安全对接 Sonarr/Radarr。",
         "readTime": "9 分钟阅读"
+      },
+      "fixMatches": {
+        "category": "故障排查",
+        "title": "修复 Plex 与 Jellyfin 刮削错配与未识别剧集指南",
+        "description": "解决电影合并错误、剧集匹配错乱与特别篇丢失问题：掌握 TVDB/TMDB ID 标签、Season 00 特别篇、多集合并命名与 Plex Dance 刷新流程。",
+        "readTime": "9 分钟阅读"
+      },
+      "subtitles": {
+        "category": "字幕管理",
+        "title": "Plex 与 Jellyfin 外挂字幕命名规范 (.forced / .sdh)",
+        "description": "正确关联外挂 .srt 与 .ass 字幕文件，确保 Plex、Jellyfin 与 Kodi 自动识别中文、英文、强制字幕与听障字幕轨道。",
+        "readTime": "7 分钟阅读"
+      },
+      "kodiEmbyInfuse": {
+        "category": "媒体播放器",
+        "title": "Kodi、Emby 与 Infuse (Apple TV) 命名与 NFO 指南",
+        "description": "详解 Kodi、Emby 以及 Apple TV / macOS 端 Infuse 的精确目录规则、方括号 ID 标记与本地 .nfo 侧车文件结构。",
+        "readTime": "8 分钟阅读"
+      },
+      "duplicates": {
+        "category": "空间清理",
+        "title": "安全查找并清理 1080p 与 4K 重复电影与剧集",
+        "description": "通过聚合重复影片、对比码率与 HDR 规格并保留最佳画质版本，安全释放 NAS 与大容量硬盘上的宝贵存储空间。",
+        "readTime": "7 分钟阅读"
+      },
+      "crossPlatform": {
+        "category": "多平台系统",
+        "title": "Mac、Windows 与 Linux 批量重命名电影与剧集指南",
+        "description": "涵盖 macOS（Apple Silicon 与 Intel / Homebrew）、Windows 11 及 Linux 的零 Java 原生安装与批量整理工作流。",
+        "readTime": "8 分钟阅读"
       }
     },
     "cheatSheet": {
@@ -2868,6 +2951,12 @@
       "title": "厌倦了手动重命名杂乱的视频文件？",
       "subtitle": "CineRename 数秒内自动识别电影、剧集与动漫，规范目录命名，并自动下载匹配的外挂字幕。",
       "button": "免费下载 CineRename"
+    },
+    "toolBanner": {
+      "badge": "免费在线工具",
+      "title": "实时测试您的 Plex 与 Jellyfin 文件命名规范",
+      "subtitle": "粘贴杂乱的电影、剧集、动漫或字幕文件名，立即在浏览器中预览符合 Plex、Jellyfin、Emby、Kodi 或 Infuse 标准的目录结构 — 100% 本地运行，零上传。",
+      "button": "打开在线命名生成器"
     }
   },
   "guidePlexJellyfin": {
@@ -3314,15 +3403,15 @@
       "items": [
         {
           "q": "CineRename 是否也像 mnamer 一样支持 NAS 命令行定时任务？",
-          "answer": "完全支持。提供 preview、rename、organize、auto 与 schedule 等命令，并支持 --json 结构化输出。"
+          "a": "完全支持。提供 preview、rename、organize、auto 与 schedule 等命令，并支持 --json 结构化输出。"
         },
         {
           "q": "使用 CineRename 需要预先安装 Python 吗？",
-          "answer": "不需要。CineRename 采用 Rust 原生编译，不依赖任何第三方运行库。"
+          "a": "不需要。CineRename 采用 Rust 原生编译，不依赖任何第三方运行库。"
         },
         {
           "q": "如何在不改动文件的情况下先预览？",
-          "answer": "无论在图形界面还是通过 cinerename preview 命令，系统都会先生成完整方案预览；执行后亦可一键撤销。"
+          "a": "无论在图形界面还是通过 cinerename preview 命令，系统都会先生成完整方案预览；执行后亦可一键撤销。"
         }
       ]
     },
@@ -3431,18 +3520,657 @@
       "items": [
         {
           "q": "为什么整理媒体库更推荐原生桌面端而非网页端？",
-          "answer": "Rust 原生应用能不受浏览器内存和沙盒限制地处理上万个文件、执行跨目录原子移动与后台无人值守监控。"
+          "a": "Rust 原生应用能不受浏览器内存和沙盒限制地处理上万个文件、执行跨目录原子移动与后台无人值守监控。"
         },
         {
           "q": "CineRename 会把我的视频上传到云端吗？",
-          "answer": "绝不上传。所有媒体文件均 100% 在您本地设备上分析与重命名。"
+          "a": "绝不上传。所有媒体文件均 100% 在您本地设备上分析与重命名。"
         },
         {
           "q": "CineRename 终身版为什么更具性价比？",
-          "answer": "Pro 终身许可仅售 30 €（支持 20 台设备），同时也提供 1 €/月与 5 €/年灵活订阅方案。"
+          "a": "Pro 终身许可仅售 30 €（支持 20 台设备），同时也提供 1 €/月与 5 €/年灵活订阅方案。"
         }
       ]
     },
     "ctaButton": "免费试用 CineRename"
+  },
+  "namingTool": {
+    "eyebrow": "免费在线交互工具",
+    "title": "Plex 与 Jellyfin 命名规范生成器",
+    "subtitle": "在下方粘贴电影、电视剧、动漫或外挂字幕文件名，即刻预览符合 Plex、Jellyfin、Emby、Kodi 和 Infuse 标准的洁净目录路径。",
+    "homeLabel": "首页",
+    "toolsLabel": "指南",
+    "privacyNote": "100% 在您的浏览器本地执行 — 不会上传或保存任何文件名与媒体文件。",
+    "serverLabel": "目标媒体服务器",
+    "presetsLabel": "载入测试样例",
+    "presets": {
+      "mixed": "混合批次",
+      "movies": "4K 电影 + 剪辑版",
+      "tv": "剧集 + 多集 + 特别篇",
+      "anime": "动漫字幕组"
+    },
+    "inputLabel": "待整理的原始文件名（每行一个，最多 50 行）",
+    "inputPlaceholder": "粘贴文件名，例如 The.Matrix.1999.1080p.BluRay.x264-GROUP.mkv",
+    "clearLabel": "清空",
+    "options": {
+      "createFolders": "生成规范文件夹结构",
+      "includeMediaInfo": "保留 MediaInfo 规格标签",
+      "includeEdition": "保留版本标签 (Edition)",
+      "includeProviderId": "添加数据库 ID 标签"
+    },
+    "outputLabel": "规范路径预览",
+    "copyAll": "复制全部路径",
+    "copied": "已复制！",
+    "templateLabel": "对应的 CineRename 模板语法",
+    "movieTemplate": "电影模板",
+    "tvTemplate": "剧集模板",
+    "copyTemplate": "复制模板",
+    "compliantBadge": "符合刮削标准",
+    "filesProcessed": "个文件",
+    "kindLabels": {
+      "movie": "电影",
+      "episode": "剧集",
+      "anime": "动漫",
+      "subtitle": "字幕"
+    },
+    "cta": {
+      "title": "需要直接整理硬盘上 100 或 10,000 个真实文件？",
+      "subtitle": "免费下载 CineRename 桌面或 NAS 客户端，自动匹配 TheTVDB、TVmaze、AniList 与 Kitsu 元数据，读取真实 MediaInfo 编码，自动下载字幕并支持一键撤销。",
+      "button": "免费下载 CineRename",
+      "secondary": "阅读完整命名指南"
+    },
+    "referenceTitle": "Plex / Jellyfin / Emby / Kodi / Infuse 命名对比表",
+    "referenceSubtitle": "一图速查五大主流媒体服务器的电影与剧集目录结构及数据库 ID 写法。",
+    "referenceHeaders": {
+      "server": "媒体服务器",
+      "movie": "电影目录结构",
+      "tv": "剧集目录结构",
+      "idTag": "数据库 ID 标签"
+    },
+    "faqTitle": "常见问题",
+    "faq": [
+      {
+        "question": "这个在线命名测试工具会上传我的文件吗？",
+        "answer": "完全不会。您只需粘贴文件名文本，所有解析与格式化逻辑均在本地浏览器 JavaScript 中完成，不会向服务器传输任何数据。"
+      },
+      {
+        "question": "网页版工具与 CineRename 桌面客户端有什么区别？",
+        "answer": "网页版仅根据文件名文本进行规则预览。CineRename 桌面与 NAS/Docker 版会自动联网匹配 TheTVDB、TVmaze、AniList、Kitsu 与 OpenSubtitles，读取真实 MediaInfo 视频编码，执行原子移动并支持一键撤销。"
+      },
+      {
+        "question": "Plex、Jellyfin 和 Emby 的数据库 ID 标签写法有何不同？",
+        "answer": "Plex 使用花括号如 {tvdb-81189} 或 {tmdb-603}；Jellyfin 使用带连字符的方括号如 [tvdbid-81189]；Emby 则使用等号如 [tvdbid=81189]。"
+      },
+      {
+        "question": "是否支持多集合并文件与特别篇？",
+        "answer": "支持。类似 S04E01-E02 的多集文件会保留完整集数范围，Season 00 特别篇（S00E01）在 Plex 与 Jellyfin 模式下会自动归入 Specials 目录。"
+      },
+      {
+        "question": "能否处理 .zh.forced.srt 等外挂字幕文件？",
+        "answer": "可以。工具会自动保留语言代码（.zh、.en、.fr、.es）以及字幕标记（.forced、.sdh、.default），并精准附着到规范后的视频主文件名末尾。"
+      }
+    ]
+  },
+  "aboutPage": {
+    "eyebrow": "关于 CineRename",
+    "title": "为追求整洁媒体库的影迷与 NAS 玩家打造",
+    "subtitle": "CineRename 是一款独立开发的本地优先媒体重命名与整理工具，采用 Rust、Tauri v2 与 Svelte 5 构建，原生支持 Windows、macOS、Linux、NAS 与 Docker。",
+    "story": {
+      "title": "为什么开发 CineRename",
+      "p1": "个人电影、剧集与动漫收藏增长很快，杂乱的下载文件名常常导致 Plex、Jellyfin、Emby 和 Kodi 刮削错配。市面上的老牌工具要么依赖沉重的 Java 运行库且界面陈旧，要么仅限单一系统或浏览器标签页，要么定价高昂。",
+      "p2": "CineRename 致力于提供 Rust 原生速度、直观的 Studio 前后可视化对比预览、内置 OpenSubtitles 字幕匹配与重复文件清理，以及完整的 NAS/Docker 自动化能力 — 同时坚持 100% 本地处理与公平透明的授权模式。",
+      "founderRole": "创始人兼首席开发者"
+    },
+    "pillarsTitle": "工程设计理念",
+    "pillars": [
+      {
+        "title": "Rust 原生极速，告别 Java 臃肿",
+        "body": "核心使用 Rust 编写，界面基于轻量 Svelte 5 + Tauri v2。启动瞬时响应，扫描数 TB 大容量媒体库流畅稳定，并提供 x64 与 Apple Silicon 原生版本。"
+      },
+      {
+        "title": "100% 本地化与安全可逆",
+        "body": "您的视频文件永远不会离开本地电脑或 NAS。每次重命名先预览再执行，操作全程记录于本地 SQLite 日志并支持一键撤销。"
+      },
+      {
+        "title": "桌面 Studio + 无头 NAS 自动化",
+        "body": "在 Windows、macOS 和 Linux 使用可视化 Studio，或在 Synology/QNAP、Docker 与官方 Unraid 模板上运行同一套 Rust 引擎的 CLI 与监控文件夹。"
+      },
+      {
+        "title": "公开透明与社区共建",
+        "body": "公开发布 SHA-256 校验值、Minisign 自动更新签名校验、完整更新日志、Homebrew Tap、官方 Unraid 模板仓库，并通过 Discord 与 GitHub 提供直接支持。"
+      }
+    ],
+    "architecture": {
+      "title": "技术栈与分发渠道",
+      "subtitle": "每一层组件都围绕大容量磁盘可靠性与跨平台一致性精挑细选。",
+      "items": [
+        {
+          "label": "核心引擎",
+          "value": "Rust (cinerename-core)，支持跨卷原子移动、硬链接与中断恢复"
+        },
+        {
+          "label": "桌面界面",
+          "value": "Tauri v2 + Svelte 5（原生 Webview，无 Electron 或 JVM）"
+        },
+        {
+          "label": "元数据提供商",
+          "value": "TheTVDB、TVmaze、AniList、Kitsu 与 OpenSubtitles"
+        },
+        {
+          "label": "官方分发",
+          "value": "GitHub Releases、Microsoft Store、Snap Store、Homebrew Tap、Unraid 与 Docker"
+        }
+      ]
+    },
+    "cta": {
+      "title": "立即在您的媒体库上体验 CineRename",
+      "subtitle": "无需注册免费下载 — 仅在需要无限次批量重命名或后台监控自动化时升级 Pro。",
+      "download": "免费下载",
+      "security": "查看安全与隐私说明"
+    }
+  },
+  "securityPage": {
+    "eyebrow": "安全与隐私",
+    "title": "100% 本地文件处理，绝不上传任何视频。",
+    "subtitle": "公开透明地说明 CineRename 如何读写本地存储、在线查询会发送哪些最小数据，以及如何验证每个发布版本。",
+    "guarantees": [
+      {
+        "title": "绝不上传视频内容",
+        "body": "所有目录扫描、MediaInfo 编码解析、校验和计算、重复影片聚合以及磁盘重命名均完全在您的本机或 NAS 上通过 Rust 本地完成。"
+      },
+      {
+        "title": "SQLite 事务日志与一键撤销",
+        "body": "写入磁盘前提供完整的修改前后对比预览，所有操作写入本地 SQLite 日志，支持中断恢复与一键安全回滚。"
+      },
+      {
+        "title": "密码学签名验证更新",
+        "body": "应用内自动更新通过内置 Minisign 公钥严格验签，所有 GitHub Release 安装包均附带公开 SHA-256 校验文件。"
+      },
+      {
+        "title": "系统钥匙串安全存储凭据",
+        "body": "可选的 API 密钥、下载客户端令牌与许可证密钥均存放于操作系统原生安全钥匙串中，绝不明文保存。"
+      }
+    ],
+    "network": {
+      "title": "网络传输完全透明",
+      "subtitle": "以下列出了触发在线查询时通过 HTTPS 发送的全部信息，以及严格永不发送的内容。",
+      "headers": {
+        "target": "外部服务",
+        "sent": "使用时发送的数据",
+        "neverSent": "绝不发送的数据"
+      },
+      "rows": [
+        {
+          "target": "TheTVDB / TVmaze / AniList / Kitsu",
+          "sent": "解析出的片名、年份、季集编号与首选语言",
+          "neverSent": "视频文件内容、完整本地路径、个人文件或完整库清单"
+        },
+        {
+          "target": "OpenSubtitles",
+          "sent": "64 KB OpenSubtitles 影片指纹哈希、文件大小、片名与目标语言",
+          "neverSent": "视频流、音轨或磁盘上任何无关文件"
+        },
+        {
+          "target": "Lemon Squeezy（仅 Pro）",
+          "sent": "激活验证时的许可证密钥与设备标识",
+          "neverSent": "影片名称、目录结构或媒体库内容"
+        },
+        {
+          "target": "GitHub Releases（更新检查）",
+          "sent": "当前应用版本号、操作系统与 CPU 架构",
+          "neverSent": "任何个人隐私数据、路径或凭据"
+        }
+      ]
+    },
+    "verification": {
+      "title": "验证安装包与安全漏洞披露",
+      "body": "GitHub 上的每个正式版本都提供 SHA256SUMS 校验表与 Minisign (.sig) 签名文件。如果您在桌面端、无头服务端或官网发现任何安全问题，欢迎通过我们的安全通道负责任地反馈。"
+    },
+    "faqTitle": "安全与隐私常见问题",
+    "faq": [
+      {
+        "question": "CineRename 可以完全离线使用吗？",
+        "answer": "可以。本地模板重命名、MediaInfo 信息读取、校验和生成与核验、重复文件扫描及历史撤销均可离线运行；仅在联网查询在线元数据、下载字幕或检查更新时需要网络。"
+      },
+      {
+        "question": "为什么直接下载的 Windows 或 macOS 安装包会出现未签名提示？",
+        "answer": "GitHub 直接发布的安装包目前采用免费自签名方式，尚未购买付费 Apple Developer ID 或 EV 证书。如需商店签名包，可通过 Microsoft Store 或 Snap Store 安装，或核对 GitHub 发布的 SHA-256 校验值。"
+      },
+      {
+        "question": "我的数据库、日志和设置存放在哪里？",
+        "answer": "全部保存在操作系统的标准本地应用数据目录中（Windows 的 AppData、macOS 的 ~/Library/Application Support、Linux 的 ~/.local/share，或 Docker 挂载的 /config 卷）。"
+      }
+    ],
+    "cta": {
+      "title": "安心检验并体验 CineRename",
+      "subtitle": "从免费版开始，先预览每一次重命名结果，始终掌控您的全部媒体文件。",
+      "download": "下载 CineRename"
+    }
+  },
+  "comparisonGrandMediaStation": {
+    "eyebrow": "深度对比",
+    "title": "CineRename 对比 Grand Media Station",
+    "subtitle": "Grand Media Station 仅支持 Windows 与 Linux 桌面，售价 $7.99/月或 $149.99 终身且无 macOS 与 Docker 版本。CineRename 提供 Windows、macOS、Linux、Unraid 与 Docker 原生 Rust 支持，仅 €1/月或 €30 终身。",
+    "summary": {
+      "cards": [
+        {
+          "title": "原生支持 macOS、Unraid 与 Docker",
+          "description": "Grand Media Station 仅提供 Windows 与 Linux 桌面版。CineRename 原生覆盖 macOS（Apple Silicon 与 Intel + Homebrew）、Windows、Linux、NAS、Unraid 与 Docker。"
+        },
+        {
+          "title": "终身价便宜 5 倍（€30 vs $149.99）",
+          "description": "CineRename Pro 仅需 €1/月、€5/年或 €30 终身（最多 20 台设备）并享 14 天退款保障；Grand Media Station 为 $7.99/月或 $149.99 终身且不支持退款。"
+        },
+        {
+          "title": "专注动漫与可编程模板",
+          "description": "内置 AniList 与 Kitsu 匹配、动漫绝对集数转季数、MediaInfo 规格标签以及专为 Plex/Jellyfin 优化的 QuickJS 模板引擎。"
+        }
+      ]
+    },
+    "table": {
+      "caption": "CineRename 与 Grand Media Station 功能与定价对比",
+      "headers": {
+        "feature": "对比项",
+        "cineRename": "CineRename",
+        "competitor": "Grand Media Station"
+      },
+      "rows": [
+        {
+          "label": "支持平台",
+          "cineRename": "Windows、macOS（Apple Silicon 与 Intel）、Linux（AppImage/.deb/.rpm/Snap）、NAS x64/ARM64、Unraid 与 Docker。",
+          "competitor": "仅支持 Windows 10/11 与 Linux AppImage（无 macOS 版本，无 Docker/Unraid 容器）。",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "定价与退款政策",
+          "cineRename": "免费版 + Pro 仅 €1/月、€5/年或 €30 终身（20 台设备），提供 14 天无理由退款保障。",
+          "competitor": "配额试用 + $7.99/月（3 台设备）或 $149.99 终身，购买后不支持退款。",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "NAS 无头部署与 CLI",
+          "cineRename": "原生静态 NAS 二进制、官方 Unraid 模板、Docker 镜像、定时 CLI 与监控文件夹。",
+          "competitor": "仅提供桌面 GUI 客户端 — 无无头 Docker/NAS 服务端版本。",
+          "tone": "warning",
+          "highlight": true
+        },
+        {
+          "label": "动漫与字幕功能",
+          "cineRename": "TheTVDB、TVmaze、AniList、Kitsu（支持绝对集数）及 OpenSubtitles 哈希精准匹配。",
+          "competitor": "Plex/Jellyfin 元数据匹配，附加本地 GPU Whisper AI 字幕生成与转码功能。",
+          "tone": "good",
+          "highlight": false
+        },
+        {
+          "label": "界面语言支持",
+          "cineRename": "界面与文档全面支持简体中文、英文、法文与西班牙文。",
+          "competitor": "仅提供英文界面与英文文档。",
+          "tone": "warning",
+          "highlight": false
+        },
+        {
+          "label": "安全预览与撤销",
+          "cineRename": "可视化 Studio 前后对比、SQLite 操作日志、一键撤销与 SHA-256/SFV 校验。",
+          "competitor": "支持交互预览、撤销历史与备份记录。",
+          "tone": "good",
+          "highlight": false
+        }
+      ]
+    },
+    "choose": {
+      "cards": [
+        {
+          "title": "选择 CineRename 的理由：",
+          "items": [
+            "您需要原生 macOS（Apple Silicon 或 Intel）、Unraid、群晖/威联通 NAS 或 Docker 容器支持。",
+            "您希望以更合理的预算（€1/月、€5/年或 €30 终身覆盖 20 台设备）并享有 14 天退款保障。",
+            "您整理动漫库需要 AniList/Kitsu 与绝对集数支持，并偏爱完整的简体中文界面。",
+            "您想要一款极速专注的 Rust 原生重命名工具，而不想为转码功能支付近 $150。"
+          ]
+        },
+        {
+          "title": "Grand Media Station 可能更适合的场景：",
+          "items": [
+            "您仅使用 Windows 或 Linux 桌面端，且刚需内置本地 GPU Whisper 语音生成字幕。",
+            "您希望在同一款软件内同时完成视频转码与 Tautulli 集成。",
+            "您需要一次性 25 个文件的初始免费试用额度。"
+          ]
+        }
+      ]
+    },
+    "verdict": {
+      "title": "总结建议",
+      "description": "Grand Media Station 集成了 GPU Whisper 字幕生成和转码等扩展功能，但缺少 macOS 与 Docker 支持，且售价高达 $7.99/月或 $149.99 终身并无退款政策。如果您需要跨 Windows、Mac、Linux、Unraid 与 NAS 的极速 Rust 重命名工具，兼具字幕匹配、重复清理和一键撤销且仅 €30 终身，CineRename 性价比优势明显。"
+    },
+    "faq": {
+      "title": "常见问题",
+      "items": [
+        {
+          "q": "Grand Media Station 支持 macOS 或 Docker 吗？",
+          "a": "不支持。Grand Media Station 目前仅提供 Windows 与 Linux AppImage 桌面安装包。CineRename 原生支持 macOS（Apple Silicon 与 Intel + Homebrew）、Windows、Linux、NAS、Unraid 与 Docker。"
+        },
+        {
+          "q": "CineRename 比 Grand Media Station 便宜多少？",
+          "a": "CineRename Pro 仅 €1/月、€5/年或 €30 终身（最多 20 台设备）并提供 14 天退款保障；Grand Media Station 为 $7.99/月或 $149.99 终身且不退款。"
+        },
+        {
+          "q": "CineRename 是否同样支持重复影片清理和一键撤销？",
+          "a": "是的。CineRename 内置多画质重复聚类检测（基于 MediaInfo 分辨率、HDR 与编码）、OpenSubtitles 字幕匹配、校验和验证及一键撤销。"
+        }
+      ]
+    },
+    "ctaButton": "免费试用 CineRename"
+  },
+  "guideFixMatches": {
+    "title": "如何修复 Plex 与 Jellyfin 影片刮削错配与漏集问题 (2026)",
+    "subtitle": "彻底解决电影误合并、剧集匹配错误、Season 00 特别篇丢失以及 S01E01-E02 多集合并文件无法识别问题。",
+    "readTime": "9 分钟阅读",
+    "lastUpdated": "2026 年 12 月",
+    "prevGuideTitle": "Plex 与 Jellyfin 命名规范指南",
+    "nextGuideTitle": "外挂字幕命名规范指南",
+    "sections": [
+      {
+        "id": "why-scanners-fail",
+        "title": "1. 为什么 Plex 和 Jellyfin 会识别错电影或剧集",
+        "content": "Plex 与 Jellyfin 的扫描器不会分析视频画面，而是完全依赖文件夹结构和文件名去查询在线数据库。当存在同名翻拍（如 1984 版与 2021 版《沙丘》，或英版/美版《办公室》）时，缺少发行年份或杂乱的压制组标签就会导致错配。\n\n另一个常见陷阱是 MP4/M4V 内嵌容器标题：如果启用了“优先使用本地元数据”，视频内部残留的网址或垃圾标题甚至会覆盖完全规范的文件名。",
+        "examples": [
+          {
+            "bad": "Movies/Dune.2160p.WEB-DL.x265-GROUP.mkv",
+            "good": "Movies/Dune (2021) {tmdb-438631}/Dune (2021) {tmdb-438631}.mkv",
+            "explanation": "补充年份和数据库 ID 标签，彻底防止 Plex 合并 1984 版与 2021 版电影。"
+          },
+          {
+            "bad": "TV Shows/The Office/S01E01.mkv",
+            "good": "TV Shows/The Office (US) (2005) {tvdb-73244}/Season 01/The Office (US) - S01E01 - Pilot.mkv",
+            "explanation": "通过年份与 TheTVDB ID 精准区分不同地区的同名剧集。"
+          }
+        ],
+        "callout": {
+          "type": "warning",
+          "title": "处理 MP4 文件时建议关闭“优先使用本地元数据”",
+          "text": "在 Plex 媒体库高级设置中取消勾选“优先使用本地元数据”，避免内嵌垃圾标签反复覆盖正确的在线刮削结果。"
+        }
+      },
+      {
+        "id": "provider-id-tags",
+        "title": "2. 使用数据库 ID 标签锁定 100% 精准匹配",
+        "content": "遇到翻拍片、外语片或纪录片依然匹配错误时，可直接将 TMDB 或 TVDB 编号写入目录名和文件名。Plex、Jellyfin 和 Emby 会跳过模糊搜索直接按 ID 锁定。",
+        "codeBlocks": [
+          {
+            "title": "Plex、Jellyfin 与 Emby 的 ID 标签写法",
+            "code": "# Plex（花括号）\nMovies/The Thing (1982) {tmdb-1091}/The Thing (1982) {tmdb-1091}.mkv\nTV Shows/Doctor Who (2005) {tvdb-78804}/Season 01/Doctor Who (2005) - S01E01 - Rose.mkv\n\n# Jellyfin（方括号 + 连字符）\nMovies/The Thing (1982) [tmdbid-1091]/The Thing (1982) [tmdbid-1091].mkv\nShows/Doctor Who (2005) [tvdbid-78804]/Season 01/Doctor Who (2005) - S01E01 - Rose.mkv\n\n# Emby（方括号 + 等号）\nTV/Doctor Who (2005) [tvdbid=78804]/Season 01/Doctor Who (2005) - S01E01 - Rose.mkv"
+          }
+        ]
+      },
+      {
+        "id": "multi-episode-specials",
+        "title": "3. 多集合并文件 (S01E01-E02) 与特别篇 (Season 00)",
+        "content": "双集连播和 OVA/特别篇最容易漏刮削。多集文件请使用连字符范围写法（S04E01-E02），特别篇请统一归入 Specials（或 Season 00）目录并采用 TheTVDB 官方 S00Exx 编号。",
+        "examples": [
+          {
+            "bad": "TV Shows/The Office/Season 4/4x01-02 Fun Run.mkv",
+            "good": "TV Shows/The Office (US) (2005)/Season 04/The Office (US) - S04E01-E02 - Fun Run.mkv",
+            "explanation": "标准的 SxxEyy-Ezz 语法可让 Plex 与 Jellyfin 完整识别两集。"
+          },
+          {
+            "bad": "TV Shows/Sherlock/Bonus/The Abominable Bride.mkv",
+            "good": "TV Shows/Sherlock (2010)/Specials/Sherlock - S00E04 - The Abominable Bride.mkv",
+            "explanation": "归入 Specials 目录并标明 S00Exx，即可正常显示海报与播出顺序。"
+          }
+        ]
+      },
+      {
+        "id": "plex-dance-jellyfin-identify",
+        "title": "4. 强制刷新缓存：Plex Dance 与 Jellyfin 手动识别",
+        "content": "修改文件名后，如果 Plex 仍残留旧缓存，可执行“Plex Dance”：将目录移出媒体库 -> 扫描媒体库 -> 清空回收站并清理元数据束 -> 移回规范命名后的目录并重新扫描。\n\n在 Jellyfin 中可点击条目菜单的“识别”，输入精确 TVDB/TMDB ID 并勾选替换现有图片。最佳实践是在入库前先用 CineRename 批量整理好。",
+        "callout": {
+          "type": "tip",
+          "title": "重新扫描前先在线校验路径",
+          "text": "可先用 CineRename 免费在线命名生成器或桌面 Studio 预览目录规范，确保一次扫描全部命中。"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "为什么 Plex 会把两部完全不同的电影合并成一个海报？",
+        "answer": "通常是因为缺少发行年份导致被识别成同一个 ID。在 Plex 中点击“拆分”，使用 CineRename 补全准确年份和 {tmdb-ID} 标签后刷新元数据即可。"
+      },
+      {
+        "question": "特别篇目录应该叫 Specials 还是 Season 00？",
+        "answer": "Plex 与 Jellyfin 同时支持 Specials 和 Season 00，只要内部文件使用 S00E01、S00E02 格式即可，Plex 官方更推荐 Specials。"
+      },
+      {
+        "question": "CineRename 能自动批量修复整个 NAS 里的错误命名吗？",
+        "answer": "可以。将目录拖入 CineRename Studio（或使用 CLI / 监控文件夹），按 TheTVDB、TVmaze、AniList 或 Kitsu 预览核对后一键重命名，随时支持一键撤销。"
+      }
+    ]
+  },
+  "guideSubtitles": {
+    "title": "Plex、Jellyfin 与 Kodi 外挂字幕命名规范指南 (.forced / .sdh / ISO)",
+    "subtitle": "正确使用 ISO 语言代码与 .forced、.sdh 标签命名 .srt、.ass 和 .vtt 外挂字幕，让媒体播放器自动精准加载正确轨道。",
+    "readTime": "7 分钟阅读",
+    "lastUpdated": "2026 年 12 月",
+    "prevGuideTitle": "修复 Plex 与 Jellyfin 错配",
+    "nextGuideTitle": "Kodi、Emby 与 Infuse 指南",
+    "sections": [
+      {
+        "id": "basename-rule",
+        "title": "1. 外挂字幕主文件名完全一致原则",
+        "content": "外挂字幕（.srt、.ass、.ssa、.vtt）必须与对应视频文件放在同一目录，且主文件名一字不差。哪怕多一个空格或少一个年份，Plex、Jellyfin 和 Kodi 都可能无法关联该字幕。",
+        "examples": [
+          {
+            "bad": "Dune (2021).mkv  +  Dune.2021.Chinese.Forced.srt",
+            "good": "Dune (2021).mkv  +  Dune (2021).zh.forced.srt",
+            "explanation": "主文件名完全一致 + .zh 语言码 + .forced 标记，外语对白可自动弹出。"
+          },
+          {
+            "bad": "Breaking Bad - S01E01 - Pilot.mkv  +  chs.srt",
+            "good": "Breaking Bad - S01E01 - Pilot.mkv  +  Breaking Bad - S01E01 - Pilot.zh.srt",
+            "explanation": "使用标准 .zh 语言码后，播放器会清晰显示“中文”而非“未知”。"
+          }
+        ]
+      },
+      {
+        "id": "iso-codes-flags",
+        "title": "2. ISO 语言代码与字幕标签 (.forced, .sdh, .default)",
+        "content": "在扩展名前附加两位 ISO 639-1 代码（.zh、.en、.fr、.es）或三位 ISO 639-2 代码（.chi、.eng），再叠加可选属性标记即可。",
+        "codeBlocks": [
+          {
+            "title": "标准外挂字幕命名示例",
+            "code": "# 常规完整字幕\nInception (2010).zh.srt\nInception (2010).en.srt\n\n# 强制字幕（仅外语对白或屏幕文字）\nAvatar (2009).zh.forced.srt\nAvatar (2009).en.forced.srt\n\n# SDH / 听障字幕\nThe Batman (2022).en.sdh.srt\n\n# 默认启用字幕（Jellyfin / Emby / Kodi）\nParasite (2019).zh.default.srt"
+          }
+        ],
+        "callout": {
+          "type": "tip",
+          "title": "中文外挂字幕强烈建议使用 UTF-8 编码",
+          "text": "如果中文字幕出现乱码，通常是因为文件保存成了 GBK/ANSI 编码而非 UTF-8。统一采用 UTF-8 可彻底兼容所有电视端与苹果设备。"
+        }
+      },
+      {
+        "id": "auto-linked-renaming",
+        "title": "3. 字幕联动重命名与 OpenSubtitles 哈希匹配",
+        "content": "批量整理视频时，如果遗漏了旁边的 .srt 或 .ass 字幕，会导致整批字幕失效。CineRename 会自动识别关联的外挂字幕文件，在重命名视频的同时自动同步更新字幕文件名。\n\n缺少字幕时，内置的 OpenSubtitles 匹配会在本地计算 64 KB 文件指纹哈希，精准下载帧同步字幕且绝不上传视频内容。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "中文字幕应该用 .zh.srt 还是 .chi.srt？",
+        "answer": "两者在 Plex、Jellyfin、Emby 和 Kodi 中均可识别，两位代码 .zh（ISO 639-1）更简洁且跨播放器兼容性最佳。"
+      },
+      {
+        "question": ".forced 和 .default 有什么区别？",
+        "answer": ".forced 仅在关闭常规字幕时自动显示外语对白或标牌翻译；.default 则将该条完整字幕设为默认开启轨道。"
+      },
+      {
+        "question": "CineRename 会自动同步重命名已有的 .srt 和 .ass 字幕吗？",
+        "answer": "会。开启关联字幕重命名选项后，所有同目录匹配的字幕都会自动跟随新视频名，并完整保留语言码及 .forced/.sdh 标签。"
+      }
+    ]
+  },
+  "guideKodiEmbyInfuse": {
+    "title": "Kodi、Emby 与 Infuse (Apple TV / macOS) 命名规范与 NFO 指南 (2026)",
+    "subtitle": "详解 Kodi、Emby 与 Apple TV/Mac 端 Infuse 的电影剧集目录结构、ID 标记格式与本地 .nfo 侧车文件最佳实践。",
+    "readTime": "8 分钟阅读",
+    "lastUpdated": "2026 年 12 月",
+    "prevGuideTitle": "外挂字幕命名规范指南",
+    "nextGuideTitle": "安全清理重复影片指南",
+    "sections": [
+      {
+        "id": "kodi-conventions",
+        "title": "1. Kodi 目录规范、本地海报与 .nfo 元数据",
+        "content": "Kodi 对本地元数据支持极佳：除了标准的“片名 (年份)”独立目录外，Kodi 会直接读取 movie.nfo、tvshow.nfo 以及 poster.jpg / fanart.jpg。每部电影单独建文件夹可以避免海报冲突并大幅加快 NAS 扫描速度。",
+        "codeBlocks": [
+          {
+            "title": "推荐的 Kodi 目录与 NFO 结构",
+            "code": "Movies/\n  Interstellar (2014)/\n    Interstellar (2014).mkv\n    Interstellar (2014).nfo\n    poster.jpg\n    fanart.jpg\n\nTV Shows/\n  Andor (2022)/\n    tvshow.nfo\n    poster.jpg\n    Season 01/\n      Andor.S01E01.Kassa.mkv\n      Andor.S01E01.Kassa.nfo"
+          }
+        ]
+      },
+      {
+        "id": "emby-conventions",
+        "title": "2. Emby 命名规则与 [tvdbid=...] 标签",
+        "content": "Emby 的目录结构与 Jellyfin、Plex 高度一致，区别在于数据库 ID 更推荐使用等号方括号：[tmdbid=157336]（电影）和 [tvdbid=393189]（剧集）。同目录存放多版本画质时，文件名前缀须与文件夹名完全一致并以“ - ”连接版本说明。",
+        "examples": [
+          {
+            "bad": "Movies/Blade Runner 4K/BR_2049_UHD.mkv",
+            "good": "Movies/Blade Runner 2049 (2017) [tmdbid=335984]/Blade Runner 2049 (2017) - 4K HDR.mkv",
+            "explanation": "Emby 会自动将同前缀的多画质版本合并到单个清晰度切换菜单中。"
+          }
+        ]
+      },
+      {
+        "id": "infuse-apple-tv",
+        "title": "3. Apple TV / iPad / macOS 端 Infuse 直连 SMB/NFS",
+        "content": "Infuse 是 Apple TV 和 Mac 用户的首选播放器，可直接挂载群晖、威联通或 Unraid 的 SMB/NFS 共享并直出杜比视界，无需额外搭建转码服务端。正因 Infuse 直接依据文件名刮削，规范的“片名 (年份)”和“剧名 S01E01”命名尤为关键。",
+        "callout": {
+          "type": "info",
+          "title": "一套标准同时兼容五大播放器",
+          "text": "采用“Movies/片名 (年份)/片名 (年份).mkv”与“TV Shows/剧名 (年份)/Season 01/剧名 - S01E01 - 集名.mkv”，可同时被 Plex、Jellyfin、Emby、Kodi 和 Infuse 完美识别。"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "CineRename 支持为 Kodi 和 Jellyfin 生成 .nfo 与封面海报吗？",
+        "answer": "支持。您可以在 CineRename 设置中按需启用 .nfo 元数据生成与本地海报封面下载。"
+      },
+      {
+        "question": "使用 Infuse 必须先搭建 Plex 或 Jellyfin 服务器吗？",
+        "answer": "不需要。Infuse 可直接读取 NAS 或 Mac 上的 SMB/NFS/WebDAV 目录，用 CineRename 规范命名即可秒出海报墙。"
+      },
+      {
+        "question": "可以在同一个 NAS 目录同时运行 Plex、Jellyfin、Kodi 和 Infuse 吗？",
+        "answer": "完全可以。CineRename 的标准预设输出通用规范结构，四大平台共享同一套目录互不冲突。"
+      }
+    ]
+  },
+  "guideDuplicates": {
+    "title": "如何安全查找并清理 Plex 与 Jellyfin 中的重复电影 (1080p vs 4K)",
+    "subtitle": "借助 MediaInfo 编码与 HDR 分析识别 1080p 与 4K 重复影片，可视化预览后再清理，安全释放 NAS 与硬盘存储空间。",
+    "readTime": "7 分钟阅读",
+    "lastUpdated": "2026 年 12 月",
+    "prevGuideTitle": "Kodi、Emby 与 Infuse 指南",
+    "nextGuideTitle": "Mac/Windows/Linux 批量重命名指南",
+    "sections": [
+      {
+        "id": "why-duplicates-happen",
+        "title": "1. 为什么 NAS 媒体库会悄悄堆积大量重复影片",
+        "content": "随着收藏增加，重复文件几乎不可避免：升级了 4K HDR 片源却忘了删旧的 1080p、同时下载了 WEB-DL 与 BluRay Remux，或在多块硬盘迁移时留下了副本。\n\nPlex 只会在海报角落显示一个不起眼的蓝色“2”徽章，不知不觉白白占掉数百 GB 空间。"
+      },
+      {
+        "id": "comparing-quality",
+        "title": "2. 如何科学决定保留哪一份（分辨率、HDR、编码与音轨）",
+        "content": "切勿仅凭文件大小删重：8 GB 的 4K HDR10 x265 往往画质胜过 12 GB 的旧版 1080p x264，同时也应确认保留的版本包含您需要的国语/杜比全景声音轨。\n\n删除前务必借助 MediaInfo 核对真实的分辨率、HDR 规格、编码与音轨参数。",
+        "examples": [
+          {
+            "bad": "重复：Movie.2023.1080p.WEB-DL.x264 (4.2 GB) + Movie.2023.2160p.UHD.x265.HDR10 (14.8 GB)",
+            "good": "识别为重复簇 -> 保留 2160p HDR10 x265 -> 安全将多余 1080p 移入回收站",
+            "explanation": "结合 MediaInfo 参数比对，避免误删高画质或带首选音轨的版本。"
+          }
+        ]
+      },
+      {
+        "id": "cinerename-duplicate-clusters",
+        "title": "3. 使用 CineRename 重复簇扫描器安全释放空间",
+        "content": "CineRename 内置的重复检测会在本地扫描目录，即便文件名完全不同也能把同一部电影或剧集聚合成可视化对比簇，并列出 MediaInfo 分辨率、编码、体积和时长。\n\n任何文件都不会在未经您确认的情况下自动删除，您可以放心保留刻意收藏的导演剪辑版或 IMAX 版。",
+        "callout": {
+          "type": "warning",
+          "title": "PT/BT 保种用户请注意硬链接 (Hardlinks)",
+          "text": "如果 Sonarr/Radarr 与下载器之间采用硬链接，两个路径共享同一份物理磁盘空间，并不会占用双倍容量。清理重复项时建议单独扫描媒体库目录，避开保种目录。"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "文件名格式完全不同时，CineRename 也能识别出重复电影吗？",
+        "answer": "可以。CineRename 会解析并归一化片名、年份与季集编号，再结合 MediaInfo 信息聚合重复文件。"
+      },
+      {
+        "question": "远程播放 Plex 时需要同时保留 1080p 和 4K 吗？",
+        "answer": "只有当 NAS 性能不足以实时转码 4K HDR 给外部客户端时才需要保留双版本；否则仅保留最佳版本即可大幅节省空间。"
+      },
+      {
+        "question": "CineRename 会不经询问直接删除文件吗？",
+        "answer": "不会。所有重复文件都会先按簇展示，由您手动确认保留项后再执行清理。"
+      }
+    ]
+  },
+  "guideCrossPlatform": {
+    "title": "在 macOS、Windows 与 Linux 上批量重命名电影与剧集指南 (2026)",
+    "subtitle": "零 Java 依赖，详解 Apple Silicon Mac、Windows 11 与 Linux 桌面及服务器的 MKV/MP4 影片与字幕批量重命名方案。",
+    "readTime": "8 分钟阅读",
+    "lastUpdated": "2026 年 12 月",
+    "prevGuideTitle": "安全清理重复影片指南",
+    "nextGuideTitle": "群晖与威联通 NAS 整理指南",
+    "sections": [
+      {
+        "id": "macos-apple-silicon",
+        "title": "1. 在 macOS（Apple Silicon 与 Intel）上批量重命名影片",
+        "content": "macOS 访达自带的批量重命名仅支持简单文本替换，无法联网获取剧集名称、年份，也无法自动生成 Plex 或 Infuse 所需的 Season 文件夹。\n\nCineRename 为 M1/M2/M3/M4 与 Intel Mac 均提供原生 Rust 编译包（.dmg/.pkg），并维护官方 Homebrew Tap，一条命令即可安装与升级。",
+        "codeBlocks": [
+          {
+            "title": "通过 Homebrew 在 macOS 上安装 CineRename",
+            "code": "brew tap cinerename/cinerename\nbrew install --cask cinerename"
+          }
+        ],
+        "callout": {
+          "type": "info",
+          "title": "macOS 直接下载 .dmg 的 Gatekeeper 提示说明",
+          "text": "GitHub 直接发布的 .dmg 采用免费自签名。首次打开如遇提示，请在“系统设置 -> 隐私与安全性”中放行，或直接使用 Homebrew 安装。"
+        }
+      },
+      {
+        "id": "windows-11",
+        "title": "2. 在 Windows 10 与 11 上批量重命名 MKV/MP4 媒体库",
+        "content": "Windows 用户可直接通过官方 Microsoft Store 安装（商店签名并自动更新），也可下载独立的 .exe、.msi 或绿色便携 .zip 包。\n\nCineRename 会自动清理 Windows 非法文件名字符（: * ? \" < > |），确保跨 NTFS 磁盘和 SMB 共享移动时零报错。"
+      },
+      {
+        "id": "linux-desktop-cli",
+        "title": "3. Linux 桌面与服务器（AppImage、.deb、.rpm、Snap 与 CLI）",
+        "content": "Linux 端全面提供原生无 Java 安装包：Snap Store、Debian/Ubuntu .deb、Fedora/RHEL .rpm、便携 AppImage，以及适合 NAS 和无头服务器的静态 CLI 与 Docker 镜像。",
+        "codeBlocks": [
+          {
+            "title": "通过 Snap 安装或在 Linux 终端进行 CLI 演练",
+            "code": "# Snap Store 安装\nsudo snap install cinerename\n\n# 终端只读预览（不改写文件）\ncinerename preview /media/downloads --profile plex"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "CineRename 原生支持 Apple Silicon M1/M2/M3/M4 Mac 吗？",
+        "answer": "支持。CineRename 提供原生 Rust 编译的 ARM64 架构安装包（及 Intel x64 版本），无需 Rosetta 转译或安装 Java。"
+      },
+      {
+        "question": "CineRename 如何处理电影标题中的冒号等 Windows 非法字符？",
+        "answer": "应用会自动过滤或替换 Windows 保留字符（: ? * \" < > |）与末尾句点，保证媒体库在 Windows、macOS、Linux 与 NAS 间 100% 互通。"
+      },
+      {
+        "question": "一个 Pro 许可证可以同时在 Mac、Windows 电脑和 Linux NAS 上使用吗？",
+        "answer": "可以。每份 CineRename Pro 许可证均支持跨平台，最多可激活 20 台个人设备。"
+      }
+    ]
   }
 }

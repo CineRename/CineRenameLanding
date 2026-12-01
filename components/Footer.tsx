@@ -72,6 +72,16 @@ const Footer = () => {
             </p>
             <ul className="space-y-2">
               <li className="mb-3">
+                <Link href="/about" onClick={() => trackEvent("clic_lien_footer", { link: "about" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
+                  {currentLocale === 'fr' ? 'À propos' : currentLocale === 'es' ? 'Acerca de' : currentLocale === 'zh' ? '关于我们' : 'About'}
+                </Link>
+              </li>
+              <li className="mb-3">
+                <Link href="/security" onClick={() => trackEvent("clic_lien_footer", { link: "security" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
+                  {currentLocale === 'fr' ? 'Sécurité & Confidentialité' : currentLocale === 'es' ? 'Seguridad y Privacidad' : currentLocale === 'zh' ? '安全与隐私' : 'Security & Privacy'}
+                </Link>
+              </li>
+              <li className="mb-3">
                 <Link href="/privacy" onClick={() => trackEvent("clic_lien_footer", { link: "privacy" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
                   {t("footer.links.privacy")}
                 </Link>
@@ -107,6 +117,11 @@ const Footer = () => {
               <li className="mb-3">
                 <Link href="/download" onClick={() => trackEvent("clic_bouton_action", { location: "footer", type: "download" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
                   {t("footer.resources.download")}
+                </Link>
+              </li>
+              <li className="mb-3">
+                <Link href="/tools/plex-naming-generator" onClick={() => trackEvent("clic_lien_footer", { link: "naming-tool" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
+                  {t("nav.namingTool")}
                 </Link>
               </li>
               <li className="mb-3">
@@ -169,6 +184,7 @@ const Footer = () => {
               { href: "/vs-therenamer", label: "vs theRenamer", id: "vs-therenamer" },
               { href: "/vs-mnamer", label: "vs mnamer", id: "vs-mnamer" },
               { href: "/vs-renameflow", label: "vs RenameFlow", id: "vs-renameflow" },
+              { href: "/vs-grand-media-station", label: "vs Grand Media Station", id: "vs-grand-media-station" },
             ].map((item) => (
               <li key={item.href}>
                 <Link
@@ -188,7 +204,7 @@ const Footer = () => {
           <p className="font-semibold text-foreground text-sm mb-4">
             {currentLocale === 'fr' ? 'Guides & Bonnes Pratiques' : currentLocale === 'es' ? 'Guías y Buenas Prácticas' : currentLocale === 'zh' ? '指南与最佳实践' : 'Guides & Best Practices'}
           </p>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+          <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
             {[
               {
                 href: "/guides/plex-jellyfin-naming-conventions",
@@ -201,6 +217,66 @@ const Footer = () => {
                     ? "Plex 与 Jellyfin 命名规范指南"
                     : "Plex & Jellyfin Naming Conventions",
                 id: "guide-plex",
+              },
+              {
+                href: "/guides/fix-wrong-plex-jellyfin-matches",
+                label:
+                  currentLocale === 'fr'
+                    ? "Corriger les Erreurs de Détection Plex & Jellyfin"
+                    : currentLocale === 'es'
+                    ? "Corregir Errores de Detección en Plex y Jellyfin"
+                    : currentLocale === 'zh'
+                    ? "修复 Plex 与 Jellyfin 刮削错配指南"
+                    : "Fix Wrong Plex & Jellyfin Matches",
+                id: "guide-fix-matches",
+              },
+              {
+                href: "/guides/subtitle-naming-guide-plex-jellyfin",
+                label:
+                  currentLocale === 'fr'
+                    ? "Guide de Nommage des Sous-titres (.forced, .sdh)"
+                    : currentLocale === 'es'
+                    ? "Guía de Nombres de Subtítulos (.forced, .sdh)"
+                    : currentLocale === 'zh'
+                    ? "外挂字幕命名规范指南 (.forced / .sdh)"
+                    : "Subtitle File Naming Guide (.forced, .sdh)",
+                id: "guide-subtitles",
+              },
+              {
+                href: "/guides/kodi-emby-infuse-naming-guide",
+                label:
+                  currentLocale === 'fr'
+                    ? "Guide Kodi, Emby & Infuse (Apple TV)"
+                    : currentLocale === 'es'
+                    ? "Guía Kodi, Emby e Infuse (Apple TV)"
+                    : currentLocale === 'zh'
+                    ? "Kodi、Emby 与 Infuse (Apple TV) 命名指南"
+                    : "Kodi, Emby & Infuse (Apple TV) Naming Guide",
+                id: "guide-kodi-emby-infuse",
+              },
+              {
+                href: "/guides/find-remove-duplicate-movies-plex-jellyfin",
+                label:
+                  currentLocale === 'fr'
+                    ? "Nettoyer les Doublons Vidéo (1080p vs 4K)"
+                    : currentLocale === 'es'
+                    ? "Limpiar Películas Duplicadas (1080p vs 4K)"
+                    : currentLocale === 'zh'
+                    ? "安全清理 1080p 与 4K 重复电影指南"
+                    : "Find & Clean Duplicate Movies (1080p vs 4K)",
+                id: "guide-duplicates",
+              },
+              {
+                href: "/guides/batch-rename-movies-tv-shows-mac-windows-linux",
+                label:
+                  currentLocale === 'fr'
+                    ? "Renommer en Lot sur Mac, Windows & Linux"
+                    : currentLocale === 'es'
+                    ? "Renombrar por Lotes en Mac, Windows y Linux"
+                    : currentLocale === 'zh'
+                    ? "Mac、Windows 与 Linux 批量重命名指南"
+                    : "Batch Rename on Mac, Windows & Linux",
+                id: "guide-cross-platform",
               },
               {
                 href: "/guides/synology-qnap-nas-media-organization",

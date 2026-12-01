@@ -12,7 +12,7 @@ CineRename 集成了一个专用模块，用于通过 [OpenSubtitles](https://ww
 在下载之前，点击 **显示 (Show)** 按钮会打开一个内置的文本播放器。
 您可以阅读台词、检查时间戳，并在把候选字幕保存到视频旁边之前用搜索栏查找关键词。
 
-![字幕查看器](/assets/img/subtitle-visualizer.png)
+![字幕查看器](/assets/img/subtitle-visualizer.webp)
 
 ## 命名选项
 

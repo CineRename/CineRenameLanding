@@ -13,7 +13,7 @@ CineRename intègre un module dédié à la **recherche, la prévisualisation, l
 Avant de télécharger, le bouton **Afficher** ouvre un lecteur texte intégré.
 Vous pouvez lire les répliques, inspecter les timestamps et utiliser la barre de recherche avant d'enregistrer un candidat à côté de la vidéo.
 
-![Visualiseur de sous-titres](/assets/img/subtitle-visualizer.png)
+![Visualiseur de sous-titres](/assets/img/subtitle-visualizer.webp)
 
 ## Options de nommage
 

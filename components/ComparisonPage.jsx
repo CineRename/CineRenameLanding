@@ -114,6 +114,15 @@ const SIBLING_LINKS = {
     },
   },
   comparisonRenameflow: {
+    href: "/vs-grand-media-station",
+    label: {
+      fr: "Lire aussi : comparatif vs Grand Media Station",
+      es: "Ver también: comparativa vs Grand Media Station",
+      zh: "另见对比：vs Grand Media Station",
+      en: "Also see: vs Grand Media Station comparison",
+    },
+  },
+  comparisonGrandMediaStation: {
     href: "/vs-filebot",
     label: {
       fr: "Lire aussi : comparatif vs FileBot",
@@ -389,7 +398,7 @@ export default function ComparisonPage({ namespace }) {
                   </span>
                 </summary>
                 <div className="mt-3 text-sm text-muted-foreground leading-6">
-                  {item.a}
+                  {item.a || item.answer}
                 </div>
               </details>
             ))}

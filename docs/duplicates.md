@@ -12,7 +12,7 @@ The **Duplicates** module scans your library to spot multiple copies of the same
 2. CineRename indexes all video files, calculates a quality score, and groups them by media identity (title + year for movies, series + season + episode for series).
 3. The result is displayed by **clusters**: one cluster = multiple files pointing to the same content.
 
-![Duplicates clusters preview](/assets/img/duplicates-clusters.png)
+![Duplicates clusters preview](/assets/img/duplicates-clusters.webp)
 
 ## The quality score
 

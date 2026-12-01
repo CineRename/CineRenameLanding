@@ -57,6 +57,7 @@ const vsKeys = {
   vsTherenamer: "vs-therenamer",
   vsMnamer: "vs-mnamer",
   vsRenameflow: "vs-renameflow",
+  vsGrandMediaStation: "vs-grand-media-station",
 };
 for (const [key, slug] of Object.entries(vsKeys)) {
   const meta = en.metadata[key];
@@ -65,12 +66,20 @@ for (const [key, slug] of Object.entries(vsKeys)) {
 }
 push("");
 
-push("## Guides and tutorials", "");
+push("## Free tools, guides and trust pages", "");
 push(
+  `- [Free online Plex & Jellyfin filename generator](${SITE}/tools/plex-naming-generator): client-side filename tester and CineRename template generator`,
+  `- [About CineRename](${SITE}/about): independent Rust + Tauri v2 + Svelte 5 media renamer by Simon Deroche`,
+  `- [Security and local-first privacy](${SITE}/security): zero-upload architecture, exact network traffic, SHA-256 & Minisign verification`,
   `- [How to rename movies and TV shows for Plex](${SITE}/how-to-rename)`,
   `- [Best FileBot alternatives](${SITE}/alternatives)`,
   `- [Guides index](${SITE}/guides)`,
   `- [Plex and Jellyfin naming conventions](${SITE}/guides/plex-jellyfin-naming-conventions)`,
+  `- [Fix wrong Plex & Jellyfin matches and unmatched episodes](${SITE}/guides/fix-wrong-plex-jellyfin-matches)`,
+  `- [Subtitle file naming guide (.forced, .sdh & ISO codes)](${SITE}/guides/subtitle-naming-guide-plex-jellyfin)`,
+  `- [Kodi, Emby & Infuse (Apple TV) naming and NFO guide](${SITE}/guides/kodi-emby-infuse-naming-guide)`,
+  `- [Find and clean duplicate movies (1080p vs 4K) safely](${SITE}/guides/find-remove-duplicate-movies-plex-jellyfin)`,
+  `- [Batch rename movies and TV shows on macOS, Windows & Linux](${SITE}/guides/batch-rename-movies-tv-shows-mac-windows-linux)`,
   `- [NAS media organization (Synology and QNAP)](${SITE}/guides/synology-qnap-nas-media-organization)`,
   `- [Unraid and Docker automated media renamer](${SITE}/guides/unraid-docker-media-renamer)`,
   `- [Anime naming: absolute vs season numbering](${SITE}/guides/anime-naming-absolute-vs-season)`,

@@ -16,7 +16,7 @@ This page guides you through your first renaming process. Small folders usually 
 
 At startup, CineRename opens the **Studio** screen. This is where everything begins.
 
-<img src="/assets/img/screen-studio.png" alt="CineRename Studio">
+<img src="/assets/img/screen-studio.webp" alt="CineRename Studio" loading="lazy" decoding="async">
 
 ::: info Preview before renaming
 Original files are renamed or moved when you confirm the operation. Review the proposed paths in the Studio first.

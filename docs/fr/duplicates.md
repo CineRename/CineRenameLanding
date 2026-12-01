@@ -12,7 +12,7 @@ Le module **Doublons** scanne votre bibliothèque pour repérer les copies multi
 2. CineRename indexe tous les fichiers vidéo, calcule un score de qualité, et regroupe par identité de média (titre + année pour les films, série + saison + épisode pour les séries).
 3. Le résultat est affiché par **clusters** : un cluster = plusieurs fichiers qui désignent le même contenu.
 
-![Aperçu des clusters de doublons](/assets/img/duplicates-clusters.png)
+![Aperçu des clusters de doublons](/assets/img/duplicates-clusters.webp)
 
 ## Le score de qualité
 

@@ -6,10 +6,13 @@ CineRename directly renames video and subtitle files on your local storage. It i
 
 The site is available in English (default), French (/fr), Spanish (/es) and Simplified Chinese (/zh). A complete plain-text version of this information, including the FAQ and pricing details, is at https://cinerename.app/llms-full.txt
 
-## Product
+## Product & Free Online Tool
 - [Homepage](https://cinerename.app): overview, how it works, FAQ
+- [Free Online Plex & Jellyfin Naming Generator](https://cinerename.app/tools/plex-naming-generator): test messy filenames and preview Plex, Jellyfin, Emby, Kodi & Infuse folder layouts locally in the browser
 - [Download](https://cinerename.app/download): Windows (.exe, .msi, portable), macOS (Intel and Apple Silicon, Homebrew), Linux (AppImage, .deb, .rpm, Snap), NAS/headless, Unraid and Docker
 - [Pricing](https://cinerename.app/pricing): free tier, Pro monthly (€1), Pro annual (€5), Pro lifetime (€30), 14-day money-back guarantee
+- [About CineRename](https://cinerename.app/about): independent Rust + Tauri v2 + Svelte 5 media renamer
+- [Security & Privacy](https://cinerename.app/security): 100% local processing, zero video uploads, SHA-256 & Minisign verification
 - [Releases and changelog](https://cinerename.app/docs/changelog): version history
 - [Microsoft Store](https://apps.microsoft.com/detail/9N7JL6NXFVGW) · [Snap Store](https://snapcraft.io/cinerename) · [Homebrew Tap](https://github.com/CineRename/homebrew-cinerename) · [Unraid Template](https://github.com/CineRename/unraid-templates) · [Product Hunt](https://www.producthunt.com/products/cinerename) · [GitHub releases](https://github.com/CineRename/CineRename-Releases)
 
@@ -36,6 +39,11 @@ The site is available in English (default), French (/fr), Spanish (/es) and Simp
 - [Best FileBot alternatives](https://cinerename.app/alternatives): comparison of FileBot, tinyMediaManager, Sonarr/Radarr and other renamers
 - [Guides index](https://cinerename.app/guides)
 - [Plex and Jellyfin naming conventions](https://cinerename.app/guides/plex-jellyfin-naming-conventions)
+- [Fix wrong Plex & Jellyfin matches and unmatched episodes](https://cinerename.app/guides/fix-wrong-plex-jellyfin-matches)
+- [Subtitle file naming guide (.forced, .sdh & ISO codes)](https://cinerename.app/guides/subtitle-naming-guide-plex-jellyfin)
+- [Kodi, Emby & Infuse (Apple TV) naming and NFO guide](https://cinerename.app/guides/kodi-emby-infuse-naming-guide)
+- [Find and clean duplicate movies (1080p vs 4K)](https://cinerename.app/guides/find-remove-duplicate-movies-plex-jellyfin)
+- [Batch rename movies and TV shows on macOS, Windows & Linux](https://cinerename.app/guides/batch-rename-movies-tv-shows-mac-windows-linux)
 - [NAS media organization (Synology and QNAP)](https://cinerename.app/guides/synology-qnap-nas-media-organization)
 - [Unraid and Docker automated media renamer](https://cinerename.app/guides/unraid-docker-media-renamer)
 - [Anime naming: absolute vs season numbering](https://cinerename.app/guides/anime-naming-absolute-vs-season)
@@ -55,6 +63,7 @@ The site is available in English (default), French (/fr), Spanish (/es) and Simp
 - [CineRename vs theRenamer](https://cinerename.app/vs-therenamer)
 - [CineRename vs mnamer](https://cinerename.app/vs-mnamer)
 - [CineRename vs RenameFlow](https://cinerename.app/vs-renameflow)
+- [CineRename vs Grand Media Station](https://cinerename.app/vs-grand-media-station)
 
 ## Key facts
 - Category: media file renamer and library organizer

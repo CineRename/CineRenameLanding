@@ -43,7 +43,7 @@ const Header = () => {
 
   const navLinks = [
     { href: '/#features', label: t('nav.features'), external: false },
-    { href: '/how-to-rename', label: t('nav.howItWorks'), external: false },
+    { href: '/tools/plex-naming-generator', label: t('nav.namingTool'), external: false },
     { href: '/guides', label: t('nav.guides'), external: false },
     { href: '/alternatives', label: t('nav.alternatives'), external: false },
     { href: '/pricing', label: t('nav.pricing'), external: false },

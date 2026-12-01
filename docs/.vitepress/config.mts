@@ -72,6 +72,15 @@ export default defineConfig({
     if (date) pageData.lastUpdated = Date.parse(date);
   },
 
+  transformHtml: (code) => {
+    // Ensure a whitespace separator exists between VitePress hero name & text spans so
+    // crawlers and accessibility tools read "CineRename Documentation" instead of "CineRenameDocumentation".
+    return code.replace(
+      /(<span class="name clip"[^>]*>[^<]+<\/span>)(<span class="text"[^>]*>)/g,
+      "$1 $2",
+    );
+  },
+
   transformHead: ({ pageData }) => {
     const { locale, contentPath } = getDocsPageInfo(pageData.relativePath);
     const canonical = getDocsPageUrl(locale, contentPath);

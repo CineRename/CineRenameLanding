@@ -1,0 +1,142 @@
+import { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import GuidePage, { GuideSection, GuideFaqItem } from "@/components/GuidePage";
+import {
+  getSeoMetadata,
+  getSocialMetadata,
+  getSocialImageForLocale,
+  formatMetaTitle,
+  getLastmodDate,
+  getGuideBreadcrumbJsonLd,
+} from "@/lib/seo";
+
+type Props = {
+  params: Promise<{ locale: string }>;
+};
+
+const SLUG = "kodi-emby-infuse-naming-guide";
+const PATHNAME = `/guides/${SLUG}`;
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "metadata" });
+  const seo = getSeoMetadata(locale, PATHNAME);
+
+  return {
+    title: formatMetaTitle(t("guideKodiEmbyInfuse.title")),
+    description: t("guideKodiEmbyInfuse.description"),
+    alternates: seo.alternates,
+    ...getSocialMetadata({
+      locale,
+      title: t("guideKodiEmbyInfuse.title"),
+      description: t("guideKodiEmbyInfuse.description"),
+      url: seo.url,
+      type: "article",
+      modifiedTime: getLastmodDate(PATHNAME),
+    }),
+  };
+}
+
+export default async function GuideKodiEmbyInfusePage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "guideKodiEmbyInfuse" });
+  const seo = getSeoMetadata(locale, PATHNAME);
+
+  const sections = (t.raw("sections") as GuideSection[]) || [];
+  const faq = (t.raw("faq") as GuideFaqItem[]) || [];
+
+  const breadcrumbJsonLd = getGuideBreadcrumbJsonLd({
+    locale,
+    title: t("title"),
+    currentUrl: seo.url,
+  });
+
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    inLanguage: locale,
+    headline: t("title"),
+    description: t("subtitle"),
+    image: [`https://cinerename.app${getSocialImageForLocale(locale)}`],
+    datePublished: "2026-12-01T00:00:00Z",
+    dateModified: getLastmodDate(PATHNAME),
+    author: {
+      "@type": "Person",
+      name: "Simon Deroche",
+      jobTitle: "Founder & Lead Developer",
+      url: "https://github.com/Epikaigle",
+    },
+    publisher: {
+      "@type": "Organization",
+      "@id": "https://cinerename.app/#organization",
+      name: "CineRename",
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": seo.url,
+    },
+  };
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
+  return (
+    <div className="min-h-screen bg-background text-foreground flex flex-col">
+      <script
+        id="kodi-emby-infuse-breadcrumb-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        id="kodi-emby-infuse-article-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
+      {faq.length > 0 && (
+        <script
+          id="kodi-emby-infuse-faq-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
+      <Header />
+      <main className="flex-grow pt-16">
+        <GuidePage
+          slug={SLUG}
+          categoryBadge="Kodi, Emby & Infuse"
+          categoryIcon="plex"
+          title={t("title")}
+          subtitle={t("subtitle")}
+          readTime={t("readTime")}
+          lastUpdated={t("lastUpdated")}
+          authorName="Simon Deroche"
+          sections={sections}
+          faq={faq}
+          prevGuide={{
+            slug: "subtitle-naming-guide-plex-jellyfin",
+            title: t("prevGuideTitle"),
+            category: "Subtitles",
+          }}
+          nextGuide={{
+            slug: "find-remove-duplicate-movies-plex-jellyfin",
+            title: t("nextGuideTitle"),
+            category: "Cleanup & Duplicates",
+          }}
+        />
+      </main>
+      <Footer />
+    </div>
+  );
+}

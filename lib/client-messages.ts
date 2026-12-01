@@ -4,7 +4,7 @@
  * shared payload; ComparisonPageWithMessages re-injects its own namespace on the /vs-* pages.
  * Guide pages are server-rendered with props and never read these namespaces on the client.
  */
-const PAGE_SCOPED_PREFIXES = ["comparison", "guide"] as const;
+const PAGE_SCOPED_PREFIXES = ["comparison", "guide", "namingTool", "aboutPage", "securityPage"] as const;
 // Read by client components that are not behind a page-level provider:
 // - comparisonFilebot: home page section + /vs-filebot
 // - guidesHub: GuidesHub client component on /guides (note: "guidesHub" also starts with "guide")

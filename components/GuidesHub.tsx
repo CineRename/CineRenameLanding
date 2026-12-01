@@ -8,6 +8,7 @@ import {
   Tv,
   ArrowRight,
   Download,
+  Wand2,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
@@ -37,6 +38,51 @@ export default function GuidesHub() {
       tags: ["Plex", "Jellyfin", "Emby", "4K HDR", "Editions"],
     },
     {
+      slug: "fix-wrong-plex-jellyfin-matches",
+      category: t("cards.fixMatches.category"),
+      icon: "plex",
+      title: t("cards.fixMatches.title"),
+      description: t("cards.fixMatches.description"),
+      readTime: t("cards.fixMatches.readTime"),
+      tags: ["Plex Dance", "TVDB ID", "Season 00", "S01E01-E02"],
+    },
+    {
+      slug: "subtitle-naming-guide-plex-jellyfin",
+      category: t("cards.subtitles.category"),
+      icon: "plex",
+      title: t("cards.subtitles.title"),
+      description: t("cards.subtitles.description"),
+      readTime: t("cards.subtitles.readTime"),
+      tags: [".srt", ".forced", ".sdh", "ISO 639", "OpenSubtitles"],
+    },
+    {
+      slug: "kodi-emby-infuse-naming-guide",
+      category: t("cards.kodiEmbyInfuse.category"),
+      icon: "plex",
+      title: t("cards.kodiEmbyInfuse.title"),
+      description: t("cards.kodiEmbyInfuse.description"),
+      readTime: t("cards.kodiEmbyInfuse.readTime"),
+      tags: ["Kodi", "Emby", "Infuse", "Apple TV", ".nfo"],
+    },
+    {
+      slug: "find-remove-duplicate-movies-plex-jellyfin",
+      category: t("cards.duplicates.category"),
+      icon: "nas",
+      title: t("cards.duplicates.title"),
+      description: t("cards.duplicates.description"),
+      readTime: t("cards.duplicates.readTime"),
+      tags: ["1080p vs 4K", "MediaInfo", "Duplicates", "Cleanup"],
+    },
+    {
+      slug: "batch-rename-movies-tv-shows-mac-windows-linux",
+      category: t("cards.crossPlatform.category"),
+      icon: "nas",
+      title: t("cards.crossPlatform.title"),
+      description: t("cards.crossPlatform.description"),
+      readTime: t("cards.crossPlatform.readTime"),
+      tags: ["macOS", "Homebrew", "Windows 11", "Linux", "Snap"],
+    },
+    {
       slug: "synology-qnap-nas-media-organization",
       category: t("cards.nas.category"),
       icon: "nas",
@@ -61,7 +107,7 @@ export default function GuidesHub() {
       title: t("cards.anime.title"),
       description: t("cards.anime.description"),
       readTime: t("cards.anime.readTime"),
-      tags: ["Anime", "Absolute Order", "AniDB", "TheTVDB", "Subtitles"],
+      tags: ["Anime", "Absolute Order", "AniList", "TheTVDB", "Subtitles"],
     },
   ];
 
@@ -87,7 +133,32 @@ export default function GuidesHub() {
       {/* Guide Cards Grid */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {/* Interactive Naming Tool Banner */}
+          <div className="mb-12 rounded-2xl bg-gradient-to-br from-primary-500/15 via-surface to-amber-500/10 border border-primary-500/30 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div className="max-w-2xl">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-500/15 border border-primary-500/30 text-primary-300 text-xs font-semibold uppercase tracking-wider mb-3">
+                <Wand2 className="w-3.5 h-3.5" />
+                <span>{t("toolBanner.badge")}</span>
+              </span>
+              <h2 className="text-xl sm:text-2xl font-bold text-foreground mb-2">
+                {t("toolBanner.title")}
+              </h2>
+              <p className="text-sm text-gray-300 leading-relaxed">
+                {t("toolBanner.subtitle")}
+              </p>
+            </div>
+            <Link
+              href="/tools/plex-naming-generator"
+              onClick={() => trackEvent("clic_guides_tool_banner", { location: "guides-hub" })}
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-primary-500 to-amber-500 text-white font-semibold text-sm hover:from-primary-600 hover:to-amber-600 transition-all shadow-lg shadow-primary-500/20 flex-shrink-0"
+            >
+              <Wand2 className="w-4 h-4" />
+              <span>{t("toolBanner.button")}</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {guides.map((guide) => (
               <Link
                 key={guide.slug}

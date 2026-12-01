@@ -13,7 +13,7 @@ CineRename integrates a module dedicated to **searching, previewing, downloading
 Before downloading, the **Show** button opens an integrated text player.
 You can read the lines, inspect timestamps, and use the search bar to find a specific keyword before you save a candidate next to the video.
 
-![Subtitle viewer](/assets/img/subtitle-visualizer.png)
+![Subtitle viewer](/assets/img/subtitle-visualizer.webp)
 
 ## Naming options
 

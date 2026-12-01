@@ -40,6 +40,22 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ['lucide-react'],
   },
+  webpack: (config, { dev, isServer }) => {
+    // Next.js 15.5.x can still pull dev-only next-devtools (~800 KB raw) into the
+    // production client chunk graph via conditional require() guards in app-router/layout-router.
+    // Strip them in production client builds so First Load JS stays lean.
+    if (!dev && !isServer) {
+      config.resolve.alias = {
+        ...config.resolve.alias,
+        'next/dist/compiled/next-devtools': false,
+        'next/dist/client/dev/hot-reloader/app/hot-reloader-app': false,
+        'next/dist/next-devtools/userspace/app/segment-explorer-node': false,
+        'next/dist/next-devtools/userspace/app/app-dev-overlay-error-boundary': false,
+        'next/dist/next-devtools/userspace/use-app-dev-rendering-indicator': false,
+      };
+    }
+    return config;
+  },
   async headers() {
     return [
       {

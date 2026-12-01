@@ -67,6 +67,36 @@ export default async function GuidesHubPage({ params }: Props) {
       },
       {
         "@type": "TechArticle",
+        name: t("cards.fixMatches.title"),
+        description: t("cards.fixMatches.description"),
+        url: `${seo.url}/fix-wrong-plex-jellyfin-matches`,
+      },
+      {
+        "@type": "TechArticle",
+        name: t("cards.subtitles.title"),
+        description: t("cards.subtitles.description"),
+        url: `${seo.url}/subtitle-naming-guide-plex-jellyfin`,
+      },
+      {
+        "@type": "TechArticle",
+        name: t("cards.kodiEmbyInfuse.title"),
+        description: t("cards.kodiEmbyInfuse.description"),
+        url: `${seo.url}/kodi-emby-infuse-naming-guide`,
+      },
+      {
+        "@type": "TechArticle",
+        name: t("cards.duplicates.title"),
+        description: t("cards.duplicates.description"),
+        url: `${seo.url}/find-remove-duplicate-movies-plex-jellyfin`,
+      },
+      {
+        "@type": "TechArticle",
+        name: t("cards.crossPlatform.title"),
+        description: t("cards.crossPlatform.description"),
+        url: `${seo.url}/batch-rename-movies-tv-shows-mac-windows-linux`,
+      },
+      {
+        "@type": "TechArticle",
         name: t("cards.nas.title"),
         description: t("cards.nas.description"),
         url: `${seo.url}/synology-qnap-nas-media-organization`,

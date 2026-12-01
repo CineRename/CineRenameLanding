@@ -7,22 +7,8 @@ import {
 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
-import dynamic from "next/dynamic";
 import { trackEvent } from "@/lib/tracking";
-
-const AnimatedBackground = dynamic(
-  () => import("./three/AnimatedBackground"),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="hidden sm:block absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-gradient-to-br from-primary-500/20 via-primary-700/10 to-transparent rounded-full blur-3xl opacity-70"></div>
-        <div className="hidden sm:block absolute bottom-0 right-0 w-[600px] h-[600px] bg-gradient-to-tl from-secondary-500/15 via-secondary-700/10 to-transparent rounded-full blur-3xl opacity-50"></div>
-        <div className="hidden sm:block absolute top-1/3 left-0 w-[420px] h-[420px] bg-gradient-to-r from-primary-700/15 to-transparent rounded-full blur-2xl opacity-40"></div>
-      </div>
-    )
-  }
-);
+import AnimatedBackground from "./three/AnimatedBackground";
 
 const Hero = () => {
   const t = useTranslations();
@@ -49,7 +35,7 @@ const Hero = () => {
           <h1 className="text-3xl sm:text-4xl lg:text-5xl 2xl:text-7xl font-bold text-foreground leading-tight tracking-tight mx-auto">
             <span className="block">
               {t("hero.titleLine1")}
-            </span>
+            </span>{" "}
             <span className="block bg-gradient-to-r from-primary-500 to-primary-300 bg-clip-text text-transparent">
               {t("hero.titleLine2")}
             </span>
@@ -70,6 +56,14 @@ const Hero = () => {
               <Zap className="w-4 h-4 mr-2" />
               {t("hero.cta.main")}
               <ArrowRight className="w-4 h-4 ml-2" />
+            </Link>
+            <Link
+              href="/tools/plex-naming-generator"
+              onClick={() => trackEvent("clic_bouton_hero", { cta: "naming-tool" })}
+              className="inline-flex items-center justify-center px-6 py-4 bg-surface/80 border border-border text-foreground font-semibold rounded-lg hover:border-primary-500/60 hover:text-primary-300 transition-all"
+            >
+              <Sparkles className="w-4 h-4 mr-2 text-primary-400" />
+              {t("hero.cta.namingTool")}
             </Link>
           </div>
         </div>

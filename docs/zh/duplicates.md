@@ -12,7 +12,7 @@ description: "CineRename 影视库重复项深度清理指南：多版本对比�
 2. CineRename 对所有视频文件进行索引，计算质量分数，并按媒体身份进行分组（电影按“标题+年份”，剧集按“剧集名+季数+集数”）。
 3. 结果以**簇 (clusters)** 的形式显示：一个簇 = 指向相同内容的多个文件。
 
-![重复项簇预览](/assets/img/duplicates-clusters.png)
+![重复项簇预览](/assets/img/duplicates-clusters.webp)
 
 ## 质量分数
 

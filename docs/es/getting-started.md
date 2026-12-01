@@ -16,7 +16,7 @@ Esta página te acompaña en tu primer renombrado. Calcula unos **5 minutos** pa
 
 Al iniciar, CineRename abre la pantalla **Studio**. Aquí es donde empieza todo.
 
-<img src="/assets/img/screen-studio.png" alt="Studio CineRename">
+<img src="/assets/img/screen-studio.webp" alt="Estudio de vista previa de CineRename" loading="lazy" decoding="async">
 
 ::: info Previsualizar antes de renombrar
 Los archivos originales se renombran o mueven cuando confirmas la operación. Revisa primero las rutas propuestas en Studio.

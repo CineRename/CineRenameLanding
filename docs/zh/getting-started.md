@@ -16,7 +16,7 @@ description: "CineRename 快速入门教程：从下载安装到即拖即用导�
 
 启动时，CineRename 会打开 **Studio** 屏幕。一切从这里开始。
 
-<img src="/assets/img/screen-studio.png" alt="Studio CineRename">
+<img src="/assets/img/screen-studio.webp" alt="CineRename 工作室界面预览" loading="lazy" decoding="async">
 
 ::: info 重命名前先预览
 确认操作后才会重命名或移动原始文件。请先在 Studio 中检查建议的文件路径。

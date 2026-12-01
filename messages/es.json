@@ -11,18 +11,20 @@
     "faq": "Preguntas",
     "downloadBeta": "Descargar gratis",
     "alternatives": "Alternativas",
-    "guides": "Guías"
+    "guides": "Guías",
+    "namingTool": "Generador"
   },
   "hero": {
     "badge": "Renombrador automático de películas y series",
-    "title": "Renombra películas y series, deja de hacerlo uno por uno.",
-    "titleLine1": "Renombra películas y series,",
-    "titleLine2": "deja de hacerlo uno por uno.",
+    "title": "Renombra películas, series y anime para Plex, Jellyfin y Emby.",
+    "titleLine1": "Renombra películas, series y anime",
+    "titleLine2": "para Plex, Jellyfin y Emby.",
     "subtitle": "Suelta una carpeta. Obtén una biblioteca limpia.",
     "description": "CineRename identifica automáticamente tus películas, series y anime, aplica títulos oficiales, descarga subtítulos y organiza tus carpetas de vídeo para Plex, Jellyfin y Emby.",
     "cta": {
       "main": "Descargar CineRename gratis",
-      "secondary": "Ver una demo"
+      "secondary": "Ver una demo",
+      "namingTool": "Probar generador online"
     },
     "tagline": "Arrastra. Suelta. Biblioteca lista.",
     "subTagline": "Plex, Jellyfin y Emby por fin reconocerán cada episodio.",
@@ -705,6 +707,42 @@
     "vsRenameflow": {
       "title": "CineRename vs RenameFlow: app nativa vs navegador (2026)",
       "description": "Compara CineRename y RenameFlow: potencia nativa desktop y NAS, carpetas vigiladas, subtítulos, duplicados y licencia vitalicia de 30 € frente a 69 €."
+    },
+    "namingTool": {
+      "title": "Generador de nombres Plex y Jellyfin gratis",
+      "description": "Prueba y formatea nombres de películas, series, anime y subtítulos para Plex, Jellyfin, Emby, Kodi e Infuse en tu navegador, 100 % local y sin subidas."
+    },
+    "about": {
+      "title": "Sobre CineRename — Renombrador nativo Rust",
+      "description": "Conoce a Simon Deroche y por qué CineRename se construyó en Rust, Tauri v2 y Svelte 5 como un organizador multimedia local y rápido para Plex y Jellyfin."
+    },
+    "security": {
+      "title": "Seguridad y Privacidad — Proceso 100 % local",
+      "description": "Conoce la arquitectura sin subidas de CineRename, el tráfico de red exacto, las firmas SHA-256 / Minisign y el historial de deshacer en 1 clic."
+    },
+    "vsGrandMediaStation": {
+      "title": "CineRename vs Grand Media Station (2026)",
+      "description": "Compara CineRename vs Grand Media Station: soporte nativo en macOS y Docker/NAS, licencia de 30 € frente a 149,99 $, reembolso en 14 días y velocidad Rust."
+    },
+    "guideFixMatches": {
+      "title": "Corregir errores de detección Plex y Jellyfin",
+      "description": "Soluciona películas no reconocidas, episodios erróneos, especiales Temporada 00 y archivos multiepisodio S01E01-E02 en Plex y Jellyfin paso a paso."
+    },
+    "guideSubtitles": {
+      "title": "Guía de nombres de subtítulos Plex y Jellyfin",
+      "description": "Nombra subtítulos externos .srt y .ass con códigos ISO y etiquetas .forced o .sdh para que Plex, Jellyfin y Kodi elijan la pista correcta al instante."
+    },
+    "guideKodiEmbyInfuse": {
+      "title": "Guía de nombres Kodi, Emby e Infuse (Apple TV)",
+      "description": "Convenciones completas para Kodi, Emby e Infuse en Apple TV y macOS: carpetas de películas, temporadas, etiquetas de ID y archivos locales .nfo."
+    },
+    "guideDuplicates": {
+      "title": "Buscar y borrar películas duplicadas en Plex",
+      "description": "Detecta copias 1080p vs 4K y recupera espacio en tu NAS o disco duro con análisis MediaInfo y vista previa segura antes de eliminar archivos."
+    },
+    "guideCrossPlatform": {
+      "title": "Renombrar películas en Mac, Windows y Linux",
+      "description": "Cómo renombrar por lotes películas, series y archivos MKV en macOS Apple Silicon, Windows 11 y Linux con Homebrew, Microsoft Store, Snap o AppImage."
     }
   },
   "footer": {
@@ -2673,6 +2711,20 @@
           "Interfaz densa y desactualizada",
           "Sin gestión de subtítulos ni duplicados"
         ]
+      },
+      "grandmediastation": {
+        "badge": "Suite Windows y Linux",
+        "description": "Suite de escritorio para Windows y Linux que combina renombrado, transcodificación y subtítulos Whisper IA por 7,99 $/mes o 149,99 $ de por vida sin soporte macOS ni Docker.",
+        "pros": [
+          "Generación local de subtítulos Whisper en GPU y transcodificación integrada",
+          "Integración de escritorio con Plex, Jellyfin y Tautulli",
+          "Prueba inicial con cupo de 25 renombrados y deshacer"
+        ],
+        "cons": [
+          "Sin aplicación para macOS ni versión Docker, Unraid o NAS",
+          "Precio elevado (7,99 $/mes o 149,99 $ de por vida) y sin reembolsos",
+          "Interfaz solo en inglés y enfoque más pesado que un renombrador dedicado"
+        ]
       }
     },
     "verdict": {
@@ -2722,7 +2774,8 @@
       "allComparisons": "Todas nuestras comparativas individuales",
       "howToText": "¿Listo para cambiar? Sigue nuestra guía paso a paso para renombrar tus películas y series para Plex y Jellyfin.",
       "howToLink": "Leer la guía de renombrado",
-      "seeRenameflow": "Ver comparativa vs RenameFlow"
+      "seeRenameflow": "Ver comparativa vs RenameFlow",
+      "seeGms": "Ver comparativa completa CineRename vs Grand Media Station"
     }
   },
   "howToRenamePage": {
@@ -2841,6 +2894,36 @@
         "title": "Unraid y Docker: movimientos atómicos, hardlinks y CLI automática",
         "description": "Instala CineRename mediante la plantilla oficial de Unraid o Docker Compose, conserva hardlinks sin copias lentas y automatiza el staging Pre-Arr.",
         "readTime": "9 min de lectura"
+      },
+      "fixMatches": {
+        "category": "Solución de problemas",
+        "title": "Corregir errores de identificación en Plex y Jellyfin",
+        "description": "Evita que Plex o Jellyfin mezcle películas o ignore especiales. Domina las etiquetas TVDB, Temporada 00, multiepisodios y el Plex Dance.",
+        "readTime": "9 min de lectura"
+      },
+      "subtitles": {
+        "category": "Subtítulos",
+        "title": "Guía de nombres de subtítulos (.forced, .sdh e ISO)",
+        "description": "Vincula archivos .srt y .ass externos para que Plex, Jellyfin y Kodi carguen automáticamente los subtítulos forzados y para sordos.",
+        "readTime": "7 min de lectura"
+      },
+      "kodiEmbyInfuse": {
+        "category": "Reproductores",
+        "title": "Guía de nombres para Kodi, Emby e Infuse (Apple TV)",
+        "description": "Reglas exactas de carpetas, etiquetas de ID y metadatos .nfo locales para Kodi, Emby e Infuse en Apple TV, iPad y macOS.",
+        "readTime": "8 min de lectura"
+      },
+      "duplicates": {
+        "category": "Limpieza",
+        "title": "Encontrar y limpiar películas duplicadas (1080p vs 4K)",
+        "description": "Recupera gigabytes en tus discos y NAS agrupando duplicados, comparando bitrate y HDR, y conservando solo la mejor copia.",
+        "readTime": "7 min de lectura"
+      },
+      "crossPlatform": {
+        "category": "Escritorio y OS",
+        "title": "Renombrar películas y series en Mac, Windows y Linux",
+        "description": "Instalación nativa y flujo de renombrado masivo en macOS (Apple Silicon e Intel con Homebrew), Windows 11 y Linux sin Java.",
+        "readTime": "8 min de lectura"
       }
     },
     "cheatSheet": {
@@ -2864,6 +2947,12 @@
       "title": "¿Cansado de renombrar archivos de vídeo a mano?",
       "subtitle": "CineRename detecta tus películas, series y anime en segundos, aplica estas reglas exactas y descarga subtítulos correspondientes.",
       "button": "Descargar CineRename Gratis"
+    },
+    "toolBanner": {
+      "badge": "Herramienta online gratis",
+      "title": "Prueba tus nombres de Plex y Jellyfin en vivo",
+      "subtitle": "Pega nombres desordenados y previsualiza al instante estructuras válidas para Plex, Jellyfin, Emby, Kodi o Infuse en tu navegador — 100 % local, sin subir nada.",
+      "button": "Abrir generador de nombres"
     }
   },
   "guidePlexJellyfin": {
@@ -3310,15 +3399,15 @@
       "items": [
         {
           "q": "¿Incluye CineRename una CLI como mnamer para cron y NAS?",
-          "answer": "Sí. Ofrecemos comandos preview, rename, organize, auto y schedule con salida --json tanto en escritorio como en binario NAS headless."
+          "a": "Sí. Ofrecemos comandos preview, rename, organize, auto y schedule con salida --json tanto en escritorio como en binario NAS headless."
         },
         {
           "q": "¿Necesito instalar Python para usar CineRename?",
-          "answer": "No. CineRename está compilado en Rust nativo sin ninguna dependencia externa."
+          "a": "No. CineRename está compilado en Rust nativo sin ninguna dependencia externa."
         },
         {
           "q": "¿Puedo probar un renombrado sin alterar el disco?",
-          "answer": "Sí, siempre ves la vista previa primero (en Studio o con cinerename preview) y cada cambio aplicado queda guardado en el historial para deshacer."
+          "a": "Sí, siempre ves la vista previa primero (en Studio o con cinerename preview) y cada cambio aplicado queda guardado en el historial para deshacer."
         }
       ]
     },
@@ -3427,18 +3516,657 @@
       "items": [
         {
           "q": "¿Por qué supera una app nativa a una web para organizar vídeos?",
-          "answer": "El código nativo en Rust procesa discos de varios terabytes, movimientos atómicos, carpetas vigiladas continuas y rutas de red sin límites de memoria del navegador."
+          "a": "El código nativo en Rust procesa discos de varios terabytes, movimientos atómicos, carpetas vigiladas continuas y rutas de red sin límites de memoria del navegador."
         },
         {
           "q": "¿Sube CineRename mis vídeos a algún servidor?",
-          "answer": "Nunca. Todo el procesamiento de archivos es 100 % local en tu dispositivo."
+          "a": "Nunca. Todo el procesamiento de archivos es 100 % local en tu dispositivo."
         },
         {
           "q": "¿Cómo se comparan los precios?",
-          "answer": "CineRename se prueba gratis y ofrece Pro desde 1 €/mes, 5 €/año o 30 € de por vida (hasta 20 equipos), frente a los 69 € de RenameFlow."
+          "a": "CineRename se prueba gratis y ofrece Pro desde 1 €/mes, 5 €/año o 30 € de por vida (hasta 20 equipos), frente a los 69 € de RenameFlow."
         }
       ]
     },
     "ctaButton": "Probar CineRename gratis"
+  },
+  "namingTool": {
+    "eyebrow": "Herramienta interactiva gratis",
+    "title": "Generador de nombres Plex y Jellyfin",
+    "subtitle": "Pega nombres de películas, series, anime o subtítulos para previsualizar al instante rutas limpias compatibles con Plex, Jellyfin, Emby, Kodi e Infuse.",
+    "homeLabel": "Inicio",
+    "toolsLabel": "Guías",
+    "privacyNote": "100 % en tu navegador — no se sube ni se guarda ningún archivo o nombre en ningún servidor.",
+    "serverLabel": "Servidor multimedia",
+    "presetsLabel": "Cargar ejemplos",
+    "presets": {
+      "mixed": "Lote mixto",
+      "movies": "Películas 4K + Edición",
+      "tv": "Series + Especiales",
+      "anime": "Anime Fansub"
+    },
+    "inputLabel": "Nombres sin limpiar (uno por línea, máx. 50)",
+    "inputPlaceholder": "Pega nombres como The.Matrix.1999.1080p.BluRay.x264-GROUP.mkv",
+    "clearLabel": "Limpiar",
+    "options": {
+      "createFolders": "Crear carpetas",
+      "includeMediaInfo": "Mantener tags MediaInfo",
+      "includeEdition": "Etiquetas de edición",
+      "includeProviderId": "Etiquetas de ID"
+    },
+    "outputLabel": "Vista previa válida",
+    "copyAll": "Copiar rutas",
+    "copied": "¡Copiado!",
+    "templateLabel": "Plantillas de tokens equivalentes en CineRename",
+    "movieTemplate": "Plantilla de película",
+    "tvTemplate": "Plantilla de serie",
+    "copyTemplate": "Copiar plantilla",
+    "compliantBadge": "Listo para escáner",
+    "filesProcessed": "archivos",
+    "kindLabels": {
+      "movie": "Película",
+      "episode": "Episodio",
+      "anime": "Anime",
+      "subtitle": "Subtítulo"
+    },
+    "cta": {
+      "title": "¿Necesitas renombrar carpetas reales con 100 o 10.000 archivos?",
+      "subtitle": "Descarga CineRename gratis para consultar TheTVDB, TVmaze, AniList y Kitsu, leer códecs MediaInfo reales, descargar subtítulos y renombrar en local con deshacer en 1 clic.",
+      "button": "Descargar CineRename gratis",
+      "secondary": "Leer la guía completa"
+    },
+    "referenceTitle": "Sintaxis de Plex vs Jellyfin vs Emby vs Kodi vs Infuse",
+    "referenceSubtitle": "Referencia rápida comparando la estructura de carpetas y etiquetas de ID en los cinco servidores principales.",
+    "referenceHeaders": {
+      "server": "Servidor",
+      "movie": "Estructura película",
+      "tv": "Estructura serie",
+      "idTag": "Etiqueta de ID"
+    },
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "question": "¿Esta herramienta online sube mis archivos?",
+        "answer": "No. Solo pegas texto con los nombres y el análisis ocurre por completo en JavaScript dentro de tu navegador. Ningún archivo ni nombre sale de tu equipo."
+      },
+      {
+        "question": "¿Qué diferencia hay con la aplicación de escritorio CineRename?",
+        "answer": "Este probador web formatea solo a partir del texto pegado. La app CineRename conecta con TheTVDB, TVmaze, AniList, Kitsu y OpenSubtitles, analiza códecs MediaInfo reales, mueve archivos de forma atómica y ofrece deshacer en 1 clic."
+      },
+      {
+        "question": "¿Cómo se escriben las etiquetas de ID en Plex frente a Jellyfin?",
+        "answer": "Plex usa llaves como {tvdb-81189} o {tmdb-603}, Jellyfin usa corchetes con guion como [tvdbid-81189] y Emby usa el signo igual como [tvdbid=81189]."
+      },
+      {
+        "question": "¿Admite archivos multiepisodio y especiales?",
+        "answer": "Sí. Los archivos multiepisodio como S04E01-E02 mantienen el rango completo y los episodios de Temporada 00 (S00E01) van a la carpeta Specials en Plex y Jellyfin."
+      },
+      {
+        "question": "¿Reconoce subtítulos externos como .es.forced.srt?",
+        "answer": "Sí. Los códigos de idioma (.es, .en, .fr, .zh) y banderas (.forced, .sdh, .default) se conservan vinculados al nombre limpio del vídeo."
+      }
+    ]
+  },
+  "aboutPage": {
+    "eyebrow": "Sobre CineRename",
+    "title": "Diseñado para bibliotecas multimedia limpias y rápidas",
+    "subtitle": "CineRename es una aplicación independiente y local creada en Rust, Tauri v2 y Svelte 5 para Windows, macOS, Linux, NAS y Docker.",
+    "story": {
+      "title": "Por qué existe CineRename",
+      "p1": "Las bibliotecas de películas, series y anime crecen rápido, y los nombres desordenados rompen los escáneres de Plex, Jellyfin, Emby y Kodi. Las alternativas clásicas dependían de pesados entornos Java, se limitaban a un solo sistema o a pestañas del navegador, o cobraban precios desproporcionados.",
+      "p2": "CineRename nació para ofrecer rendimiento nativo en Rust, una vista previa visual Studio antes/después, gestión integrada de OpenSubtitles y duplicados, y automatización real en NAS/Docker — manteniendo el 100 % de tus vídeos en tu propio equipo a un precio justo.",
+      "founderRole": "Fundador y desarrollador principal"
+    },
+    "pillarsTitle": "Principios de ingeniería",
+    "pillars": [
+      {
+        "title": "Velocidad nativa en Rust, sin JVM",
+        "body": "Construido en Rust con una interfaz ligera Svelte 5 + Tauri v2. Arranca al instante, maneja colecciones de varios terabytes y ofrece binarios nativos para x64 y Apple Silicon."
+      },
+      {
+        "title": "100 % local y reversible",
+        "body": "Tus archivos de vídeo nunca salen de tu equipo o NAS. Cada lote se previsualiza antes de tocar el disco, se registra en SQLite y se puede deshacer en 1 clic."
+      },
+      {
+        "title": "Studio de escritorio + NAS Headless",
+        "body": "Usa la interfaz visual en Windows, macOS y Linux, o ejecuta el mismo motor Rust mediante CLI, carpetas vigiladas, Docker, Synology/QNAP o nuestra plantilla oficial de Unraid."
+      },
+      {
+        "title": "Transparente y verificable",
+        "body": "Sumas SHA-256 públicas, firmas Minisign en actualizaciones, historial público de cambios, tap de Homebrew, repositorio de Unraid y soporte directo en Discord y GitHub."
+      }
+    ],
+    "architecture": {
+      "title": "Arquitectura técnica y ecosistema",
+      "subtitle": "Cada componente está elegido por su fiabilidad en grandes volúmenes y coherencia multiplataforma.",
+      "items": [
+        {
+          "label": "Motor principal",
+          "value": "Rust (cinerename-core) con movimientos atómicos, enlaces duros y recuperación tras fallos"
+        },
+        {
+          "label": "Interfaz de escritorio",
+          "value": "Tauri v2 + Svelte 5 (webview nativa, sin Electron ni Java)"
+        },
+        {
+          "label": "Proveedores de metadatos",
+          "value": "TheTVDB, TVmaze, AniList, Kitsu y OpenSubtitles"
+        },
+        {
+          "label": "Distribución",
+          "value": "GitHub Releases, Microsoft Store, Snap Store, Homebrew Tap, Unraid y Docker"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Prueba CineRename en tu propia biblioteca",
+      "subtitle": "Descarga gratuita sin registro — pasa a Pro solo si necesitas lotes diarios ilimitados o automatización en segundo plano.",
+      "download": "Descargar gratis",
+      "security": "Ver modelo de seguridad"
+    }
+  },
+  "securityPage": {
+    "eyebrow": "Seguridad y Privacidad",
+    "title": "Procesamiento 100 % local. Cero subida de vídeos.",
+    "subtitle": "Desglose transparente de cómo CineRename opera en tu almacenamiento, qué viaja por la red y cómo verificar cada versión.",
+    "guarantees": [
+      {
+        "title": "Nunca se sube ningún vídeo",
+        "body": "El escaneo, el análisis MediaInfo, el cálculo de hashes, la detección de duplicados y los renombrados ocurren por completo en local en Rust."
+      },
+      {
+        "title": "Operaciones registradas y deshacer en 1 clic",
+        "body": "CineRename muestra una vista previa antes/después y guarda cada cambio en un diario SQLite local para recuperarse ante interrupciones y deshacer en un clic."
+      },
+      {
+        "title": "Actualizaciones verificadas criptográficamente",
+        "body": "Las actualizaciones directas se validan con la clave pública Minisign integrada, y cada versión en GitHub incluye sumas SHA-256 de cada instalador."
+      },
+      {
+        "title": "Credenciales en el llavero del sistema",
+        "body": "Claves API opcionales, tokens de clientes de descarga y licencias se guardan en el llavero seguro del sistema operativo, nunca en texto plano."
+      }
+    ],
+    "network": {
+      "title": "Transparencia de red exacta",
+      "subtitle": "Esto es exactamente lo que CineRename envía por HTTPS al buscar metadatos online — y lo que jamás se transmite.",
+      "headers": {
+        "target": "Servicio",
+        "sent": "Enviado al usarse",
+        "neverSent": "Nunca enviado"
+      },
+      "rows": [
+        {
+          "target": "TheTVDB / TVmaze / AniList / Kitsu",
+          "sent": "Título detectado, año, número de temporada/episodio e idioma",
+          "neverSent": "Bytes de vídeo, rutas completas, archivos personales o inventarios"
+        },
+        {
+          "target": "OpenSubtitles",
+          "sent": "Hash OpenSubtitles de 64 KB, tamaño de archivo, título e idioma",
+          "neverSent": "Flujos de vídeo, pistas de audio ni otros archivos del disco"
+        },
+        {
+          "target": "Lemon Squeezy (solo Pro)",
+          "sent": "Clave de licencia e identificador de dispositivo al activar",
+          "neverSent": "Nombres de películas, carpetas ni contenido de tu biblioteca"
+        },
+        {
+          "target": "GitHub Releases (Actualizador)",
+          "sent": "Versión actual de la app, sistema operativo y arquitectura CPU",
+          "neverSent": "Datos personales, rutas locales ni credenciales"
+        }
+      ]
+    },
+    "verification": {
+      "title": "Verifica tus descargas y reporta vulnerabilidades",
+      "body": "Cada lanzamiento en GitHub publica archivos SHA256SUMS y firmas Minisign (.sig) para verificar la integridad antes de instalar. Si encuentras un fallo de seguridad, infórmalo de forma responsable mediante nuestra política."
+    },
+    "faqTitle": "Preguntas sobre seguridad y privacidad",
+    "faq": [
+      {
+        "question": "¿Puede CineRename funcionar sin internet?",
+        "answer": "Sí. El renombrado con plantillas locales, el análisis MediaInfo, las sumas de comprobación, la detección de duplicados y el deshacer funcionan sin conexión."
+      },
+      {
+        "question": "¿Por qué Windows o macOS muestran un aviso en descargas directas?",
+        "answer": "Las descargas directas de GitHub usan firma ad-hoc gratuita sin certificados de pago Apple Developer ID o EV. Puedes usar Microsoft Store, Snap Store o comprobar los hashes SHA-256 en GitHub Releases."
+      },
+      {
+        "question": "¿Dónde se guardan mi base de datos y ajustes?",
+        "answer": "Todo permanece en la carpeta estándar local del sistema (AppData en Windows, ~/Library/Application Support en macOS, ~/.local/share en Linux o el volumen /config en Docker)."
+      }
+    ],
+    "cta": {
+      "title": "Prueba CineRename con total tranquilidad",
+      "subtitle": "Comienza gratis, revisa cada cambio antes de tocar el disco y mantén el control total.",
+      "download": "Descargar CineRename"
+    }
+  },
+  "comparisonGrandMediaStation": {
+    "eyebrow": "Comparativa",
+    "title": "CineRename vs Grand Media Station",
+    "subtitle": "Grand Media Station es una suite solo para Windows y Linux a 7,99 $/mes o 149,99 $ de por vida sin versión macOS ni Docker. CineRename funciona en Windows, macOS, Linux, Unraid y Docker desde 1 €/mes o 30 € de por vida.",
+    "summary": {
+      "cards": [
+        {
+          "title": "Incluye macOS, Unraid y Docker",
+          "description": "Grand Media Station solo ofrece escritorio en Windows y Linux. CineRename funciona de forma nativa en macOS (Apple Silicon e Intel + Homebrew), Windows, Linux, NAS, Unraid y Docker."
+        },
+        {
+          "title": "5 veces más económico (30 € vs 149,99 $)",
+          "description": "CineRename Pro cuesta 1 €/mes, 5 €/año o 30 € de por vida hasta 20 dispositivos con garantía de 14 días, frente a 7,99 $/mes o 149,99 $ sin reembolsos."
+        },
+        {
+          "title": "Anime y plantillas programables",
+          "description": "Coincidencia nativa con AniList y Kitsu, numeración absoluta de anime, tokens MediaInfo y motor de plantillas QuickJS para Plex y Jellyfin."
+        }
+      ]
+    },
+    "table": {
+      "caption": "Comparación de funciones y precios entre CineRename y Grand Media Station",
+      "headers": {
+        "feature": "Criterio",
+        "cineRename": "CineRename",
+        "competitor": "Grand Media Station"
+      },
+      "rows": [
+        {
+          "label": "Plataformas compatibles",
+          "cineRename": "Windows, macOS (Apple Silicon e Intel), Linux (AppImage, .deb, .rpm, Snap), NAS x64/ARM64, Unraid y Docker.",
+          "competitor": "Solo Windows 10/11 y Linux AppImage (sin app de macOS ni contenedor Docker/Unraid).",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "Precios y reembolso",
+          "cineRename": "Versión gratis + Pro a 1 €/mes, 5 €/año o 30 € de por vida (20 dispositivos) con reembolso en 14 días.",
+          "competitor": "Prueba con cupo + 7,99 $/mes (3 dispositivos) o 149,99 $ de por vida sin reembolsos.",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "Automatización NAS y CLI",
+          "cineRename": "Binarios NAS estáticos, plantilla Unraid, imágenes Docker, programador CLI y carpetas vigiladas.",
+          "competitor": "Solo aplicación gráfica de escritorio — sin versión headless para Docker/NAS.",
+          "tone": "warning",
+          "highlight": true
+        },
+        {
+          "label": "Anime y subtítulos",
+          "cineRename": "TheTVDB, TVmaze, AniList, Kitsu (orden absoluto y temporadas) + búsqueda por hash en OpenSubtitles.",
+          "competitor": "Coincidencia Plex/Jellyfin + generación local de subtítulos Whisper IA y transcodificación.",
+          "tone": "good",
+          "highlight": false
+        },
+        {
+          "label": "Idiomas de la interfaz",
+          "cineRename": "Interfaz y documentación completas en español, inglés, francés y chino.",
+          "competitor": "Solo en inglés.",
+          "tone": "warning",
+          "highlight": false
+        },
+        {
+          "label": "Seguridad y deshacer",
+          "cineRename": "Vista previa visual Studio, diario SQLite, deshacer en 1 clic y checksums SHA-256/SFV.",
+          "competitor": "Vista previa interactiva, historial de deshacer y registro de copias.",
+          "tone": "good",
+          "highlight": false
+        }
+      ]
+    },
+    "choose": {
+      "cards": [
+        {
+          "title": "Por qué elegir CineRename:",
+          "items": [
+            "Usas macOS (Apple Silicon o Intel), Unraid, NAS Synology/QNAP o contenedores Docker.",
+            "Buscas un precio justo (1 €/mes, 5 €/año o 30 € de por vida en 20 dispositivos) con garantía de 14 días.",
+            "Organizas anime con AniList/Kitsu y orden absoluto, y prefieres interfaz en español.",
+            "Prefieres un renombrador Rust rápido y enfocado sin pagar 150 $ por herramientas de transcodificación."
+          ]
+        },
+        {
+          "title": "Cuándo puede encajar Grand Media Station:",
+          "items": [
+            "Solo usas escritorio Windows o Linux y necesitas generar subtítulos con Whisper en tu GPU.",
+            "Quieres transcodificación de vídeo e integración con Tautulli dentro de la misma suite.",
+            "Prefieres un cupo puntual de 25 renombrados en la prueba inicial."
+          ]
+        }
+      ]
+    },
+    "verdict": {
+      "title": "El veredicto",
+      "description": "Grand Media Station añade extras como generación de subtítulos Whisper y transcodificación, pero deja fuera a macOS y Docker y cuesta 7,99 $/mes o 149,99 $ sin reembolso. Si buscas un renombrador nativo en Rust para Windows, Mac, Linux, Unraid y NAS con subtítulos, duplicados y deshacer en 1 clic por 30 € de por vida, CineRename ofrece un valor muy superior."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Funciona Grand Media Station en macOS o Docker?",
+          "a": "No. Actualmente solo ofrece instaladores de escritorio para Windows y Linux AppImage. CineRename funciona de forma nativa en macOS (Apple Silicon e Intel + Homebrew), Windows, Linux, NAS, Unraid y Docker."
+        },
+        {
+          "q": "¿Cuánto más barato es CineRename frente a Grand Media Station?",
+          "a": "CineRename Pro cuesta 1 €/mes, 5 €/año o 30 € de por vida para hasta 20 dispositivos con 14 días de reembolso, frente a 7,99 $/mes o 149,99 $ sin reembolso en Grand Media Station."
+        },
+        {
+          "q": "¿Incluye CineRename detección de duplicados y deshacer?",
+          "a": "Sí. CineRename agrupa duplicados por calidad (resolución, HDR y códecs MediaInfo), descarga subtítulos OpenSubtitles, verifica checksums y deshace lotes en 1 clic."
+        }
+      ]
+    },
+    "ctaButton": "Probar CineRename gratis"
+  },
+  "guideFixMatches": {
+    "title": "Cómo corregir errores de identificación en Plex y Jellyfin (2026)",
+    "subtitle": "Soluciona películas combinadas por error, episodios faltantes, especiales de Temporada 00 y archivos multiepisodio S01E01-E02 en Plex y Jellyfin.",
+    "readTime": "9 min de lectura",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Guía de nombres Plex y Jellyfin",
+    "nextGuideTitle": "Guía de nombres de subtítulos",
+    "sections": [
+      {
+        "id": "why-scanners-fail",
+        "title": "1. Por qué Plex y Jellyfin identifican mal una película o episodio",
+        "content": "Los escáneres de Plex y Jellyfin leen tu estructura de carpetas y nombres de archivo para consultar bases de datos online. Si dos títulos coinciden (Dune 1984 vs Dune 2021, The Office UK vs US), la falta del año o etiquetas de descarga desordenadas obligan al escáner a adivinar.\n\nOtro fallo común son los metadatos incrustados en archivos MP4/M4V: si tienes activada la opción «Preferir metadatos locales», una etiqueta interna basura sobrescribirá incluso un nombre de archivo perfecto.",
+        "examples": [
+          {
+            "bad": "Peliculas/Dune.2160p.WEB-DL.x265-GROUP.mkv",
+            "good": "Peliculas/Dune (2021) {tmdb-438631}/Dune (2021) {tmdb-438631}.mkv",
+            "explanation": "El año y la etiqueta de ID evitan que Plex fusione las versiones de 1984 y 2021."
+          },
+          {
+            "bad": "Series/The Office/S01E01.mkv",
+            "good": "Series/The Office (US) (2005) {tvdb-73244}/Season 01/The Office (US) - S01E01 - Pilot.mkv",
+            "explanation": "Distingue remakes con el mismo nombre usando año e ID de TheTVDB."
+          }
+        ],
+        "callout": {
+          "type": "warning",
+          "title": "Desactiva «Preferir metadatos locales» en archivos MP4",
+          "text": "En Plex (Biblioteca -> Gestionar -> Editar -> Avanzado), desmarca esta casilla salvo que edites manualmente tus etiquetas MP4."
+        }
+      },
+      {
+        "id": "provider-id-tags",
+        "title": "2. Fijar coincidencias exactas con etiquetas de ID",
+        "content": "Cuando un remake o documental sigue fallando, añade el identificador TMDB o TVDB directamente al nombre de la carpeta y del archivo. Plex, Jellyfin y Emby respetan estas etiquetas sin búsqueda aproximada.",
+        "codeBlocks": [
+          {
+            "title": "Sintaxis de etiquetas de ID en Plex, Jellyfin y Emby",
+            "code": "# Plex (llaves)\nMovies/The Thing (1982) {tmdb-1091}/The Thing (1982) {tmdb-1091}.mkv\nTV Shows/Doctor Who (2005) {tvdb-78804}/Season 01/Doctor Who (2005) - S01E01 - Rose.mkv\n\n# Jellyfin (corchetes con guion)\nMovies/The Thing (1982) [tmdbid-1091]/The Thing (1982) [tmdbid-1091].mkv\nShows/Doctor Who (2005) [tvdbid-78804]/Season 01/Doctor Who (2005) - S01E01 - Rose.mkv\n\n# Emby (corchetes con igual)\nTV/Doctor Who (2005) [tvdbid=78804]/Season 01/Doctor Who (2005) - S01E01 - Rose.mkv"
+          }
+        ]
+      },
+      {
+        "id": "multi-episode-specials",
+        "title": "3. Archivos multiepisodio (S01E01-E02) y Especiales (Season 00)",
+        "content": "Los episodios dobles y los especiales son la causa principal de capítulos ausentes. Usa rangos con guion (S04E01-E02) para archivos multiepisodio y coloca los especiales en la carpeta Specials (o Season 00) usando el código oficial S00Exx de TheTVDB.",
+        "examples": [
+          {
+            "bad": "Series/The Office/Season 4/4x01-02 Fun Run.mkv",
+            "good": "Series/The Office (US) (2005)/Season 04/The Office (US) - S04E01-E02 - Fun Run.mkv",
+            "explanation": "El formato SxxEyy-Ezz muestra ambos episodios en Plex y Jellyfin."
+          },
+          {
+            "bad": "Series/Sherlock/Bonus/The Abominable Bride.mkv",
+            "good": "Series/Sherlock (2010)/Specials/Sherlock - S00E04 - The Abominable Bride.mkv",
+            "explanation": "Asignar S00Exx dentro de Specials garantiza carátulas y orden correctos."
+          }
+        ]
+      },
+      {
+        "id": "plex-dance-jellyfin-identify",
+        "title": "4. Forzar una actualización limpia: Plex Dance e Identificar en Jellyfin",
+        "content": "Si Plex mantiene un error en caché tras renombrar, haz el «Plex Dance»: mueve la carpeta fuera de la biblioteca, escanea, vacía la papelera, limpia paquetes y vuelve a mover la carpeta limpia.\n\nEn Jellyfin, abre el menú de tres puntos, pulsa Identificar, pega el ID exacto de TVDB/TMDB y marca «Reemplazar imágenes existentes».",
+        "callout": {
+          "type": "tip",
+          "title": "Valida tus nombres antes de escanear",
+          "text": "Usa el generador online de CineRename o la vista previa de Studio antes de añadir nuevas carpetas a tu servidor."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Por qué Plex combinó dos películas distintas bajo la misma carátula?",
+        "answer": "Ocurre cuando ambos archivos se resuelven al mismo ID (por falta de año). Usa «Dividir» en Plex, renombra ambas carpetas con su año y etiqueta {tmdb-ID}, y actualiza metadatos."
+      },
+      {
+        "question": "¿La carpeta de especiales debe llamarse 'Specials' o 'Season 00'?",
+        "answer": "Tanto Plex como Jellyfin reconocen ambos nombres siempre que los archivos lleven S00E01, S00E02, etc."
+      },
+      {
+        "question": "¿Puede CineRename corregir carpetas mal nombradas en todo mi NAS?",
+        "answer": "Sí. Arrastra tus carpetas a CineRename Studio (o usa el CLI/Carpetas vigiladas), revisa cada coincidencia con TheTVDB, TVmaze, AniList o Kitsu y aplica con deshacer en 1 clic."
+      }
+    ]
+  },
+  "guideSubtitles": {
+    "title": "Guía de nombres de subtítulos para Plex, Jellyfin y Kodi (.forced, .sdh e ISO)",
+    "subtitle": "Nombra tus subtítulos externos .srt, .ass y .vtt con códigos de idioma ISO y etiquetas .forced o .sdh para que se carguen automáticamente.",
+    "readTime": "7 min de lectura",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Corregir errores en Plex y Jellyfin",
+    "nextGuideTitle": "Guía Kodi, Emby e Infuse",
+    "sections": [
+      {
+        "id": "basename-rule",
+        "title": "1. La regla del nombre base idéntico",
+        "content": "Los subtítulos externos (.srt, .ass, .vtt) deben compartir exactamente el mismo nombre base que el archivo de vídeo y estar en la misma carpeta. Cualquier diferencia mínima hace que Plex, Jellyfin o Kodi ignore el subtítulo.",
+        "examples": [
+          {
+            "bad": "Dune (2021).mkv  +  Dune.2021.Spanish.Forced.srt",
+            "good": "Dune (2021).mkv  +  Dune (2021).es.forced.srt",
+            "explanation": "Nombre exacto + código .es + etiqueta .forced para diálogos en idiomas extranjeros."
+          },
+          {
+            "bad": "Breaking Bad - S01E01 - Pilot.mkv  +  subs_es.srt",
+            "good": "Breaking Bad - S01E01 - Pilot.mkv  +  Breaking Bad - S01E01 - Pilot.es.srt",
+            "explanation": "Usar el nombre exacto con .es muestra la pista correctamente como «Español»."
+          }
+        ]
+      },
+      {
+        "id": "iso-codes-flags",
+        "title": "2. Códigos de idioma ISO y banderas (.forced, .sdh, .default)",
+        "content": "Añade un código ISO 639-1 de dos letras (.es, .en, .fr, .zh) o ISO 639-2 (.spa, .eng) antes de la extensión, seguido de las banderas opcionales.",
+        "codeBlocks": [
+          {
+            "title": "Ejemplos estándar de subtítulos externos",
+            "code": "# Subtítulos completos\nInception (2010).es.srt\nInception (2010).en.srt\n\n# Subtítulos forzados (solo diálogos extranjeros / carteles)\nAvatar (2009).es.forced.srt\nAvatar (2009).en.forced.srt\n\n# SDH (personas con discapacidad auditiva)\nThe Batman (2022).es.sdh.srt\n\n# Pista predeterminada (Jellyfin / Emby / Kodi)\nParasite (2019).es.default.srt"
+          }
+        ],
+        "callout": {
+          "type": "tip",
+          "title": "Guarda siempre tus subtítulos en UTF-8",
+          "text": "Los tildes rotos (Ã¡, Ã±) aparecen cuando el archivo usa Latin-1 o Windows-1252 en lugar de UTF-8."
+        }
+      },
+      {
+        "id": "auto-linked-renaming",
+        "title": "3. Renombrado vinculado y descarga precisa con OpenSubtitles",
+        "content": "CineRename detecta automáticamente los subtítulos vinculados y los renombra junto a su vídeo en una sola operación atómica.\n\nSi faltan subtítulos, la integración con OpenSubtitles calcula el hash local de 64 KB del vídeo para encontrar subtítulos sincronizados al fotograma sin subir tus películas."
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es mejor usar .es.srt o .spa.srt?",
+        "answer": "Ambos funcionan en Plex, Jellyfin, Emby y Kodi. Los códigos ISO 639-1 de dos letras (.es, .en, .fr) son más breves y universalmente aceptados."
+      },
+      {
+        "question": "¿Qué diferencia hay entre .forced y .default?",
+        "answer": ".forced solo muestra traducciones de diálogos extranjeros incluso con los subtítulos desactivados; .default activa la pista completa por defecto."
+      },
+      {
+        "question": "¿CineRename renombra automáticamente mis archivos .srt y .ass existentes?",
+        "answer": "Sí. Al activar el renombrado vinculado, cada archivo .srt, .ass o .vtt adopta automáticamente el nuevo nombre conservando idioma y etiquetas .forced/.sdh."
+      }
+    ]
+  },
+  "guideKodiEmbyInfuse": {
+    "title": "Guía de nombres para Kodi, Emby e Infuse (Apple TV y macOS) + NFO (2026)",
+    "subtitle": "Organiza películas, series, etiquetas de ID y archivos locales .nfo para una reproducción impecable en Kodi, Emby e Infuse en Apple TV, iPad y Mac.",
+    "readTime": "8 min de lectura",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Guía de nombres de subtítulos",
+    "nextGuideTitle": "Limpiar películas duplicadas",
+    "sections": [
+      {
+        "id": "kodi-conventions",
+        "title": "1. Carpetas en Kodi, carátulas locales y archivos .nfo",
+        "content": "Kodi brilla con metadatos locales: lee movie.nfo, tvshow.nfo y archivos poster.jpg / fanart.jpg directamente desde tu NAS o disco. Colocar cada película en su propia carpeta evita conflictos de imágenes y acelera el escaneo.",
+        "codeBlocks": [
+          {
+            "title": "Estructura recomendada para Kodi con NFO",
+            "code": "Movies/\n  Interstellar (2014)/\n    Interstellar (2014).mkv\n    Interstellar (2014).nfo\n    poster.jpg\n    fanart.jpg\n\nTV Shows/\n  Andor (2022)/\n    tvshow.nfo\n    poster.jpg\n    Season 01/\n      Andor.S01E01.Kassa.mkv\n      Andor.S01E01.Kassa.nfo"
+          }
+        ]
+      },
+      {
+        "id": "emby-conventions",
+        "title": "2. Reglas de Emby y etiquetas [tvdbid=...]",
+        "content": "Emby comparte casi todas las reglas de Jellyfin y Plex, pero prefiere el signo igual en los identificadores: [tmdbid=157336] para películas y [tvdbid=393189] para series.",
+        "examples": [
+          {
+            "bad": "Movies/Blade Runner 4K/BR_2049_UHD.mkv",
+            "good": "Movies/Blade Runner 2049 (2017) [tmdbid=335984]/Blade Runner 2049 (2017) - 4K HDR.mkv",
+            "explanation": "Emby agrupa múltiples resoluciones en un único menú desplegable cuando comparten prefijo exacto."
+          }
+        ]
+      },
+      {
+        "id": "infuse-apple-tv",
+        "title": "3. Infuse en Apple TV, iPad y macOS (SMB/NFS directo)",
+        "content": "Infuse es el reproductor preferido en Apple TV y Mac para reproducir directamente desde carpetas SMB/NFS en Synology, QNAP o Unraid sin servidor de transcodificación. Como Infuse identifica directamente desde el nombre del archivo, usar Título (Año) y Serie S01E01 garantiza carátulas al instante y reproducción Dolby Vision.",
+        "callout": {
+          "type": "info",
+          "title": "Una estructura universal válida en los 5 reproductores",
+          "text": "Usar 'Movies/Título (Año)/Título (Año).mkv' y 'TV Shows/Serie (Año)/Season 01/Serie - S01E01 - Episodio.mkv' funciona a la vez en Plex, Jellyfin, Emby, Kodi e Infuse."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿CineRename puede generar archivos .nfo y descargar carátulas para Kodi y Jellyfin?",
+        "answer": "Sí. CineRename ofrece generación opcional de archivos .nfo y descarga local de pósters junto a tus archivos renombrados."
+      },
+      {
+        "question": "¿Necesita Infuse un servidor Plex o Jellyfin?",
+        "answer": "No. Infuse lee directamente carpetas SMB, NFS o WebDAV, por lo que unos nombres limpios de CineRename aseguran coincidencias instantáneas."
+      },
+      {
+        "question": "¿Puedo compartir la misma carpeta NAS entre Plex, Jellyfin, Kodi e Infuse?",
+        "answer": "Sí. Los perfiles estándar de CineRename generan una estructura universal compatible con los cuatro a la vez."
+      }
+    ]
+  },
+  "guideDuplicates": {
+    "title": "Cómo encontrar y borrar películas y episodios duplicados (1080p vs 4K)",
+    "subtitle": "Detecta copias repetidas en Plex y Jellyfin, compara códecs y HDR con MediaInfo y recupera gigabytes en tu NAS con total seguridad.",
+    "readTime": "7 min de lectura",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Guía Kodi, Emby e Infuse",
+    "nextGuideTitle": "Renombrar en Mac, Windows y Linux",
+    "sections": [
+      {
+        "id": "why-duplicates-happen",
+        "title": "1. Por qué se acumulan películas duplicadas en tu NAS",
+        "content": "Con el tiempo toda biblioteca acumula copias repetidas: actualizas una película 1080p a 4K HDR sin borrar la anterior, descargas un BluRay además del WEB-DL o duplicas carpetas entre discos.\n\nPlex oculta estos duplicados tras una pequeña insignia azul «2», consumiendo cientos de gigabytes sin avisarte."
+      },
+      {
+        "id": "comparing-quality",
+        "title": "2. Elegir qué copia conservar (resolución, HDR, bitrate y audio)",
+        "content": "No borres nunca duplicados fijándote solo en el tamaño: un archivo 4K HDR10 x265 de 8 GB suele superar a un 1080p x264 de 12 GB, y conviene comprobar que conserva tu pista de audio preferida.\n\nInspecciona siempre los metadatos reales con MediaInfo antes de eliminar nada.",
+        "examples": [
+          {
+            "bad": "Duplicado: Movie.2023.1080p.WEB-DL.x264 (4.2 GB) + Movie.2023.2160p.UHD.x265.HDR10 (14.8 GB)",
+            "good": "Grupo detectado -> Conservar 2160p HDR10 x265 -> Enviar copia 1080p redundante a la papelera",
+            "explanation": "Comparar pistas reales de MediaInfo evita borrar por error la mejor versión."
+          }
+        ]
+      },
+      {
+        "id": "cinerename-duplicate-clusters",
+        "title": "3. Limpieza segura con grupos de duplicados en CineRename",
+        "content": "El detector de duplicados de CineRename agrupa localmente películas y episodios repetidos (aunque tengan nombres muy distintos) y muestra resolución, códec, tamaño y duración mediante MediaInfo.\n\nNada se borra automáticamente sin tu confirmación: conservas ediciones distintas (Director's Cut, IMAX) y eliminas solo copias sobrantes.",
+        "callout": {
+          "type": "warning",
+          "title": "Cuidado con los hardlinks de clientes torrent",
+          "text": "Si Sonarr/Radarr utiliza hardlinks, dos rutas pueden apuntar al mismo bloque físico sin ocupar espacio doble. Analiza tu biblioteca separada de la carpeta de descargas activas."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Detecta CineRename duplicados si los nombres de archivo son distintos?",
+        "answer": "Sí. CineRename normaliza título, año y temporada/episodio junto con MediaInfo para agrupar copias idénticas independientemente del formato del nombre."
+      },
+      {
+        "question": "¿Conviene mantener 1080p y 4K a la vez en Plex?",
+        "answer": "Solo si compartes tu servidor con usuarios remotos en un NAS que no puede transcodificar 4K HDR."
+      },
+      {
+        "question": "¿CineRename borra archivos sin preguntar?",
+        "answer": "No. Siempre revisas cada grupo de duplicados y decides manualmente qué copia conservar."
+      }
+    ]
+  },
+  "guideCrossPlatform": {
+    "title": "Cómo renombrar películas y series por lotes en macOS, Windows y Linux (2026)",
+    "subtitle": "Configuración nativa paso a paso para renombrar archivos MKV, MP4 y subtítulos en Mac (Apple Silicon e Intel), Windows 11 y Linux sin Java.",
+    "readTime": "8 min de lectura",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Limpiar películas duplicadas",
+    "nextGuideTitle": "Guía NAS Synology y QNAP",
+    "sections": [
+      {
+        "id": "macos-apple-silicon",
+        "title": "1. Renombrar películas y series en macOS (Apple Silicon e Intel)",
+        "content": "La herramienta integrada del Finder de macOS solo permite buscar y reemplazar texto simple: no consulta títulos de episodios ni crea carpetas de temporadas para Plex o Infuse.\n\nCineRename ofrece binarios Rust nativos para Apple Silicon (M1/M2/M3/M4) e Intel además de un tap oficial de Homebrew.",
+        "codeBlocks": [
+          {
+            "title": "Instalar CineRename en macOS con Homebrew",
+            "code": "brew tap cinerename/cinerename\nbrew install --cask cinerename"
+          }
+        ],
+        "callout": {
+          "type": "info",
+          "title": "Nota de Gatekeeper en descargas .dmg directas",
+          "text": "Las compilaciones directas de GitHub usan firma ad-hoc gratuita. En el primer inicio, autoriza la app en Ajustes del Sistema -> Privacidad y seguridad (o instala mediante Homebrew)."
+        }
+      },
+      {
+        "id": "windows-11",
+        "title": "2. Renombrado masivo de MKV y MP4 en Windows 10 y 11",
+        "content": "En Windows, CineRename está disponible en la Microsoft Store oficial (firmada y con actualización automática) y como instalador .exe, .msi o paquete portable .zip.\n\nCineRename limpia automáticamente caracteres prohibidos en Windows (: * ? \" < > |) para evitar errores al mover archivos en NTFS o recursos compartidos SMB."
+      },
+      {
+        "id": "linux-desktop-cli",
+        "title": "3. Linux de escritorio y servidor (AppImage, .deb, .rpm, Snap y CLI)",
+        "content": "En Linux cuentas con paquetes nativos sin Java: Snap Store, .deb para Ubuntu/Debian, .rpm para Fedora, AppImage portable o binarios estáticos CLI y Docker para servidores.",
+        "codeBlocks": [
+          {
+            "title": "Instalar en Linux vía Snap o probar en CLI",
+            "code": "# Snap Store\nsudo snap install cinerename\n\n# Vista previa CLI sin modificar archivos\ncinerename preview /media/downloads --profile plex"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿CineRename es nativo en Mac Apple Silicon M1, M2, M3 y M4?",
+        "answer": "Sí. CineRename compila binarios ARM64 nativos en Rust (junto a versiones Intel x64), sin Rosetta ni Java."
+      },
+      {
+        "question": "¿Cómo gestiona CineRename caracteres no válidos en Windows?",
+        "answer": "Limpia automáticamente todos los caracteres reservados (: ? * \" < > |) y puntos finales para mantener tu biblioteca 100 % compatible entre Windows, macOS, Linux y NAS."
+      },
+      {
+        "question": "¿Sirve una misma licencia Pro en mi Mac, PC Windows y NAS Linux?",
+        "answer": "Sí. Cada licencia Pro es multiplataforma y cubre hasta 20 dispositivos personales."
+      }
+    ]
   }
 }

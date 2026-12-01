@@ -3,7 +3,7 @@ layout: home
 
 hero:
   name: CineRename
-  text: Documentation
+  text: 官方文档
   tagline: 重命名并组织您的电影、剧集和动漫 — 完全在您的本地机器上完成。
   image:
     src: /favicon.svg

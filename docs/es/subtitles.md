@@ -13,7 +13,7 @@ CineRename integra un módulo dedicado a la **búsqueda, previsualización, desc
 Antes de descargar, el botón **Mostrar** abre un reproductor de texto integrado.
 Puedes leer las líneas, inspeccionar marcas de tiempo y usar la barra de búsqueda antes de guardar un candidato junto al video.
 
-![Visor de subtítulos](/assets/img/subtitle-visualizer.png)
+![Visor de subtítulos](/assets/img/subtitle-visualizer.webp)
 
 ## Opciones de nombrado
 

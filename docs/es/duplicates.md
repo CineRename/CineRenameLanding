@@ -12,7 +12,7 @@ El módulo **Duplicados** escanea tu biblioteca para detectar múltiples copias 
 2. CineRename indexa todos los archivos de video, calcula un puntaje de calidad y los agrupa por identidad de medio (título + año para películas, serie + temporada + episodio para series).
 3. El resultado se muestra por **clústeres**: un clúster = varios archivos que apuntan al mismo contenido.
 
-![Vista previa de los clústeres de duplicados](/assets/img/duplicates-clusters.png)
+![Vista previa de los clústeres de duplicados](/assets/img/duplicates-clusters.webp)
 
 ## El puntaje de calidad
 

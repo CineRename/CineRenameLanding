@@ -73,7 +73,7 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 
 ## Comparisons with other tools
 
-- [Free & Modern FileBot Alternative: CineRename vs FileBot](https://cinerename.app/vs-filebot): Free FileBot alternative in 2026: native Rust media file renamer with before/after preview, TheTVDB/OMDb/AniDB matching, subtitles, duplicates & 1-click undo.
+- [Free & Modern FileBot Alternative: CineRename vs FileBot](https://cinerename.app/vs-filebot): Free FileBot alternative in 2026: native Rust media file renamer with before/after preview, TheTVDB/TVmaze/AniList matching, subtitles, duplicates & 1-click undo.
 - [CineRename vs tinyMediaManager — Best TMM Alternative](https://cinerename.app/vs-tinymediamanager): Why CineRename is the best tinyMediaManager alternative: fast native Rust app, no mandatory yearly subscription, live visual preview and 1-click undo.
 - [CineRename vs Sonarr — Best Sonarr Alternative](https://cinerename.app/vs-sonarr): Why choose CineRename over Sonarr? A visual desktop app for movies, TV series and anime — no server, no Docker, no port configuration required.
 - [CineRename vs Radarr — Best Radarr Alternative](https://cinerename.app/vs-radarr): CineRename vs Radarr: instant drag-and-drop, visual preview with posters, TV series and anime support alongside movies, and 1-click undo.
@@ -92,6 +92,8 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 
 ## Free tools, guides and trust pages
 
+- [Plex File Renamer](https://cinerename.app/plex-renamer): automatic Plex naming ({edition-...}, {tvdb-...}, Season 00, 4K HDR MediaInfo, 1-click Undo)
+- [Jellyfin Media Renamer](https://cinerename.app/jellyfin-renamer): automatic Jellyfin naming ([tvdbid-...], multi-version grouping, .default/.forced/.sdh, Docker Watch Folders)
 - [Free online Plex & Jellyfin filename generator](https://cinerename.app/tools/plex-naming-generator): client-side filename tester and CineRename template generator
 - [About CineRename](https://cinerename.app/about): independent Rust + Tauri v2 + Svelte 5 media renamer by Simon Deroche
 - [Security and local-first privacy](https://cinerename.app/security): zero-upload architecture, exact network traffic, SHA-256 & Minisign verification
@@ -99,6 +101,8 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 - [Best FileBot alternatives](https://cinerename.app/alternatives)
 - [Guides index](https://cinerename.app/guides)
 - [Plex and Jellyfin naming conventions](https://cinerename.app/guides/plex-jellyfin-naming-conventions)
+- [Multi-episode files (S01E01-E02) and TV Specials (Season 00)](https://cinerename.app/guides/plex-jellyfin-multi-episode-specials-season-00)
+- [Local extras, behind the scenes and trailers naming guide](https://cinerename.app/guides/plex-jellyfin-extras-trailers-local-assets)
 - [Fix wrong Plex & Jellyfin matches and unmatched episodes](https://cinerename.app/guides/fix-wrong-plex-jellyfin-matches)
 - [Subtitle file naming guide (.forced, .sdh & ISO codes)](https://cinerename.app/guides/subtitle-naming-guide-plex-jellyfin)
 - [Kodi, Emby & Infuse (Apple TV) naming and NFO guide](https://cinerename.app/guides/kodi-emby-infuse-naming-guide)

@@ -9,9 +9,13 @@ const DEFAULT_LOCALE = 'en';
 const PAGES: Array<{ path: string }> = [
   { path: '/alternatives' },
   { path: '/how-to-rename' },
+  { path: '/plex-renamer' },
+  { path: '/jellyfin-renamer' },
   { path: '/tools/plex-naming-generator' },
   { path: '/guides' },
   { path: '/guides/plex-jellyfin-naming-conventions' },
+  { path: '/guides/plex-jellyfin-multi-episode-specials-season-00' },
+  { path: '/guides/plex-jellyfin-extras-trailers-local-assets' },
   { path: '/guides/fix-wrong-plex-jellyfin-matches' },
   { path: '/guides/subtitle-naming-guide-plex-jellyfin' },
   { path: '/guides/kodi-emby-infuse-naming-guide' },

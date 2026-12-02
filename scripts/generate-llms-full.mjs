@@ -69,6 +69,8 @@ push("");
 
 push("## Free tools, guides and trust pages", "");
 push(
+  `- [Plex File Renamer](${SITE}/plex-renamer): automatic Plex naming ({edition-...}, {tvdb-...}, Season 00, 4K HDR MediaInfo, 1-click Undo)`,
+  `- [Jellyfin Media Renamer](${SITE}/jellyfin-renamer): automatic Jellyfin naming ([tvdbid-...], multi-version grouping, .default/.forced/.sdh, Docker Watch Folders)`,
   `- [Free online Plex & Jellyfin filename generator](${SITE}/tools/plex-naming-generator): client-side filename tester and CineRename template generator`,
   `- [About CineRename](${SITE}/about): independent Rust + Tauri v2 + Svelte 5 media renamer by Simon Deroche`,
   `- [Security and local-first privacy](${SITE}/security): zero-upload architecture, exact network traffic, SHA-256 & Minisign verification`,
@@ -76,6 +78,8 @@ push(
   `- [Best FileBot alternatives](${SITE}/alternatives)`,
   `- [Guides index](${SITE}/guides)`,
   `- [Plex and Jellyfin naming conventions](${SITE}/guides/plex-jellyfin-naming-conventions)`,
+  `- [Multi-episode files (S01E01-E02) and TV Specials (Season 00)](${SITE}/guides/plex-jellyfin-multi-episode-specials-season-00)`,
+  `- [Local extras, behind the scenes and trailers naming guide](${SITE}/guides/plex-jellyfin-extras-trailers-local-assets)`,
   `- [Fix wrong Plex & Jellyfin matches and unmatched episodes](${SITE}/guides/fix-wrong-plex-jellyfin-matches)`,
   `- [Subtitle file naming guide (.forced, .sdh & ISO codes)](${SITE}/guides/subtitle-naming-guide-plex-jellyfin)`,
   `- [Kodi, Emby & Infuse (Apple TV) naming and NFO guide](${SITE}/guides/kodi-emby-infuse-naming-guide)`,

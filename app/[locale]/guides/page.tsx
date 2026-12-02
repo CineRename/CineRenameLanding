@@ -68,6 +68,18 @@ export default async function GuidesHubPage({ params }: Props) {
       },
       {
         "@type": "TechArticle",
+        name: t("cards.multiSpecials.title"),
+        description: t("cards.multiSpecials.description"),
+        url: `${seo.url}/plex-jellyfin-multi-episode-specials-season-00`,
+      },
+      {
+        "@type": "TechArticle",
+        name: t("cards.extrasTrailers.title"),
+        description: t("cards.extrasTrailers.description"),
+        url: `${seo.url}/plex-jellyfin-extras-trailers-local-assets`,
+      },
+      {
+        "@type": "TechArticle",
         name: t("cards.fixMatches.title"),
         description: t("cards.fixMatches.description"),
         url: `${seo.url}/fix-wrong-plex-jellyfin-matches`,

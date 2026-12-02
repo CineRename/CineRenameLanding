@@ -622,7 +622,7 @@
     },
     "vsFilebot": {
       "title": "Alternativa gratis a FileBot: CineRename vs FileBot",
-      "description": "Alternativa gratuita y moderna a FileBot en 2026: renombrador Rust nativo con vista previa, TheTVDB/OMDb/AniDB, subtítulos, duplicados y deshacer en 1 clic."
+      "description": "Alternativa gratuita y moderna a FileBot en 2026: renombrador Rust nativo con vista previa, TheTVDB/TVmaze/AniList, subtítulos, duplicados y deshacer en 1 clic."
     },
     "vsTinymediamanager": {
       "title": "CineRename vs tinyMediaManager — Comparativa y alternativa",
@@ -763,6 +763,22 @@
     "vsZush": {
       "title": "CineRename vs Zush — Renombrador Plex y Jellyfin",
       "description": "Compara CineRename vs Zush: bases oficiales de películas, series y anime, soporte Linux/Docker NAS, subtítulos, duplicados y 1 €/mes o 30 € de por vida frente a $10/mes."
+    },
+    "plexRenamer": {
+      "title": "Renombrador Plex — Organiza películas y series",
+      "description": "Renombra automáticamente películas, series, anime y subtítulos con las reglas oficiales de Plex. Soporta {edition-...}, {tvdb-...}, 4K HDR y deshacer en 1 clic."
+    },
+    "jellyfinRenamer": {
+      "title": "Renombrador Jellyfin — Películas y subtítulos",
+      "description": "Renombra en lote películas, series, anime y subtítulos para Jellyfin: [tvdbid-...], multi-versiones, subtítulos .forced/.sdh y Watch Folders Docker."
+    },
+    "guideMultiSpecials": {
+      "title": "Multi-episodios S01E01-E02 y Especiales Season 00",
+      "description": "Sintaxis exacta de Plex y Jellyfin para episodios dobles (S01E01-E02), episodios especiales (Season 00) y OVAs sin errores de escáner."
+    },
+    "guideExtrasTrailers": {
+      "title": "Extras, Making-of y Tráilers en Plex y Jellyfin",
+      "description": "Cómo nombrar escenas eliminadas, featurettes, entrevistas y tráilers locales en Plex y Jellyfin sin generar películas duplicadas."
     }
   },
   "footer": {
@@ -2944,6 +2960,18 @@
         "title": "Renombrar películas y series en Mac, Windows y Linux",
         "description": "Instalación nativa y flujo de renombrado masivo en macOS (Apple Silicon e Intel con Homebrew), Windows 11 y Linux sin Java.",
         "readTime": "8 min de lectura"
+      },
+      "multiSpecials": {
+        "category": "Plex y Jellyfin",
+        "title": "Multi-episodios (S01E01-E02) y Especiales (Season 00)",
+        "description": "Evita errores al indexar episodios dobles, especiales de Navidad, OVAs y pilotos divididos con la sintaxis oficial Season 00.",
+        "readTime": "6 min de lectura"
+      },
+      "extrasTrailers": {
+        "category": "Plex y Jellyfin",
+        "title": "Extras locales, Making-of y Tráilers",
+        "description": "Organiza escenas eliminadas, featurettes, entrevistas y tráilers para que Plex y Jellyfin los muestren como extras y no como duplicados.",
+        "readTime": "6 min de lectura"
       }
     },
     "cheatSheet": {
@@ -4205,7 +4233,7 @@
     "beforeLabel": "Antes",
     "afterLabel": "Después (listo para Plex / Jellyfin)",
     "pendingLabel": "Original restaurado",
-    "footnote": "Con TheTVDB, OMDb, AniDB, AniList, Jikan y MediaInfo local — sin subir archivos.",
+    "footnote": "Con TheTVDB, TVmaze, AniList, Kitsu, Jikan y MediaInfo local — sin subir archivos.",
     "ctaLink": "Descargar CineRename gratis"
   },
   "platformPages": {
@@ -4243,7 +4271,7 @@
         },
         {
           "title": "Privacidad 100 % local",
-          "body": "Tus archivos nunca salen de tu Mac; solo se consultan títulos limpios en TheTVDB, OMDb, AniDB, AniList o Jikan."
+          "body": "Tus archivos nunca salen de tu Mac; solo se consultan títulos limpios en TheTVDB, TVmaze, AniList, Kitsu o Jikan."
         }
       ],
       "stepsTitle": "Cómo instalar CineRename en macOS en 3 pasos",
@@ -4391,7 +4419,7 @@
         },
         {
           "title": "Múltiples proveedores sin Java",
-          "body": "Consulta TheTVDB, OMDb, AniDB, AniList y Jikan con rendimiento nativo en Rust y consumo mínimo de RAM."
+          "body": "Consulta TheTVDB, TVmaze, AniList, Kitsu y Jikan con rendimiento nativo en Rust y consumo mínimo de RAM."
         },
         {
           "title": "Compatible con ext4, Btrfs y ZFS",
@@ -4518,7 +4546,7 @@
       "cards": [
         {
           "title": "Bases de datos oficiales frente a IA genérica",
-          "description": "En lugar de gastar tokens de IA adivinando episodios, CineRename empareja temporadas, especiales y anime con TheTVDB, OMDb, AniDB, AniList y Jikan."
+          "description": "En lugar de gastar tokens de IA adivinando episodios, CineRename empareja temporadas, especiales y anime con TheTVDB, TVmaze, AniList, Kitsu y Jikan."
         },
         {
           "title": "Hasta 10x más económico (1 €/mes o 30 € vitalicio)",
@@ -4547,7 +4575,7 @@
         },
         {
           "label": "Precisión de metadatos",
-          "cineRename": "Emparejamiento determinista con TheTVDB, OMDb, AniDB, AniList, Jikan y MediaInfo.",
+          "cineRename": "Emparejamiento determinista con TheTVDB, TVmaze, AniList, Kitsu, Jikan y MediaInfo.",
           "competitor": "Inferencia por LLM en la nube o configuración manual con Ollama.",
           "tone": "warn",
           "highlight": true
@@ -4580,7 +4608,7 @@
         },
         {
           "label": "Anime (orden absoluto → temporadas)",
-          "cineRename": "Mapeo nativo con AniDB/AniList/Jikan para convertir numeración absoluta a temporadas.",
+          "cineRename": "Mapeo nativo con AniList/Kitsu/Jikan para convertir numeración absoluta a temporadas.",
           "competitor": "Sin mapeo dedicado de bases de datos de anime.",
           "tone": "bad"
         },
@@ -4621,7 +4649,7 @@
       "items": [
         {
           "q": "¿Es CineRename mejor que Zush para Plex y Jellyfin?",
-          "a": "Sí. Zush es un renombrador IA genérico, mientras que CineRename está diseñado para Plex, Jellyfin, Kodi, Emby e Infuse con TheTVDB, OMDb, AniDB, AniList, Jikan, MediaInfo, subtítulos y limpieza de duplicados."
+          "a": "Sí. Zush es un renombrador IA genérico, mientras que CineRename está diseñado para Plex, Jellyfin, Kodi, Emby e Infuse con TheTVDB, TVmaze, AniList, Kitsu, Jikan, MediaInfo, subtítulos y limpieza de duplicados."
         },
         {
           "q": "¿Necesita CineRename suscripción de IA o clave de Ollama?",
@@ -4634,5 +4662,362 @@
       ]
     },
     "ctaButton": "Probar CineRename gratis"
+  },
+  "mediaServerPages": {
+    "plex": {
+      "breadcrumbLabel": "Renombrador Plex",
+      "badge": "Plex Media Server · Windows, macOS, Linux y Docker",
+      "h1": "Renombrador automático de archivos para Plex Media Server",
+      "subtitle": "Plex nunca renombra tus archivos locales. CineRename identifica películas, series, anime y subtítulos con TheTVDB, TVmaze, AniList, Kitsu y Jikan y aplica las normas oficiales de Plex en segundos.",
+      "directAnswerTitle": "Respuesta rápida: ¿cómo renombrar archivos para Plex?",
+      "directAnswerBody": "Plex espera películas en Nombre (Año)/Nombre (Año).mkv y series en Serie (Año)/Season 01/Serie - S01E01 - Título.mkv. CineRename aplica estas reglas en lote en local, añade {edition-...} y {tvdb-...}, sincroniza subtítulos .forced/.sdh y guarda Deshacer en 1 clic.",
+      "primaryCta": "Descargar CineRename gratis",
+      "secondaryCta": "Ver precios (1 €/mes o 30 € vitalicio)",
+      "examplesTitle": "Formatos oficiales de Plex automatizados por CineRename",
+      "examplesSubtitle": "Cada plantilla sigue las reglas del Plex Media Scanner para emparejar carátulas y episodios al primer escaneo.",
+      "colType": "Tipo de medio",
+      "colBefore": "Archivo descargado",
+      "colAfter": "Salida lista para Plex",
+      "examples": [
+        {
+          "type": "Película + Edición",
+          "before": "Blade.Runner.1982.Final.Cut.2160p.UHD.BluRay.x265.mkv",
+          "after": "Movies/Blade Runner (1982)/Blade Runner (1982) {edition-Final Cut} [2160p HEVC].mkv"
+        },
+        {
+          "type": "Película + ID TheTVDB",
+          "before": "The.Thing.1982.1080p.REMUX.DTS-HD.MA.mkv",
+          "after": "Movies/The Thing (1982) {tvdb-139}/The Thing (1982) {tvdb-139} [1080p].mkv"
+        },
+        {
+          "type": "Multi-episodio TV",
+          "before": "The.Office.US.S04E01E02.Fun.Run.720p.WEB-DL.mkv",
+          "after": "TV Shows/The Office (US)/Season 04/The Office (US) - S04E01-E02 - Fun Run.mkv"
+        },
+        {
+          "type": "Especial (Season 00)",
+          "before": "Sherlock.The.Abominable.Bride.2016.1080p.mkv",
+          "after": "TV Shows/Sherlock/Season 00/Sherlock - S00E02 - The Abominable Bride.mkv"
+        },
+        {
+          "type": "Subtítulo forzado",
+          "before": "Dune.Part.Two.2024.ES.forced.srt",
+          "after": "Movies/Dune Part Two (2024)/Dune Part Two (2024).es.forced.srt"
+        }
+      ],
+      "benefitsTitle": "Por qué los usuarios de Plex eligen CineRename",
+      "benefits": [
+        {
+          "title": "Adiós al «Plex Dance» y errores de carátula",
+          "body": "Carpetas limpias, años de estreno y etiquetas {tvdb-...} evitan confusiones con remakes y episodios dobles."
+        },
+        {
+          "title": "Etiquetas {edition-...} y MediaInfo reales",
+          "body": "Conserva Director's Cut, Extended o IMAX y lee resolución 4K, HDR10, Dolby Vision y Atmos con MediaInfo local."
+        },
+        {
+          "title": "Limpieza de duplicados 4K vs 1080p",
+          "body": "Detecta copias en distintas calidades antes de que Plex las mezcle, mostrando códecs y bitrates lado a lado."
+        },
+        {
+          "title": "Escritorio + Watch Folders Docker en Unraid y Synology",
+          "body": "Organiza bibliotecas existentes en Windows, macOS o Linux, o automatiza descargas 24/7 en tu NAS."
+        }
+      ],
+      "stepsTitle": "Organiza tu biblioteca Plex en 3 pasos",
+      "steps": [
+        {
+          "title": "Arrastra tus carpetas de películas o series",
+          "body": "Procesamiento 100 % local sin subir vídeos; solo se consultan títulos en TheTVDB, TVmaze, AniList, Kitsu o Jikan."
+        },
+        {
+          "title": "Elige el preset de Plex y revisa la vista previa",
+          "body": "Comprueba cada ruta antes/después, etiquetas {edition-...} y subtítulos antes de tocar el disco."
+        },
+        {
+          "title": "Renombra en 1 clic con Deshacer completo",
+          "body": "Aplica los cambios y escanea en Plex; siempre puedes revertir cualquier lote en un clic."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes sobre renombrado en Plex",
+      "faq": [
+        {
+          "q": "¿Puede Plex renombrar mis archivos de vídeo automáticamente?",
+          "a": "No. Plex solo lee tus carpetas y nunca modifica los nombres de archivo en disco. Necesitas un renombrador como CineRename."
+        },
+        {
+          "q": "¿Soporta CineRename las etiquetas {edition-...} y {tvdb-...}?",
+          "a": "Sí, incluye plantillas personalizables con años, {edition-...}, {tvdb-ID}, Season 00, S01E01-E02 y subtítulos .forced/.sdh."
+        },
+        {
+          "q": "¿Es una buena alternativa a FileBot para Plex?",
+          "a": "Sí: binario Rust nativo sin Java, subtítulos, limpieza de duplicados, Watch Folders y precio desde 1 €/mes o 30 € de por vida."
+        }
+      ],
+      "relatedTitle": "Guías y páginas de Plex relacionadas",
+      "relatedLinks": [
+        {
+          "href": "/jellyfin-renamer",
+          "label": "Renombrador Jellyfin"
+        },
+        {
+          "href": "/guides/plex-jellyfin-naming-conventions",
+          "label": "Guía de nomenclatura Plex"
+        },
+        {
+          "href": "/guides/plex-jellyfin-multi-episode-specials-season-00",
+          "label": "Guía Multi-episodios y Season 00"
+        },
+        {
+          "href": "/guides/plex-jellyfin-extras-trailers-local-assets",
+          "label": "Guía Extras y Tráilers"
+        },
+        {
+          "href": "/vs-filebot",
+          "label": "CineRename vs FileBot"
+        }
+      ],
+      "ctaTitle": "Deja tu biblioteca de Plex impecable hoy mismo",
+      "ctaBody": "Empieza gratis en Windows, macOS, Linux o Docker; Pro desde 1 €/mes o 30 € de por vida.",
+      "ctaButton": "Descargar CineRename gratis"
+    },
+    "jellyfin": {
+      "breadcrumbLabel": "Renombrador Jellyfin",
+      "badge": "Jellyfin Media Server · Escritorio, Linux y Docker",
+      "h1": "Renombrador automático de medios para Jellyfin",
+      "subtitle": "Estructura películas, series, anime y subtítulos según las reglas exactas de Jellyfin. App Rust nativa con soporte [tvdbid-...], multi-versiones, subtítulos .default/.forced/.sdh y Watch Folders Docker.",
+      "directAnswerTitle": "Respuesta rápida: ¿cómo nombrar archivos para Jellyfin?",
+      "directAnswerBody": "Jellyfin recomienda Movies/Título (Año)/Título (Año) [tvdbid-12345].mkv para películas y Shows/Serie (Año)/Season 01/Serie - S01E01 - Título.mkv para series. CineRename aplica estas estructuras en lote en local, sincroniza subtítulos (.es.default.srt, .sdh.srt) y guarda Deshacer en 1 clic.",
+      "primaryCta": "Descargar CineRename gratis",
+      "secondaryCta": "Ver precios (1 €/mes o 30 € vitalicio)",
+      "examplesTitle": "Formatos oficiales de Jellyfin automatizados por CineRename",
+      "examplesSubtitle": "Diseñado para los corchetes de ID, la agrupación multi-versión y las banderas de subtítulos de Jellyfin.",
+      "colType": "Tipo de medio",
+      "colBefore": "Archivo descargado",
+      "colAfter": "Salida lista para Jellyfin",
+      "examples": [
+        {
+          "type": "Película + ID Jellyfin",
+          "before": "Dune.Part.Two.2024.2160p.UHD.BluRay.HDR.DV.mkv",
+          "after": "Movies/Dune Part Two (2024)/Dune Part Two (2024) [tvdbid-346082] - 2160p DV.mkv"
+        },
+        {
+          "type": "Película Multi-versión",
+          "before": "Apocalypse.Now.1979.Redux.1080p.BluRay.mkv",
+          "after": "Movies/Apocalypse Now (1979)/Apocalypse Now (1979) - Redux 1080p.mkv"
+        },
+        {
+          "type": "Serie TV",
+          "before": "Severance.2x01.Hello.Ms.Cobel.2160p.WEB-DL.mkv",
+          "after": "Shows/Severance (2022)/Season 02/Severance - S02E01 - Hello, Ms. Cobel.mkv"
+        },
+        {
+          "type": "Anime Absoluto → Temporada",
+          "before": "[SubsPlease] Sousou no Frieren - 01 (1080p).mkv",
+          "after": "Anime/Frieren Beyond Journey's End/Season 01/Frieren - S01E01 - The Journey's End.mkv"
+        },
+        {
+          "type": "Subtítulos .sdh / .forced",
+          "before": "Severance.S02E01.Spanish.Forced.srt",
+          "after": "Shows/Severance (2022)/Season 02/Severance - S02E01 - Hello, Ms. Cobel.es.forced.srt"
+        }
+      ],
+      "benefitsTitle": "Por qué los usuarios de Jellyfin eligen CineRename",
+      "benefits": [
+        {
+          "title": "Corchetes [tvdbid-...] y agrupación multi-versión",
+          "body": "Soporta identificadores oficiales y sufijos con guion (- 4K, - 1080p) para agrupar varias calidades bajo la misma ficha de Jellyfin."
+        },
+        {
+          "title": "Pensado para Linux, Unraid, Synology y Docker ARM64",
+          "body": "Compilado en Rust nativo con consumo mínimo de RAM, perfecto junto a Jellyfin en NAS o Raspberry Pi."
+        },
+        {
+          "title": "Subtítulos (.default, .forced, .sdh) sincronizados",
+          "body": "Busca en OpenSubtitles, inspecciona subtítulos y renombra automáticamente cada archivo .srt/.ass/.sub con su código ISO."
+        },
+        {
+          "title": "Privacidad 100 % local",
+          "body": "Sin cuentas obligatorias ni subidas a la nube, con compilaciones verificadas SHA-256 y reversión en 1 clic."
+        }
+      ],
+      "stepsTitle": "Organiza tu servidor Jellyfin en 3 pasos",
+      "steps": [
+        {
+          "title": "Abre tu biblioteca Jellyfin en CineRename",
+          "body": "Usa Studio en Windows/macOS/Linux o despliega el contenedor Docker junto a Jellyfin."
+        },
+        {
+          "title": "Selecciona el preset Jellyfin y previsualiza",
+          "body": "CineRename empareja mediante TheTVDB, TVmaze, AniList, Kitsu y Jikan y muestra cada ruta final antes de renombrar."
+        },
+        {
+          "title": "Aplica y refresca Jellyfin",
+          "body": "Confirma en un clic (con historial para deshacer) y ejecuta un escaneo limpio en Jellyfin."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes sobre renombrado en Jellyfin",
+      "faq": [
+        {
+          "q": "¿Qué cambia entre las reglas de Plex y Jellyfin?",
+          "a": "La base es idéntica, pero Jellyfin usa corchetes para IDs ([tvdbid-12345]) y guiones para versiones múltiples (- 4K, - 1080p), mientras Plex usa llaves ({tvdb-12345}, {edition-...})."
+        },
+        {
+          "q": "¿Funciona CineRename en Docker junto a Jellyfin?",
+          "a": "Sí, incluye archivos Docker x64/ARM64, plantilla oficial para Unraid y binarios NAS Linux sin interfaz."
+        },
+        {
+          "q": "¿Modifica CineRename mis archivos .nfo existentes?",
+          "a": "No: previsualiza cada vídeo y subtítulo antes de aplicar cambios y conserva un historial completo para deshacer."
+        }
+      ],
+      "relatedTitle": "Guías y páginas de Jellyfin relacionadas",
+      "relatedLinks": [
+        {
+          "href": "/plex-renamer",
+          "label": "Renombrador Plex"
+        },
+        {
+          "href": "/download/docker",
+          "label": "Descargar Docker y NAS"
+        },
+        {
+          "href": "/guides/plex-jellyfin-multi-episode-specials-season-00",
+          "label": "Guía Multi-episodios y Season 00"
+        },
+        {
+          "href": "/guides/subtitle-naming-guide-plex-jellyfin",
+          "label": "Guía de Subtítulos"
+        },
+        {
+          "href": "/vs-tinymediamanager",
+          "label": "CineRename vs tinyMediaManager"
+        }
+      ],
+      "ctaTitle": "Mantén tu biblioteca Jellyfin ordenada automáticamente",
+      "ctaBody": "Prueba gratis en Linux, Docker, macOS o Windows; Pro desde 1 €/mes o 30 € de por vida.",
+      "ctaButton": "Descargar CineRename gratis"
+    }
+  },
+  "guideMultiSpecials": {
+    "title": "Guía Multi-episodios (S01E01-E02) y Especiales (Season 00) para Plex y Jellyfin",
+    "subtitle": "Aprende la sintaxis exacta para episodios dobles, especiales de Navidad y OVAs sin errores de escaneo en Plex, Jellyfin ni Kodi.",
+    "readTime": "6 min de lectura",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Convenciones de nomenclatura Plex y Jellyfin",
+    "nextGuideTitle": "Guía de Extras locales, Making-of y Tráilers",
+    "sections": [
+      {
+        "id": "tldr",
+        "title": "Resumen rápido: sintaxis Multi-episodios y Especiales",
+        "content": "Plex y Jellyfin siguen dos reglas universales: usa un rango con guion (`S01E01-E02`) cuando un archivo contiene episodios consecutivos, y guarda todos los especiales y OVAs dentro de `Season 00` con su número `S00E##` de TheTVDB.",
+        "codeBlocks": [
+          {
+            "title": "Estructura oficial Plex y Jellyfin",
+            "code": "/TV Shows/The Office (US) (2005)/\n  ├── Season 00/\n  │   └── The Office (US) - S00E01 - Webisode The Accountants.mkv\n  └── Season 04/\n      └── The Office (US) - S04E01-E02 - Fun Run.mkv"
+          }
+        ]
+      },
+      {
+        "id": "multi-episode",
+        "title": "Cómo nombrar archivos multi-episodio (S01E01-E02)",
+        "content": "Los episodios dobles suelen venir en un único MKV o MP4. Usa siempre un guion entre el primer y el último episodio (`S04E01-E02` o `S03E18-E21`) y evita formatos ambiguos como `4x01.4x02`.",
+        "examples": [
+          {
+            "bad": "The.Office.US.4x01.4x02.Fun.Run.720p.mkv",
+            "good": "The Office (US) - S04E01-E02 - Fun Run.mkv",
+            "explanation": "Sustituye 4x01.4x02 por el rango oficial S##E##-E## compatible con Plex, Jellyfin, Emby y Kodi."
+          }
+        ]
+      },
+      {
+        "id": "season-00",
+        "title": "Organizar Especiales y OVAs en Season 00",
+        "content": "Crea una carpeta `Season 00` y asigna el número `S00E##` exacto de TheTVDB para que Plex y Jellyfin sitúen cada especial en su punto cronológico correcto entre temporadas.",
+        "examples": [
+          {
+            "bad": "Doctor Who/Specials/The Christmas Invasion.mkv",
+            "good": "Doctor Who (2005)/Season 00/Doctor Who (2005) - S00E02 - The Christmas Invasion.mkv",
+            "explanation": "Season 00 + S00E02 coloca el especial automáticamente entre la temporada 1 y la 2."
+          }
+        ]
+      },
+      {
+        "id": "automate",
+        "title": "Automatizar multi-episodios y especiales con CineRename",
+        "content": "CineRename detecta rangos multi-episodio, consulta TheTVDB, TVmaze, AniList, Kitsu y Jikan para obtener los números exactos de `Season 00`, sincroniza subtítulos y ofrece Deshacer en 1 clic."
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es mejor llamar a la carpeta 'Season 00' o 'Specials'?",
+        "answer": "Usa 'Season 00': funciona igual en Plex, Jellyfin, Emby, Kodi e Infuse sin casos límite."
+      },
+      {
+        "question": "¿Cómo nombro un archivo con los episodios 1 y 2 de la temporada 1?",
+        "answer": "Usa el formato con guion: Serie - S01E01-E02 - Título.mkv dentro de Season 01."
+      },
+      {
+        "question": "¿Qué hago si un vídeo extra no aparece en TheTVDB Specials?",
+        "answer": "No inventes un número S00E99: colócalo como Extra local en featurettes/ o con el sufijo -behindthescenes."
+      }
+    ]
+  },
+  "guideExtrasTrailers": {
+    "title": "Guía de Extras locales, Making-of y Tráilers para Plex y Jellyfin",
+    "subtitle": "Organiza escenas eliminadas, featurettes, entrevistas y tráilers para que Plex y Jellyfin no los detecten como películas duplicadas.",
+    "readTime": "6 min de lectura",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Guía Multi-episodios y Especiales (Season 00)",
+    "nextGuideTitle": "Guía de Subtítulos para Plex y Jellyfin",
+    "sections": [
+      {
+        "id": "tldr",
+        "title": "Respuesta rápida: 2 formas de nombrar extras locales",
+        "content": "Plex y Jellyfin aceptan **subcarpetas dedicadas** (`trailers/`, `behind the scenes/`, `deleted scenes/`, `featurettes/`) o **sufijos de archivo** (`Making Of-behindthescenes.mkv`) dentro de la carpeta individual de cada película.",
+        "codeBlocks": [
+          {
+            "title": "Estructura de extras compatible con Plex y Jellyfin",
+            "code": "/Movies/Dune Part Two (2024)/\n  ├── Dune Part Two (2024).mkv\n  ├── trailers/\n  │   └── Trailer Oficial.mkv\n  ├── behind the scenes/\n  │   └── Rodaje en el desierto.mkv\n  └── deleted scenes/\n      └── Escena eliminada.mkv"
+          }
+        ]
+      },
+      {
+        "id": "types",
+        "title": "Categorías de extras reconocidas oficialmente",
+        "content": "Usa exactamente los nombres en inglés admitidos por ambos servidores:\n\n• **Tráilers**: `trailers/` o `-trailer`\n• **Detrás de cámaras**: `behind the scenes/` o `-behindthescenes`\n• **Escenas eliminadas**: `deleted scenes/` o `-deleted`\n• **Featurettes**: `featurettes/` o `-featurette`\n• **Entrevistas**: `interviews/` o `-interview`\n• **Cortos**: `shorts/` o `-short`.",
+        "examples": [
+          {
+            "bad": "Movies/Inception (2010)/Inception_Making_Of_Bonus.mkv",
+            "good": "Movies/Inception (2010)/behind the scenes/Making Of Inception.mkv",
+            "explanation": "Sin la subcarpeta oficial o el sufijo -behindthescenes, Plex y Jellyfin intentan indexar el extra como un duplicado."
+          }
+        ]
+      },
+      {
+        "id": "tv-extras",
+        "title": "Extras de series frente a Especiales (Season 00)",
+        "content": "Los especiales oficiales y OVAs listados en TheTVDB van en `Season 00` (`S00E##`); los making-of de DVD y entrevistas van en subcarpetas de extras. Recuerda que toda película con extras debe estar dentro de su propia carpeta `Título (Año)/`."
+      },
+      {
+        "id": "clean-workflow",
+        "title": "Crea una carpeta por película automáticamente con CineRename",
+        "content": "CineRename agrupa automáticamente cada película en su carpeta `Título (Año)/`, sincroniza subtítulos y conserva tu estructura con vista previa y Deshacer en 1 clic."
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Por qué mis extras aparecen como películas duplicadas?",
+        "answer": "Porque están sueltos en la carpeta de la película sin una subcarpeta reconocida (featurettes/, behind the scenes/) ni un sufijo oficial (-trailer, -deleted)."
+      },
+      {
+        "question": "¿Funcionan los extras locales en una carpeta /Movies plana?",
+        "answer": "No. Cada película debe vivir en su propia carpeta /Movies/Título (Año)/ para asociar extras y tráilers."
+      },
+      {
+        "question": "¿Qué nombres de subcarpetas funcionan en Plex y Jellyfin?",
+        "answer": "trailers, behind the scenes, deleted scenes, featurettes, interviews, scenes y shorts funcionan igual en ambos."
+      }
+    ]
   }
 }

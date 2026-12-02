@@ -34,7 +34,7 @@ const SCENARIOS: Record<DemoTab, { folder: string; rows: DemoRow[] }> = {
         before: "Dune.Part.Two.2024.2160p.UHD.BluRay.REMUX.DV.HDR.Atmos-FGT.mkv",
         afterWithTags: "Movies/Dune Part Two (2024)/Dune Part Two (2024) [2160p DV HDR10 Atmos].mkv",
         afterClean: "Movies/Dune Part Two (2024)/Dune Part Two (2024).mkv",
-        provider: "OMDb · MediaInfo",
+        provider: "TheTVDB · MediaInfo",
       },
       {
         before: "Dune.Part.Two.2024.FR.forced.srt",
@@ -47,7 +47,7 @@ const SCENARIOS: Record<DemoTab, { folder: string; rows: DemoRow[] }> = {
         before: "Blade.Runner.1982.Final.Cut.1080p.BluRay.x265-RARBG.mkv",
         afterWithTags: "Movies/Blade Runner (1982)/Blade Runner (1982) {edition-Final Cut} [1080p HEVC].mkv",
         afterClean: "Movies/Blade Runner (1982)/Blade Runner (1982) {edition-Final Cut}.mkv",
-        provider: "OMDb · MediaInfo",
+        provider: "TheTVDB · MediaInfo",
       },
     ],
   },
@@ -82,7 +82,7 @@ const SCENARIOS: Record<DemoTab, { folder: string; rows: DemoRow[] }> = {
         before: "[SubsPlease] Sousou no Frieren - 01 (1080p) [A1B2C3D4].mkv",
         afterWithTags: "Anime/Frieren Beyond Journey's End/Season 01/Frieren - S01E01 - The Journey's End [1080p].mkv",
         afterClean: "Anime/Frieren Beyond Journey's End/Season 01/Frieren - S01E01 - The Journey's End.mkv",
-        provider: "AniDB · TheTVDB",
+        provider: "AniList · Kitsu",
       },
       {
         before: "[Erai-raws] One Piece - 1071 [1080p][HEVC].mkv",

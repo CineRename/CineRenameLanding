@@ -2,12 +2,14 @@
 
 > CineRename is an automatic media file renamer and library organizer (Windows, macOS, Linux, NAS, Docker) that renames and organizes movies, TV shows (series), anime and subtitles for Plex, Jellyfin, Emby and Kodi libraries. Built in Rust as a fast, modern alternative to FileBot and tinyMediaManager, it processes your files entirely locally with zero upload, previews every change before touching a file, and keeps a one-click undo history. Free to try; Pro from €1/month (1 EUR), €5/year or €30 lifetime.
 
-CineRename directly renames video and subtitle files on your local storage. It is a modern alternative to FileBot, tinyMediaManager, Sonarr/Radarr (for file renaming), Advanced Renamer and similar tools. Video files are processed locally and are never uploaded. Only titles, IDs, language choices or the OpenSubtitles file fingerprint are sent to the configured metadata and subtitle providers (TheTVDB, OMDb, AniDB, AniList, Jikan, OpenSubtitles).
+CineRename directly renames video and subtitle files on your local storage. It is a modern alternative to FileBot, tinyMediaManager, Sonarr/Radarr (for file renaming), Advanced Renamer and similar tools. Video files are processed locally and are never uploaded. Only titles, IDs, language choices or the OpenSubtitles file fingerprint are sent to the configured metadata and subtitle providers (TheTVDB, TVmaze, AniList, Kitsu, Jikan, OpenSubtitles).
 
 The site is available in English (default), French (/fr), Spanish (/es) and Simplified Chinese (/zh). A complete plain-text version of this information, including the FAQ and pricing details, is at https://cinerename.app/llms-full.txt
 
 ## Product & Free Online Tool
 - [Homepage](https://cinerename.app): overview, interactive before/after demo, how it works, FAQ
+- [Plex File Renamer](https://cinerename.app/plex-renamer): official Plex Media Server naming presets ({edition-...}, {tvdb-...}, Season 00, subtitles)
+- [Jellyfin Media Renamer](https://cinerename.app/jellyfin-renamer): official Jellyfin naming presets ([tvdbid-...], multi-version grouping, .default/.forced/.sdh, Docker Watch Folders)
 - [Free Online Plex & Jellyfin Naming Generator](https://cinerename.app/tools/plex-naming-generator): test messy filenames and preview Plex, Jellyfin, Emby, Kodi & Infuse folder layouts locally in the browser
 - [Download](https://cinerename.app/download): all platforms — [macOS (Apple Silicon & Intel)](https://cinerename.app/download/macos), [Windows 10/11](https://cinerename.app/download/windows), [Linux (AppImage, Deb, RPM, Snap)](https://cinerename.app/download/linux), [Docker & NAS (Unraid, Synology, TrueNAS)](https://cinerename.app/download/docker)
 - [Pricing](https://cinerename.app/pricing): free tier, Pro monthly (€1), Pro annual (€5), Pro lifetime (€30), 14-day money-back guarantee
@@ -22,7 +24,7 @@ The site is available in English (default), French (/fr), Spanish (/es) and Simp
 - [Quick start](https://cinerename.app/docs/getting-started)
 - [Studio (preview before/after)](https://cinerename.app/docs/studio)
 - [Naming templates and tokens](https://cinerename.app/docs/templates)
-- [Metadata providers (TheTVDB, TVmaze, AniList, Kitsu, OpenSubtitles)](https://cinerename.app/docs/providers)
+- [Metadata providers (TheTVDB, TVmaze, AniList, Kitsu, Jikan, OpenSubtitles)](https://cinerename.app/docs/providers)
 - [Subtitles](https://cinerename.app/docs/subtitles)
 - [Plex, Jellyfin, Emby and Kodi presets](https://cinerename.app/docs/media-servers)
 - [Duplicate detection](https://cinerename.app/docs/duplicates)
@@ -39,6 +41,8 @@ The site is available in English (default), French (/fr), Spanish (/es) and Simp
 - [Best FileBot alternatives](https://cinerename.app/alternatives): comparison of FileBot, tinyMediaManager, Sonarr/Radarr and other renamers
 - [Guides index](https://cinerename.app/guides)
 - [Plex and Jellyfin naming conventions](https://cinerename.app/guides/plex-jellyfin-naming-conventions)
+- [Multi-episode files (S01E01-E02) and TV Specials (Season 00) guide](https://cinerename.app/guides/plex-jellyfin-multi-episode-specials-season-00)
+- [Local extras, behind the scenes and trailers naming guide](https://cinerename.app/guides/plex-jellyfin-extras-trailers-local-assets)
 - [Fix wrong Plex & Jellyfin matches and unmatched episodes](https://cinerename.app/guides/fix-wrong-plex-jellyfin-matches)
 - [Subtitle file naming guide (.forced, .sdh & ISO codes)](https://cinerename.app/guides/subtitle-naming-guide-plex-jellyfin)
 - [Kodi, Emby & Infuse (Apple TV) naming and NFO guide](https://cinerename.app/guides/kodi-emby-infuse-naming-guide)

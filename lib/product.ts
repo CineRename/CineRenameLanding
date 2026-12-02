@@ -160,7 +160,7 @@ export function getSoftwareApplicationJsonLd({
       availability: "https://schema.org/InStock",
     })),
     featureList: [
-      "Automatic movie, TV show and anime renaming with TheTVDB, OMDb, AniDB, AniList & Jikan",
+      "Automatic movie, TV show and anime renaming with TheTVDB, TVmaze, AniList, Kitsu & Jikan",
       "Bulk renaming for Plex, Jellyfin, Emby, Kodi and Infuse media libraries",
       "MediaInfo technical tags (4K, HDR, Dolby Vision, Atmos, HEVC, AV1) in custom templates",
       "Subtitle search, visualizer and synced sidecar renaming with OpenSubtitles",

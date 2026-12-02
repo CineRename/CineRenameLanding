@@ -137,6 +137,11 @@ const Footer = () => {
                 <Link href="/how-to-rename" onClick={() => trackEvent("clic_lien_footer", { link: "how-to-rename" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
                   {t("nav.howItWorks")}
                 </Link>
+                <div className="mt-1.5 flex flex-wrap gap-x-2.5 gap-y-1 text-xs text-gray-500">
+                  <Link href="/plex-renamer" className="hover:text-primary-400 transition-colors">Plex</Link>
+                  <span>·</span>
+                  <Link href="/jellyfin-renamer" className="hover:text-primary-400 transition-colors">Jellyfin</Link>
+                </div>
               </li>
               <li className="mb-3">
                 <Link href="/guides" onClick={() => trackEvent("clic_lien_footer", { link: "guides" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">

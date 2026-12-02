@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'CineRename — Media Renamer & Library Organizer',
     short_name: 'CineRename',
     description:
-      'Automatically rename and organize movies, TV series, anime and subtitles for Plex, Jellyfin and Emby. Safe preview and 1-click undo.',
+      'Automatically rename and organize movies, TV series, anime and subtitles for Plex, Jellyfin, Kodi and Emby. Safe preview and 1-click undo.',
     start_url: '/',
     display: 'standalone',
     background_color: '#090a0f',

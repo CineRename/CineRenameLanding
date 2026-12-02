@@ -87,23 +87,27 @@ mkdirSync(ogDir, { recursive: true });
 
 const DEDICATED_CARDS = [
   // Comparisons
-  { slug: "alternatives", badge: "2026 COMPARISON HUB", title: "Best FileBot Alternatives", subtitle: "Compare 15 movie, TV & anime renamers for Plex, Jellyfin & Emby" },
+  { slug: "alternatives", badge: "2026 COMPARISON HUB", title: "Best FileBot Alternatives", subtitle: "Compare 16 movie, TV & anime renamers for Plex, Jellyfin & Kodi" },
   { slug: "vs-filebot", badge: "COMPARISON", title: "CineRename vs FileBot", subtitle: "Native Rust · No Java · €1/mo or €30 Lifetime · 100% Local" },
   { slug: "vs-tinymediamanager", badge: "COMPARISON", title: "CineRename vs tinyMediaManager", subtitle: "Faster native renaming, Watch Folders & 1-click Undo" },
   { slug: "vs-sonarr", badge: "COMPARISON", title: "CineRename vs Sonarr", subtitle: "Organize existing TV libraries with zero indexer setup" },
   { slug: "vs-radarr", badge: "COMPARISON", title: "CineRename vs Radarr", subtitle: "Instant bulk movie renaming & duplicate cleanup without *arr complexity" },
   { slug: "vs-rename-my-tv-series", badge: "COMPARISON", title: "CineRename vs Rename My TV Series", subtitle: "Movies, TV, anime, MediaInfo tags & Watch Folders in one native app" },
   { slug: "vs-tv-rename", badge: "COMPARISON", title: "CineRename vs TV Rename", subtitle: "Cross-platform macOS, Windows, Linux & Docker media renamer" },
-  { slug: "vs-advanced-renamer", badge: "COMPARISON", title: "CineRename vs Advanced Renamer", subtitle: "Automatic TheTVDB, OMDb & AniDB matching instead of manual regex" },
-  { slug: "vs-bulk-rename-utility", badge: "COMPARISON", title: "CineRename vs Bulk Rename Utility", subtitle: "Built specifically for Plex, Jellyfin & Emby media libraries" },
+  { slug: "vs-advanced-renamer", badge: "COMPARISON", title: "CineRename vs Advanced Renamer", subtitle: "Automatic TheTVDB, TVmaze & AniList matching instead of manual regex" },
+  { slug: "vs-bulk-rename-utility", badge: "COMPARISON", title: "CineRename vs Bulk Rename Utility", subtitle: "Built specifically for Plex, Jellyfin & Kodi media libraries" },
   { slug: "vs-mediaelch", badge: "COMPARISON", title: "CineRename vs MediaElch", subtitle: "Modern Rust workflow with subtitle sync & duplicate detection" },
-  { slug: "vs-shoko-anime", badge: "COMPARISON", title: "CineRename vs Shoko Anime", subtitle: "Lightweight anime, movie & TV renamer with AniDB, AniList & Jikan" },
+  { slug: "vs-shoko-anime", badge: "COMPARISON", title: "CineRename vs Shoko Anime", subtitle: "Lightweight anime, movie & TV renamer with AniList, Kitsu & Jikan" },
   { slug: "vs-movie-renamer", badge: "COMPARISON", title: "CineRename vs Movie Renamer", subtitle: "Actively maintained · Movies, TV shows, anime & Docker support" },
   { slug: "vs-therenamer", badge: "COMPARISON", title: "CineRename vs theRenamer", subtitle: "Modern cross-platform replacement for the discontinued theRenamer" },
   { slug: "vs-mnamer", badge: "COMPARISON", title: "CineRename vs mnamer", subtitle: "Visual Studio preview + headless CLI, MediaInfo & subtitle sync" },
-  { slug: "vs-renameflow", badge: "COMPARISON", title: "CineRename vs RenameFlow", subtitle: "Full Plex/Jellyfin/Emby templates, subtitles & NAS automation" },
+  { slug: "vs-renameflow", badge: "COMPARISON", title: "CineRename vs RenameFlow", subtitle: "Full Plex/Jellyfin/Kodi templates, subtitles & NAS automation" },
   { slug: "vs-grand-media-station", badge: "COMPARISON", title: "CineRename vs Grand Media Station", subtitle: "macOS + Docker support · €30 Lifetime vs $149.99 · 14-day refund" },
-  { slug: "vs-zush", badge: "COMPARISON", title: "CineRename vs Zush", subtitle: "Official TVDB/OMDb/AniDB · Linux & Docker · €1/mo vs $10/mo AI" },
+  { slug: "vs-zush", badge: "COMPARISON", title: "CineRename vs Zush", subtitle: "Official TheTVDB/TVmaze/AniList · Linux & Docker · €1/mo vs $10/mo AI" },
+
+  // Media Server Landing Pages
+  { slug: "plex-renamer", badge: "PLEX MEDIA SERVER", title: "Plex File Renamer", subtitle: "Official {edition-...}, {tvdb-...}, 4K HDR tags & 1-click Undo" },
+  { slug: "jellyfin-renamer", badge: "JELLYFIN MEDIA SERVER", title: "Jellyfin Media Renamer", subtitle: "[tvdbid-...], multi-version grouping, .forced/.sdh & Docker Watch Folders" },
 
   // OS Download Pages
   { slug: "download-macos", badge: "MACOS · APPLE SILICON & INTEL", title: "CineRename for macOS", subtitle: "Native Rust arm64 & Intel · Homebrew Cask · Zero Java" },
@@ -114,6 +118,8 @@ const DEDICATED_CARDS = [
   // Guides & Tool & Trust
   { slug: "guides", badge: "MEDIA LIBRARY GUIDES", title: "Plex & Jellyfin Naming Guides", subtitle: "Conventions, subtitles, anime, duplicates, NAS & Docker playbooks" },
   { slug: "guide-plex-jellyfin", badge: "NAMING GUIDE", title: "Plex & Jellyfin Naming Conventions", subtitle: "Exact folder & filename syntax for 100% accurate library matching" },
+  { slug: "guide-multi-episode-specials", badge: "NAMING GUIDE", title: "Multi-Episodes & Specials (Season 00)", subtitle: "S01E01-E02 ranges, Season 00 specials & OVAs for Plex & Jellyfin" },
+  { slug: "guide-extras-trailers", badge: "NAMING GUIDE", title: "Local Extras, Behind the Scenes & Trailers", subtitle: "Keep bonus features & trailers cleanly separated in Plex & Jellyfin" },
   { slug: "guide-fix-matches", badge: "TROUBLESHOOTING GUIDE", title: "Fix Wrong Plex & Jellyfin Matches", subtitle: "Provider IDs, release years, editions & clean folder structure" },
   { slug: "guide-subtitles", badge: "SUBTITLE GUIDE", title: "Subtitle Naming for Plex & Jellyfin", subtitle: "ISO language codes, .forced, .sdh & automatic sidecar sync" },
   { slug: "guide-kodi-emby-infuse", badge: "NAMING GUIDE", title: "Kodi, Emby & Infuse Naming Guide", subtitle: "One clean media structure that works across every player" },

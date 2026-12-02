@@ -436,7 +436,7 @@ export default function ComparisonPage({ namespace }) {
           </Link>
           <span>•</span>
           <a
-            href={currentLocale === "en" ? "/docs/watch-folders" : `/docs/${currentLocale}/watch-folders`}
+            href={["fr", "es", "zh"].includes(currentLocale) ? `/docs/${currentLocale}/watch-folders` : "/docs/watch-folders"}
             className="hover:text-primary-300 transition-colors underline underline-offset-4"
           >
             {currentLocale === "fr"
@@ -449,7 +449,7 @@ export default function ComparisonPage({ namespace }) {
           </a>
           <span>•</span>
           <a
-            href={currentLocale === "en" ? "/docs/studio" : `/docs/${currentLocale}/studio`}
+            href={["fr", "es", "zh"].includes(currentLocale) ? `/docs/${currentLocale}/studio` : "/docs/studio"}
             className="hover:text-primary-300 transition-colors underline underline-offset-4"
           >
             {currentLocale === "fr"

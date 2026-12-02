@@ -25,7 +25,7 @@ function renderFormattedAnswer(text, currentLocale = "en") {
       // Direct <a> to avoid next-intl prefixing /fr/docs/... which causes a 404
       let targetHref = href;
       const isAlreadyLocalized = /^\/docs\/(fr|es|zh)\b/.test(href);
-      if (!isAlreadyLocalized && currentLocale !== "en") {
+      if (!isAlreadyLocalized && ["fr", "es", "zh"].includes(currentLocale)) {
         targetHref = `/docs/${currentLocale}/${href.replace(/^\/docs\/?/, "")}`;
       }
       parts.push(

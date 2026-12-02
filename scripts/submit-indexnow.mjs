@@ -14,7 +14,7 @@ const keyLocation = `https://${host}/${key}.txt`;
 
 // Read the generated lastmod or fetch sitemap to get URL list
 const lastmod = JSON.parse(readFileSync(join(root, "lib", "lastmod.generated.json"), "utf8"));
-const locales = ["", "/fr", "/es", "/zh"];
+const locales = ["", "/fr", "/es", "/zh", "/de", "/pt", "/it", "/ja"];
 
 const urlList = [];
 for (const path of Object.keys(lastmod)) {

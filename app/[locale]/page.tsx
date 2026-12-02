@@ -114,8 +114,8 @@ export default async function Home({ params }: Props) {
         >
           <Hero />
           <HomeDemo />
-          <VideoDemo />
           <ProcessSteps />
+          <VideoDemo className="bg-surface" />
           <SocialProof />
           <PerksGrid />
           <ComparisonFilebot showFaq={false} />

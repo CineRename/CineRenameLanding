@@ -7,12 +7,12 @@ import { trackEvent } from "@/lib/tracking";
 
 const VIDEO_ID = "x8KdVDrqXZ4";
 
-export default function VideoDemo() {
+export default function VideoDemo({ className = "" }: { className?: string }) {
   const t = useTranslations("videoDemo");
   const [playing, setPlaying] = useState(false);
 
   return (
-    <section className="px-4 sm:px-6 lg:px-8 py-14">
+    <section className={`px-4 sm:px-6 lg:px-8 py-14 ${className}`}>
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-6">
           <p className="text-xs font-semibold uppercase tracking-widest text-primary-400 mb-2">

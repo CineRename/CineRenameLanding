@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import {
   ArrowRight,
   CheckCircle2,
+  CornerDownRight,
   Film,
   FolderOpen,
   RotateCcw,
@@ -214,52 +215,69 @@ export default function HomeDemo() {
             </div>
           </div>
 
-          {/* Rows Preview */}
+          {/* Rows Preview — Full-width stacked lines so filenames & extensions are never truncated */}
           <div className="divide-y divide-border/50">
             {scenario.rows.map((row) => {
               const targetPath = includeTags ? row.afterWithTags : row.afterClean;
+              const lastSlash = targetPath.lastIndexOf("/");
+              const folderPart = lastSlash >= 0 ? targetPath.slice(0, lastSlash + 1) : "";
+              const filePart = lastSlash >= 0 ? targetPath.slice(lastSlash + 1) : targetPath;
+
               return (
                 <div
                   key={row.before}
-                  className="grid grid-cols-1 lg:grid-cols-12 gap-2 lg:gap-4 items-center px-4 py-3.5 text-left hover:bg-surface/40 transition-colors"
+                  className="px-4 sm:px-5 py-4 text-left hover:bg-surface/40 transition-colors space-y-2"
                 >
-                  <div className="lg:col-span-5 min-w-0">
-                    <div className="text-[10px] uppercase tracking-wider text-gray-500 mb-0.5 flex items-center gap-1">
-                      {row.isSubtitle && <Subtitles className="w-3 h-3 text-gray-400" aria-hidden="true" />}
-                      <span>{t("beforeLabel")}</span>
+                  {/* Before row */}
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <div className="flex flex-wrap items-baseline gap-2 min-w-0 flex-1">
+                      <span className="inline-flex items-center gap-1 shrink-0 text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded bg-surface border border-border/70 text-gray-400">
+                        {row.isSubtitle && <Subtitles className="w-3 h-3 text-gray-400" aria-hidden="true" />}
+                        <span>{t("beforeLabel")}</span>
+                      </span>
+                      <code
+                        className={`text-xs sm:text-[13px] font-mono break-all sm:break-words leading-relaxed ${
+                          renamed ? "text-gray-500 line-through" : "text-gray-200"
+                        }`}
+                      >
+                        {row.before}
+                      </code>
                     </div>
-                    <code className={`block text-xs font-mono truncate ${renamed ? "text-gray-500 line-through" : "text-gray-200"}`} title={row.before}>
-                      {row.before}
-                    </code>
+                    <span className="shrink-0 text-[10px] font-mono px-2 py-0.5 rounded bg-surface border border-border/70 text-gray-400">
+                      {row.provider}
+                    </span>
                   </div>
 
-                  <div className="hidden lg:flex lg:col-span-1 justify-center">
-                    <ArrowRight
-                      className={`w-4 h-4 transition-colors ${renamed ? "text-primary-400" : "text-gray-600"}`}
+                  {/* After row */}
+                  <div className="flex items-start gap-2 pl-1 sm:pl-3">
+                    <CornerDownRight
+                      className={`w-4 h-4 shrink-0 mt-0.5 transition-colors ${
+                        renamed ? "text-primary-400" : "text-gray-600"
+                      }`}
                       aria-hidden="true"
                     />
-                  </div>
-
-                  <div className="lg:col-span-6 min-w-0">
-                    <div className="flex items-center justify-between gap-2 mb-0.5">
-                      <span className="text-[10px] uppercase tracking-wider text-gray-500 flex items-center gap-1">
-                        {renamed ? (
-                          <CheckCircle2 className="w-3 h-3 text-emerald-400" aria-hidden="true" />
-                        ) : null}
+                    <div className="flex flex-wrap items-baseline gap-2 min-w-0 flex-1">
+                      <span
+                        className={`inline-flex items-center gap-1 shrink-0 text-[10px] font-semibold uppercase tracking-wider px-1.5 py-0.5 rounded border ${
+                          renamed
+                            ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-300"
+                            : "bg-surface border-border/70 text-gray-400"
+                        }`}
+                      >
+                        {renamed && <CheckCircle2 className="w-3 h-3 text-emerald-400" aria-hidden="true" />}
                         <span>{renamed ? t("afterLabel") : t("pendingLabel")}</span>
                       </span>
-                      <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-surface border border-border/70 text-gray-400">
-                        {row.provider}
-                      </span>
+                      <code className="text-xs sm:text-[13px] font-mono break-all sm:break-words leading-relaxed">
+                        {renamed ? (
+                          <>
+                            <span className="text-gray-400">{folderPart}</span>
+                            <span className="text-emerald-300 font-medium">{filePart}</span>
+                          </>
+                        ) : (
+                          <span className="text-gray-400">{row.before}</span>
+                        )}
+                      </code>
                     </div>
-                    <code
-                      className={`block text-xs font-mono break-all sm:truncate transition-colors ${
-                        renamed ? "text-emerald-300 font-medium" : "text-gray-400"
-                      }`}
-                      title={targetPath}
-                    >
-                      {renamed ? targetPath : row.before}
-                    </code>
                   </div>
                 </div>
               );

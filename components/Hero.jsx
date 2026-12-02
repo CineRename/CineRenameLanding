@@ -57,14 +57,6 @@ const Hero = () => {
               {t("hero.cta.main")}
               <ArrowRight className="w-4 h-4 ml-2" />
             </Link>
-            <Link
-              href="/tools/plex-naming-generator"
-              onClick={() => trackEvent("clic_bouton_hero", { cta: "naming-tool" })}
-              className="inline-flex items-center justify-center px-6 py-4 bg-surface/80 border border-border text-foreground font-semibold rounded-lg hover:border-primary-500/60 hover:text-primary-300 transition-all"
-            >
-              <Sparkles className="w-4 h-4 mr-2 text-primary-400" />
-              {t("hero.cta.namingTool")}
-            </Link>
           </div>
         </div>
       </div>

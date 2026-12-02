@@ -11,7 +11,7 @@ const Footer = () => {
   const router = useRouter();
   const pathname = usePathname();
   const currentLocale = useLocale();
-  const docsBase = currentLocale === 'en' ? '/docs/' : `/docs/${currentLocale}/`;
+  const docsBase = ['fr', 'es', 'zh'].includes(currentLocale) ? `/docs/${currentLocale}/` : '/docs/';
 
   const handleLanguageChange = (newLocale: string) => {
     trackEvent("changement_langue", { from_locale: currentLocale, to_locale: newLocale });
@@ -46,6 +46,9 @@ const Footer = () => {
               <a href="https://github.com/CineRename" onClick={() => trackEvent("clic_social", { platform: "github" })} className="text-muted-foreground hover:text-primary-400 text-sm font-medium transition-colors" target="_blank" rel="noopener noreferrer">
                 GitHub
               </a>
+              <a href="https://youtu.be/x8KdVDrqXZ4" onClick={() => trackEvent("clic_social", { platform: "youtube" })} className="text-muted-foreground hover:text-primary-400 text-sm font-medium transition-colors" target="_blank" rel="noopener noreferrer">
+                YouTube
+              </a>
             </div>
             <div className="mt-6">
               <a
@@ -73,12 +76,12 @@ const Footer = () => {
             <ul className="space-y-2">
               <li className="mb-3">
                 <Link href="/about" onClick={() => trackEvent("clic_lien_footer", { link: "about" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
-                  {currentLocale === 'fr' ? 'À propos' : currentLocale === 'es' ? 'Acerca de' : currentLocale === 'zh' ? '关于我们' : 'About'}
+                  {currentLocale === 'fr' ? 'À propos' : currentLocale === 'es' ? 'Acerca de' : currentLocale === 'de' ? 'Über uns' : currentLocale === 'pt' ? 'Sobre' : currentLocale === 'it' ? 'Chi siamo' : currentLocale === 'ja' ? '概要' : currentLocale === 'zh' ? '关于我们' : 'About'}
                 </Link>
               </li>
               <li className="mb-3">
                 <Link href="/security" onClick={() => trackEvent("clic_lien_footer", { link: "security" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
-                  {currentLocale === 'fr' ? 'Sécurité & Confidentialité' : currentLocale === 'es' ? 'Seguridad y Privacidad' : currentLocale === 'zh' ? '安全与隐私' : 'Security & Privacy'}
+                  {currentLocale === 'fr' ? 'Sécurité & Confidentialité' : currentLocale === 'es' ? 'Seguridad y Privacidad' : currentLocale === 'de' ? 'Sicherheit & Datenschutz' : currentLocale === 'pt' ? 'Segurança e Privacidade' : currentLocale === 'it' ? 'Sicurezza e Privacy' : currentLocale === 'ja' ? 'セキュリティとプライバシー' : currentLocale === 'zh' ? '安全与隐私' : 'Security & Privacy'}
                 </Link>
               </li>
               <li className="mb-3">
@@ -362,15 +365,19 @@ const Footer = () => {
                   className="bg-surface text-gray-300 text-sm border border-border rounded px-2 py-1 focus:outline-none focus:border-primary-500"
                   aria-label={t("footer.language.label")}
                 >
-                  <option value="en">{t("footer.language.en")}</option>
-                  <option value="fr">{t("footer.language.fr")}</option>
-                  <option value="es">{t("footer.language.es")}</option>
-                  <option value="zh">{t("footer.language.zh")}</option>
+                  <option value="en">English</option>
+                  <option value="fr">Français</option>
+                  <option value="es">Español</option>
+                  <option value="de">Deutsch</option>
+                  <option value="pt">Português</option>
+                  <option value="it">Italiano</option>
+                  <option value="ja">日本語</option>
+                  <option value="zh">中文</option>
                 </select>
               </div>
 
               {/* Crawlable HTML links for search engine bots & accessibility */}
-              <nav aria-label={t("footer.language.label")} className="flex items-center gap-2 text-xs text-muted-foreground">
+              <nav aria-label={t("footer.language.label")} className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                 <span className="hidden sm:inline text-border">|</span>
                 {/* English has no URL prefix: link straight to the canonical URL instead of a /en/... 308 redirect. */}
                 <a
@@ -380,33 +387,27 @@ const Footer = () => {
                 >
                   EN
                 </a>
-                <span>·</span>
-                <Link
-                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                  href={pathname as any}
-                  locale="fr"
-                  className={`hover:text-primary-300 transition-colors ${currentLocale === "fr" ? "text-primary-400 font-semibold" : ""}`}
-                >
-                  FR
-                </Link>
-                <span>·</span>
-                <Link
-                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                  href={pathname as any}
-                  locale="es"
-                  className={`hover:text-primary-300 transition-colors ${currentLocale === "es" ? "text-primary-400 font-semibold" : ""}`}
-                >
-                  ES
-                </Link>
-                <span>·</span>
-                <Link
-                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                  href={pathname as any}
-                  locale="zh"
-                  className={`hover:text-primary-300 transition-colors ${currentLocale === "zh" ? "text-primary-400 font-semibold" : ""}`}
-                >
-                  中文
-                </Link>
+                {([
+                  { code: "fr", label: "FR" },
+                  { code: "es", label: "ES" },
+                  { code: "de", label: "DE" },
+                  { code: "pt", label: "PT" },
+                  { code: "it", label: "IT" },
+                  { code: "ja", label: "日本語" },
+                  { code: "zh", label: "中文" },
+                ] as const).map((lang) => (
+                  <React.Fragment key={lang.code}>
+                    <span>·</span>
+                    <Link
+                      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                      href={pathname as any}
+                      locale={lang.code}
+                      className={`hover:text-primary-300 transition-colors ${currentLocale === lang.code ? "text-primary-400 font-semibold" : ""}`}
+                    >
+                      {lang.label}
+                    </Link>
+                  </React.Fragment>
+                ))}
               </nav>
             </div>
 

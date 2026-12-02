@@ -3,9 +3,11 @@ import { getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HowToRename from "@/components/HowToRename";
+import VideoDemo from "@/components/VideoDemo";
 import ScopedMessages from "@/components/ScopedMessages";
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle, getLastmodDate, getSimpleBreadcrumbJsonLd } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
+import { getVideoDemoJsonLd } from "@/lib/product";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -34,6 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function HowToRenamePage({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "howToRenamePage" });
+  const tVideo = await getTranslations({ locale, namespace: "videoDemo" });
   const seo = getSeoMetadata(locale, "/how-to-rename");
   const rawSteps = (t.raw("steps") as Array<{ number: string; title: string; description: string }>) || [];
 
@@ -103,6 +106,12 @@ export default async function HowToRenamePage({ params }: Props) {
     })),
   };
 
+  const videoJsonLd = getVideoDemoJsonLd({
+    siteUrl,
+    name: tVideo("schemaTitle"),
+    description: tVideo("subtitle"),
+  });
+
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col">
       <script
@@ -120,10 +129,16 @@ export default async function HowToRenamePage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }}
       />
+      <script
+        id="how-to-rename-video-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
+      />
       <Header />
       <main className="flex-grow pt-16">
-        <ScopedMessages namespaces={["howToRenamePage"]}>
+        <ScopedMessages namespaces={["howToRenamePage", "videoDemo"]}>
           <HowToRename />
+          <VideoDemo />
         </ScopedMessages>
       </main>
       <Footer />

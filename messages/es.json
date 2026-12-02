@@ -5019,5 +5019,15 @@
         "answer": "trailers, behind the scenes, deleted scenes, featurettes, interviews, scenes y shorts funcionan igual en ambos."
       }
     ]
+  },
+  "videoDemo": {
+    "eyebrow": "Demostración en vídeo",
+    "title": "Mira a CineRename organizar una biblioteca real en 4 minutos",
+    "subtitle": "Ve en acción la detección automática de películas, series y anime, plantillas Plex y Jellyfin, subtítulos y Deshacer en 1 clic.",
+    "schemaTitle": "Demo en vídeo de CineRename — Renombra películas, series y anime para Plex y Jellyfin",
+    "playAria": "Reproducir vídeo de demostración de CineRename (4 minutos)",
+    "thumbnailAlt": "Vídeo de demostración de CineRename renombrando películas, series y anime",
+    "watchBadge": "Clic para ver la demo (YouTube)",
+    "youtubeLink": "Ver en YouTube"
   }
 }

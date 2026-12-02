@@ -12,7 +12,7 @@ const Header = () => {
   const pathname = usePathname(); // This is now prefix-less (e.g. '/' or '/pricing')
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const docsBase = currentLocale === 'en' ? '/docs/' : `/docs/${currentLocale}/`;
+  const docsBase = ['fr', 'es', 'zh'].includes(currentLocale) ? `/docs/${currentLocale}/` : '/docs/';
 
   useEffect(() => {
     const handleScroll = () => {

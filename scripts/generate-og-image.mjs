@@ -43,6 +43,26 @@ const VARIANTS = [
     subtitle: "电影 · 剧集 · 动漫 · 字幕 — Plex 与 Jellyfin 自动重命名",
     font: "Noto Sans CJK SC, Noto Serif CJK SC, DejaVu Sans, sans-serif",
   },
+  {
+    file: "og-image-de.png",
+    subtitle: "Filme · Serien · Anime · Untertitel — Plex &amp; Jellyfin",
+    font: "DejaVu Sans, Arial, Helvetica, sans-serif",
+  },
+  {
+    file: "og-image-pt.png",
+    subtitle: "Filmes · Séries · Anime · Legendas — Plex &amp; Jellyfin",
+    font: "DejaVu Sans, Arial, Helvetica, sans-serif",
+  },
+  {
+    file: "og-image-it.png",
+    subtitle: "Film · Serie TV · Anime · Sottotitoli — Plex &amp; Jellyfin",
+    font: "DejaVu Sans, Arial, Helvetica, sans-serif",
+  },
+  {
+    file: "og-image-ja.png",
+    subtitle: "映画 · ドラマ · アニメ · 字幕 — Plex・Jellyfin 自動リネーム",
+    font: "Hiragino Sans, Noto Sans CJK JP, DejaVu Sans, sans-serif",
+  },
 ];
 
 const shot = await sharp(join(root, "public/assets/img/screen-studio.webp"))

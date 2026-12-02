@@ -5023,5 +5023,15 @@
         "answer": "trailers、behind the scenes、deleted scenes、featurettes、interviews、scenes 和 shorts 在两者中完全通用。"
       }
     ]
+  },
+  "videoDemo": {
+    "eyebrow": "视频演示",
+    "title": "4 分钟实机演示：用 CineRename 自动整理真实媒体库",
+    "subtitle": "直观体验电影、剧集与动漫自动识别、Plex/Jellyfin 命名模板、字幕同步以及一键安全撤销。",
+    "schemaTitle": "CineRename 实机视频演示 — 轻松批量重命名 Plex 与 Jellyfin 电影剧集动漫",
+    "playAria": "播放 CineRename 4 分钟视频演示",
+    "thumbnailAlt": "CineRename 桌面端视频演示：自动整理电影、剧集与动漫媒体库",
+    "watchBadge": "点击播放演示视频 (YouTube)",
+    "youtubeLink": "在 YouTube 上观看"
   }
 }

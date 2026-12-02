@@ -18,6 +18,7 @@ export const ORGANIZATION_SAME_AS = [
   "https://github.com/CineRename/CineRename-Releases",
   "https://github.com/CineRename/homebrew-cinerename",
   "https://github.com/CineRename/unraid-templates",
+  "https://www.youtube.com/@osevolvefr",
   "https://x.com/CineRename",
   "https://discord.gg/2cjMVyF6ux",
   "https://apps.microsoft.com/detail/9N7JL6NXFVGW",
@@ -25,6 +26,37 @@ export const ORGANIZATION_SAME_AS = [
   "https://www.producthunt.com/products/cinerename",
   "https://tools.cafe/p/cinerename",
 ] as const;
+
+export const DEMO_VIDEO_ID = "x8KdVDrqXZ4";
+
+export function getVideoDemoJsonLd({
+  siteUrl,
+  name,
+  description,
+}: {
+  siteUrl: string;
+  name: string;
+  description: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name,
+    description,
+    thumbnailUrl: [
+      `https://i.ytimg.com/vi/${DEMO_VIDEO_ID}/maxresdefault.jpg`,
+      `https://i.ytimg.com/vi/${DEMO_VIDEO_ID}/hqdefault.jpg`,
+    ],
+    uploadDate: "2026-09-11T23:00:39-07:00",
+    duration: "PT4M6S",
+    inLanguage: "fr",
+    contentUrl: `https://www.youtube.com/watch?v=${DEMO_VIDEO_ID}`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${DEMO_VIDEO_ID}`,
+    publisher: {
+      "@id": `${siteUrl}/#organization`,
+    },
+  };
+}
 
 export const PRODUCT_OFFERS = [
   {
@@ -129,7 +161,7 @@ export function getSoftwareApplicationJsonLd({
     "@id": `${siteUrl}/#software`,
     name: PRODUCT_NAME,
     publisher: { "@id": `${siteUrl}/#organization` },
-    inLanguage: ["en", "fr", "es", "zh"],
+    inLanguage: ["en", "fr", "es", "zh", "de", "pt", "it", "ja"],
     brand: {
       "@type": "Brand",
       name: PRODUCT_NAME,
@@ -139,9 +171,9 @@ export function getSoftwareApplicationJsonLd({
     operatingSystem: "Windows 10, Windows 11, macOS, Linux, Docker",
     softwareRequirements: "No runtime dependencies. Standalone Rust binary.",
     releaseNotes:
-      locale === routing.defaultLocale
-        ? `${siteUrl}/docs/changelog`
-        : `${siteUrl}/docs/${locale}/changelog`,
+      locale === "fr" || locale === "es" || locale === "zh"
+        ? `${siteUrl}/docs/${locale}/changelog`
+        : `${siteUrl}/docs/changelog`,
     description,
     url: siteUrl,
     downloadUrl: localizedUrl(siteUrl, locale, "/download"),

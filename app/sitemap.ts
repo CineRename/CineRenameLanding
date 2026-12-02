@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { getSiteUrl } from '@/lib/site';
 import lastmodDates from '@/lib/lastmod.generated.json';
 
-const LOCALES = ['en', 'fr', 'es', 'zh'] as const;
+const LOCALES = ['en', 'fr', 'es', 'zh', 'de', 'pt', 'it', 'ja'] as const;
 const DEFAULT_LOCALE = 'en';
 
 // Google ignores <priority> and <changefreq>; only <lastmod> (when reliable) and hreflang matter.

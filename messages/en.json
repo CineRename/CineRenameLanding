@@ -5033,5 +5033,15 @@
         "answer": "trailers, behind the scenes, deleted scenes, featurettes, interviews, scenes and shorts are recognized identically by both Plex and Jellyfin."
       }
     ]
+  },
+  "videoDemo": {
+    "eyebrow": "Video Walkthrough",
+    "title": "Watch CineRename organize a real library in 4 minutes",
+    "subtitle": "See automatic movie, TV show and anime matching, Plex & Jellyfin templates, subtitle search and 1-click Undo in action.",
+    "schemaTitle": "CineRename Video Demo — Rename Movies, TV Shows & Anime for Plex & Jellyfin",
+    "playAria": "Play CineRename 4-minute video walkthrough",
+    "thumbnailAlt": "CineRename desktop app video walkthrough showing movie, TV show and anime renaming",
+    "watchBadge": "Click to watch demo (YouTube)",
+    "youtubeLink": "Watch on YouTube"
   }
 }

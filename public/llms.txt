@@ -4,10 +4,10 @@
 
 CineRename directly renames video and subtitle files on your local storage. It is a modern alternative to FileBot, tinyMediaManager, Sonarr/Radarr (for file renaming), Advanced Renamer and similar tools. Video files are processed locally and are never uploaded. Only titles, IDs, language choices or the OpenSubtitles file fingerprint are sent to the configured metadata and subtitle providers (TheTVDB, TVmaze, AniList, Kitsu, Jikan, OpenSubtitles).
 
-The site is available in English (default), French (/fr), Spanish (/es) and Simplified Chinese (/zh). A complete plain-text version of this information, including the FAQ and pricing details, is at https://cinerename.app/llms-full.txt
+The site is available in 8 languages: English (default), French (/fr), Spanish (/es), German (/de), Portuguese (/pt), Italian (/it), Japanese (/ja) and Simplified Chinese (/zh). A complete plain-text version of this information, including the FAQ and pricing details, is at https://cinerename.app/llms-full.txt
 
 ## Product & Free Online Tool
-- [Homepage](https://cinerename.app): overview, interactive before/after demo, how it works, FAQ
+- [Homepage](https://cinerename.app): overview, interactive before/after demo, 4-minute video walkthrough (https://youtu.be/x8KdVDrqXZ4), how it works, FAQ
 - [Plex File Renamer](https://cinerename.app/plex-renamer): official Plex Media Server naming presets ({edition-...}, {tvdb-...}, Season 00, subtitles)
 - [Jellyfin Media Renamer](https://cinerename.app/jellyfin-renamer): official Jellyfin naming presets ([tvdbid-...], multi-version grouping, .default/.forced/.sdh, Docker Watch Folders)
 - [Free Online Plex & Jellyfin Naming Generator](https://cinerename.app/tools/plex-naming-generator): test messy filenames and preview Plex, Jellyfin, Emby, Kodi & Infuse folder layouts locally in the browser

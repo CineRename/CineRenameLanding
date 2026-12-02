@@ -38,6 +38,10 @@ export const OG_LOCALE_MAP: Record<string, string> = {
   fr: 'fr_FR',
   es: 'es_ES',
   zh: 'zh_CN',
+  de: 'de_DE',
+  pt: 'pt_BR',
+  it: 'it_IT',
+  ja: 'ja_JP',
   en: 'en_US',
 };
 
@@ -48,7 +52,13 @@ export const DEFAULT_SOCIAL_IMAGE = {
 };
 
 export function getSocialImageForLocale(locale: string): string {
-  return locale === 'fr' || locale === 'es' || locale === 'zh'
+  return locale === 'fr' ||
+    locale === 'es' ||
+    locale === 'zh' ||
+    locale === 'de' ||
+    locale === 'pt' ||
+    locale === 'it' ||
+    locale === 'ja'
     ? `/assets/img/og-image-${locale}.png`
     : DEFAULT_SOCIAL_IMAGE.url;
 }
@@ -106,7 +116,7 @@ const DEDICATED_OG_BY_PATH: Record<string, string> = {
 
 export function getSocialImageForUrl(url: string, locale: string): string {
   try {
-    const pathname = new URL(url).pathname.replace(/^\/(fr|es|zh)(?=\/|$)/, '') || '/';
+    const pathname = new URL(url).pathname.replace(/^\/(fr|es|zh|de|pt|it|ja)(?=\/|$)/, '') || '/';
     if (DEDICATED_OG_BY_PATH[pathname]) {
       return DEDICATED_OG_BY_PATH[pathname];
     }
@@ -188,6 +198,14 @@ export function getComparisonBreadcrumbJsonLd({
       ? 'Alternativas'
       : locale === 'zh'
       ? '替代方案'
+      : locale === 'de'
+      ? 'Alternativen'
+      : locale === 'pt'
+      ? 'Alternativas'
+      : locale === 'it'
+      ? 'Alternative'
+      : locale === 'ja'
+      ? '代替ソフト'
       : 'Alternatives';
 
   return {
@@ -268,6 +286,14 @@ export function getGuideBreadcrumbJsonLd({
       ? 'Inicio'
       : locale === 'zh'
       ? '首页'
+      : locale === 'de'
+      ? 'Startseite'
+      : locale === 'pt'
+      ? 'Início'
+      : locale === 'it'
+      ? 'Home'
+      : locale === 'ja'
+      ? 'ホーム'
       : 'Home';
   const guidesName =
     locale === 'fr'
@@ -276,6 +302,14 @@ export function getGuideBreadcrumbJsonLd({
       ? 'Guías'
       : locale === 'zh'
       ? '指南'
+      : locale === 'de'
+      ? 'Anleitungen'
+      : locale === 'pt'
+      ? 'Guias'
+      : locale === 'it'
+      ? 'Guide'
+      : locale === 'ja'
+      ? 'ガイド'
       : 'Guides';
 
   return {

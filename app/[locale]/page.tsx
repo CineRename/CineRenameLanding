@@ -4,6 +4,7 @@ import dynamic from 'next/dynamic';
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import HomeDemo from "@/components/HomeDemo";
+import VideoDemo from "@/components/VideoDemo";
 import Footer from "@/components/Footer";
 import AtAGlance from "@/components/AtAGlance";
 import ScopedMessages from "@/components/ScopedMessages";
@@ -19,7 +20,7 @@ const FinalCTA = dynamic(() => import("@/components/FinalCTA"));
 
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
-import { getSoftwareApplicationJsonLd } from "@/lib/product";
+import { getSoftwareApplicationJsonLd, getVideoDemoJsonLd } from "@/lib/product";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -47,6 +48,7 @@ export default async function Home({ params }: Props) {
   const { locale } = await params;
   const tFaq = await getTranslations({ locale, namespace: 'faq' });
   const tSeo = await getTranslations({ locale, namespace: 'seo' });
+  const tVideo = await getTranslations({ locale, namespace: 'videoDemo' });
   const siteUrl = getSiteUrl();
 
   const faqItems = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((idx) => ({
@@ -68,6 +70,11 @@ export default async function Home({ params }: Props) {
     locale,
     description: tSeo('description'),
   });
+  const videoJsonLd = getVideoDemoJsonLd({
+    siteUrl,
+    name: tVideo('schemaTitle'),
+    description: tVideo('subtitle'),
+  });
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -75,6 +82,11 @@ export default async function Home({ params }: Props) {
         id="schema-software"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareJsonLd) }}
+      />
+      <script
+        id="schema-video"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
       />
       <script
         id="ld-faq"
@@ -87,6 +99,7 @@ export default async function Home({ params }: Props) {
           namespaces={[
             "hero",
             "homeDemo",
+            "videoDemo",
             "socialProof",
             "processSteps",
             "howItWorks",
@@ -101,6 +114,7 @@ export default async function Home({ params }: Props) {
         >
           <Hero />
           <HomeDemo />
+          <VideoDemo />
           <ProcessSteps />
           <SocialProof />
           <PerksGrid />

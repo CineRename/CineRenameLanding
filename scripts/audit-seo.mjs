@@ -190,7 +190,7 @@ async function auditUrl(url) {
     }
   } else {
     const langs = meta.hreflangs.map((h) => h.lang);
-    const expected = ['en', 'fr', 'es', 'zh', 'x-default'];
+    const expected = ['en', 'fr', 'es', 'zh', 'de', 'pt', 'it', 'ja', 'x-default'];
     const missing = expected.filter((l) => !langs.includes(l));
     if (missing.length > 0) {
       issues.push(`Missing hreflangs: [${missing.join(', ')}]`);

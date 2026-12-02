@@ -34,5 +34,5 @@ export const config = {
   // Match all pathnames except for
   // - … if they start with `/api`, `/_next` or `/_vercel`
   // - … the ones containing a dot (e.g. `favicon.ico`)
-  matcher: ['/', '/(fr|es|zh|en)/:path*', '/((?!api|_next|_vercel|.*\\..*).*)']
+  matcher: ['/', '/(fr|es|zh|de|pt|it|ja|en)/:path*', '/((?!api|_next|_vercel|.*\\..*).*)']
 };

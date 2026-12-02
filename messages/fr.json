@@ -5033,5 +5033,15 @@
         "answer": "trailers, behind the scenes, deleted scenes, featurettes, interviews, scenes et shorts sont reconnus de manière identique par les deux serveurs."
       }
     ]
+  },
+  "videoDemo": {
+    "eyebrow": "Démo vidéo",
+    "title": "Voir CineRename organiser une vraie bibliothèque en 4 minutes",
+    "subtitle": "Découvrez la détection automatique de films, séries et animes, les presets Plex & Jellyfin, les sous-titres et l'annulation en 1 clic.",
+    "schemaTitle": "Renommer ses Films, Séries et Animes facilement (alternative à FileBot) — CineRename",
+    "playAria": "Lancer la démonstration vidéo CineRename (4 minutes)",
+    "thumbnailAlt": "Démonstration vidéo de CineRename renommant des films, séries et animes pour Plex et Jellyfin",
+    "watchBadge": "Cliquer pour lancer la démo (YouTube)",
+    "youtubeLink": "Voir sur YouTube"
   }
 }

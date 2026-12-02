@@ -745,19 +745,19 @@
       "description": "Comment renommer en lot vos films, séries et fichiers MKV sur macOS Apple Silicon, Windows 11 et Linux via Homebrew, Microsoft Store, Snap ou AppImage."
     },
     "downloadMacos": {
-      "title": "Renommer films & séries sur macOS (Apple Silicon & Intel)",
+      "title": "Renommer films et séries macOS (Apple Silicon)",
       "description": "Téléchargez CineRename pour macOS (M1–M4 et Intel). Application Rust native pour renommer films, séries, animes et sous-titres pour Plex, Jellyfin et Infuse."
     },
     "downloadWindows": {
-      "title": "Renommer films & séries en masse sur Windows 10 & 11",
+      "title": "Renommer films et séries sur Windows 10 et 11",
       "description": "Téléchargez CineRename pour Windows (.exe, .msi, .zip portable ou Microsoft Store). Logiciel Rust natif rapide pour organiser vos bibliothèques Plex, Jellyfin et Kodi."
     },
     "downloadLinux": {
-      "title": "Renommer films & séries sur Linux (AppImage, Deb, Snap)",
+      "title": "Renommer films et séries Linux (AppImage, Deb)",
       "description": "Téléchargez CineRename pour Linux desktop et serveur : AppImage universel, paquets .deb, .rpm et Snap pour organiser vos bibliothèques Plex, Jellyfin et Emby."
     },
     "downloadDocker": {
-      "title": "Docker & NAS : renommage Unraid, Synology & TrueNAS",
+      "title": "Docker et NAS : Unraid, Synology et TrueNAS",
       "description": "Déployez CineRename en Docker (x64/ARM64) sur Unraid, Synology, QNAP ou TrueNAS avec dossiers surveillés automatiques pour Plex, Jellyfin et Emby."
     }
   },

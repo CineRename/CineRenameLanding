@@ -745,7 +745,7 @@
       "description": "How to bulk rename movies, TV shows, and MKV files on macOS Apple Silicon, Windows 11, and Linux with Homebrew, Microsoft Store, Snap, or AppImage."
     },
     "downloadMacos": {
-      "title": "Movie & TV Show Renamer for macOS (Apple Silicon & Intel)",
+      "title": "Movie & TV Renamer for macOS (Apple Silicon, Intel)",
       "description": "Download CineRename for macOS. Native Rust app for Apple Silicon and Intel Macs to batch rename movies, TV shows, anime and subtitles for Plex, Jellyfin and Infuse."
     },
     "downloadWindows": {
@@ -757,7 +757,7 @@
       "description": "Download CineRename for Linux desktop and servers. Universal AppImage, Debian .deb, Fedora .rpm and Snap packages for Plex, Jellyfin and Emby media libraries."
     },
     "downloadDocker": {
-      "title": "Docker & NAS Media Renamer for Unraid, Synology & TrueNAS",
+      "title": "Docker & NAS Media Renamer (Unraid, Synology)",
       "description": "Run CineRename headless on Unraid, Synology, QNAP or TrueNAS with Docker x64/ARM64 and automated Watch Folders for Plex, Jellyfin and Emby libraries."
     }
   },

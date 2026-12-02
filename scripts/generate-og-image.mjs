@@ -103,6 +103,7 @@ const DEDICATED_CARDS = [
   { slug: "vs-mnamer", badge: "COMPARISON", title: "CineRename vs mnamer", subtitle: "Visual Studio preview + headless CLI, MediaInfo & subtitle sync" },
   { slug: "vs-renameflow", badge: "COMPARISON", title: "CineRename vs RenameFlow", subtitle: "Full Plex/Jellyfin/Emby templates, subtitles & NAS automation" },
   { slug: "vs-grand-media-station", badge: "COMPARISON", title: "CineRename vs Grand Media Station", subtitle: "macOS + Docker support · €30 Lifetime vs $149.99 · 14-day refund" },
+  { slug: "vs-zush", badge: "COMPARISON", title: "CineRename vs Zush", subtitle: "Official TVDB/OMDb/AniDB · Linux & Docker · €1/mo vs $10/mo AI" },
 
   // OS Download Pages
   { slug: "download-macos", badge: "MACOS · APPLE SILICON & INTEL", title: "CineRename for macOS", subtitle: "Native Rust arm64 & Intel · Homebrew Cask · Zero Java" },

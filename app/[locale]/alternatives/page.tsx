@@ -110,6 +110,7 @@ export default async function AlternativesPage({ params }: Props) {
       { position: 14, name: "Movie Renamer", url: `${baseLocaleUrl}/vs-movie-renamer` },
       { position: 15, name: "theRenamer", url: `${baseLocaleUrl}/vs-therenamer` },
       { position: 16, name: "Grand Media Station", url: `${baseLocaleUrl}/vs-grand-media-station` },
+      { position: 17, name: "Zush", url: `${baseLocaleUrl}/vs-zush` },
     ].map((entry) => ({
       "@type": "ListItem",
       position: entry.position,

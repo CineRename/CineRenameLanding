@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "CineRename | 电影与电视剧自动批量重命名工具 (FileBot 最佳替代)",
-    "description": "适用于 Windows、macOS 和 Linux 的现代媒体重命名工具。自动重命名电影、电视剧与动漫，智能匹配下载字幕，一键整理 Plex 与 Jellyfin 媒体库。"
+    "title": "CineRename — Plex 与 Jellyfin 电影剧集媒体文件重命名工具",
+    "description": "免费 FileBot 替代与本地媒体文件重命名工具，专为 Plex、Jellyfin、Kodi、Emby 与 Infuse 打造。自动匹配 TheTVDB、OMDb 与 AniDB 元数据、同步多语言字幕并清理重复影片，支持 Win/Mac/Linux/Docker。"
   },
   "nav": {
     "features": "功能",
@@ -17,10 +17,10 @@
   "hero": {
     "badge": "电影与电视剧自动批量重命名工具",
     "title": "电影、电视剧与动漫自动重命名工具，专为 Plex、Jellyfin 与 Emby 打造",
-    "titleLine1": "电影、电视剧与动漫自动重命名工具",
-    "titleLine2": "专为 Plex、Jellyfin 与 Emby 打造",
+    "titleLine1": "电影、电视剧与动漫媒体文件重命名工具",
+    "titleLine2": "专为 Plex、Jellyfin 与 Kodi 打造",
     "subtitle": "拖入一个文件夹,获得整洁的媒体库。",
-    "description": "CineRename 自动识别您的电影、电视剧和动漫，智能匹配官方标准名称，下载字幕并整理视频文件夹，完美契合 Plex、Jellyfin 与 Emby。",
+    "description": "CineRename 自动识别您的电影、电视剧和动漫，智能匹配官方标准名称、同步字幕并整理影视文件夹，完美适配 Plex、Jellyfin、Kodi、Emby 与 Infuse。",
     "cta": {
       "main": "免费下载 CineRename",
       "secondary": "观看演示",
@@ -610,8 +610,8 @@
     }
   },
   "metadata": {
-    "title": "CineRename | 电影与电视剧自动批量重命名工具 (FileBot 最佳替代)",
-    "description": "CineRename 是专为 Plex、Jellyfin 和 Emby 打造的现代影视文件批量重命名与整理工具。自动匹配 TheTVDB 与 AniList 官方元数据、基于指纹下载多语言字幕并清理重复文件，原生支持 Windows、macOS 与 Linux。",
+    "title": "CineRename — Plex 与 Jellyfin 电影剧集媒体文件重命名工具",
+    "description": "免费 FileBot 替代与本地媒体文件重命名工具，专为 Plex、Jellyfin、Kodi、Emby 与 Infuse 打造。自动匹配 TheTVDB、OMDb 与 AniDB 元数据、同步多语言字幕并清理重复影片，支持 Win/Mac/Linux/Docker。",
     "download": {
       "title": "下载 CineRename - 免费 | 重命名你的电影与剧集",
       "description": "免费下载 CineRename：支持 Windows（Microsoft Store、.exe）、macOS（.dmg、Homebrew）、Linux（AppImage、.deb、.rpm、Snap）、Unraid、NAS 与 Docker。"
@@ -621,8 +621,8 @@
       "description": "选择适合您的 CineRename 授权方案：完整免费试用、每月 1 欧元灵活订阅或 30 欧元终身专业版许可证。支持最多 20 台设备，享有 14 天无条件退款保障。"
     },
     "vsFilebot": {
-      "title": "2026 年最佳 FileBot 替代软件 — CineRename vs FileBot 全面对比",
-      "description": "为什么 CineRename 是 2026 年替代 FileBot 的最佳方案：基于 Rust 原生开发极速流畅，拥有直观的前后对比预览、自动字幕下载、多版本重复文件清理与一键安全撤销，完全无需安装 Java 运行环境。"
+      "title": "免费 FileBot 替代软件 — CineRename vs FileBot 全面对比",
+      "description": "2026 年免费且现代的 FileBot 替代方案：原生 Rust 媒体文件重命名工具，内置前后对比预览、TheTVDB/OMDb/AniDB 匹配、自动字幕同步、重复文件清理与一键安全撤销，完全无需 Java。"
     },
     "vsTinymediamanager": {
       "title": "CineRename vs tinyMediaManager | 对比与最佳替代方案",
@@ -759,6 +759,10 @@
     "downloadDocker": {
       "title": "Docker 与 NAS 媒体自动重命名 (Unraid / 群晖 / TrueNAS)",
       "description": "在 Unraid、群晖 Synology、威联通 QNAP、TrueNAS 或树莓派上部署轻量级 Rust Docker 镜像（x64/ARM64），通过监控文件夹 24 小时自动整理 Plex 与 Jellyfin 媒体库。"
+    },
+    "vsZush": {
+      "title": "CineRename 对比 Zush — 专业 Plex 与 Jellyfin 媒体重命名",
+      "description": "全面对比 CineRename 与 Zush：官方影视动漫数据库精准匹配、原生支持 Linux 与 Docker/NAS 监控文件夹、字幕同步与查重清理，低至 €1/月或 €30 终身，远低于 $10/月 AI 订阅。"
     }
   },
   "footer": {
@@ -4509,5 +4513,130 @@
       "ctaBody": "免费开始体验，Pro 订阅低至 €1/月或 €30 终身，解锁无限监控文件夹。",
       "ctaButton": "查看定价与免费试用"
     }
+  },
+  "comparisonZush": {
+    "eyebrow": "深度对比",
+    "title": "CineRename 对比 Zush",
+    "subtitle": "Zush 是一款面向 Mac 和 Windows 的通用 AI 文件重命名工具（$10/月或 $36–$48），侧重 PDF、截图和办公文档。CineRename 使用原生 Rust 专为 Plex、Jellyfin、Kodi、Emby 与 Infuse 媒体库打造，支持 Windows、macOS、Linux、Unraid 与 Docker，价格低至 €1/月或 €30 终身。",
+    "summary": {
+      "cards": [
+        {
+          "title": "官方影视数据库 vs 通用 AI 猜测",
+          "description": "无需消耗 AI 额度猜测剧集名，CineRename 直接接入 TheTVDB、OMDb、AniDB、AniList 与 Jikan，精准匹配季集、特别篇、电影版本与动漫番剧。"
+        },
+        {
+          "title": "最高省 10 倍费用（€1/月或 €30 终身）",
+          "description": "Zush 云端 AI 方案需 $10/月（桌面版 $36–$48）。CineRename 提供免费版，Pro 仅需 €1/月、€5/年或 €30 终身（最多 20 台设备，含 14 天退款保证）。"
+        },
+        {
+          "title": "完整支持 Linux、Docker 与 NAS 监控文件夹",
+          "description": "Zush 仅支持 macOS 与 Windows 桌面。CineRename 额外提供 Linux（AppImage/.deb/.rpm/Snap）、无头 NAS、Unraid 模板与 Docker x64/ARM64。"
+        }
+      ]
+    },
+    "table": {
+      "caption": "CineRename 与 Zush 功能与价格全面对比",
+      "headers": {
+        "feature": "对比项目",
+        "cineRename": "CineRename",
+        "competitor": "Zush"
+      },
+      "rows": [
+        {
+          "label": "核心定位",
+          "cineRename": "专为 Plex、Jellyfin、Kodi、Emby 与 Infuse 打造的影视媒体库重命名工具。",
+          "competitor": "面向 PDF、发票、截图与日常文档的通用 AI 文件重命名软件。",
+          "tone": "warn",
+          "highlight": true
+        },
+        {
+          "label": "元数据准确度",
+          "cineRename": "基于 TheTVDB、OMDb、AniDB、AniList、Jikan 与本地 MediaInfo 确定性精准匹配。",
+          "competitor": "依赖云端 LLM 推理或手动配置本地 Ollama / API 密钥。",
+          "tone": "warn",
+          "highlight": true
+        },
+        {
+          "label": "价格与授权",
+          "cineRename": "免费版 + €1/月、€5/年或 €30 终身（支持 20 台设备，14 天退款保证）。",
+          "competitor": "50 次试用，之后 $10/月 AI 订阅或 $36–$48 桌面授权。",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "支持平台",
+          "cineRename": "Windows、macOS（Apple Silicon & Intel）、Linux、NAS x64/ARM64、Unraid 与 Docker。",
+          "competitor": "仅支持 macOS 与 Windows 桌面（无 Linux、无 Docker、无 NAS）。",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "字幕搜索与同步",
+          "cineRename": "内置 OpenSubtitles 字幕检索、可视化检查器及 .forced/.sdh 字幕同步重命名。",
+          "competitor": "不支持影视字幕检索与语言后缀同步。",
+          "tone": "bad"
+        },
+        {
+          "label": "多画质重复影片清理",
+          "cineRename": "内置重复项聚类对比 4K、HDR10、Dolby Vision 与音视频编码，安全去重。",
+          "competitor": "不支持。",
+          "tone": "bad"
+        },
+        {
+          "label": "动漫绝对集数转季集",
+          "cineRename": "原生接入 AniDB/AniList/Jikan，将字幕组绝对编号转为 Plex/Jellyfin 季集规范。",
+          "competitor": "无专用动漫集数映射数据库。",
+          "tone": "bad"
+        },
+        {
+          "label": "100% 本地处理与一键撤销",
+          "cineRename": "完全本地运行、零视频上传、SHA-256 校验与完整一键回滚历史。",
+          "competitor": "本地模式需自行部署 Ollama/API 密钥；支持撤销。",
+          "tone": "ok"
+        }
+      ]
+    },
+    "choose": {
+      "cards": [
+        {
+          "title": "选择 CineRename 的理由：",
+          "items": [
+            "需要为 Plex、Jellyfin、Kodi、Emby 或 Infuse 精准整理电影、剧集与动漫，拒绝 AI 幻觉。",
+            "需要真实 MediaInfo 标签（4K/HDR10/DV/Atmos）、OpenSubtitles 字幕同步与重复文件清理。",
+            "同时使用 Linux、Unraid、群晖/威联通 NAS 或 Docker 监控文件夹。",
+            "偏好透明实惠的一次性买断或低价订阅（€1/月或 €30 终身），无 AI 额度焦虑。"
+          ]
+        },
+        {
+          "title": "Zush 更适合的场景：",
+          "items": [
+            "主要需要用 AI 根据文件内容重命名 PDF、发票、截图等日常办公文档。",
+            "仅在 Mac 或 Windows 桌面使用，不需要字幕同步、动漫映射或 Docker/NAS 自动化。"
+          ]
+        }
+      ]
+    },
+    "verdict": {
+      "title": "总结建议",
+      "description": "如果您主要想用 AI 整理 Mac 或 Windows 上的 PDF 与办公文档，Zush 很顺手。但如果是管理 Plex、Jellyfin 或 Kodi 的电影、剧集与动漫媒体库，CineRename 以官方数据库精准度、MediaInfo、字幕同步、查重清理及 Linux/Docker 自动化全面胜出，且价格低至 €1/月或 €30 终身。"
+    },
+    "faq": {
+      "title": "常见问题",
+      "items": [
+        {
+          "q": "整理 Plex 和 Jellyfin 媒体库，CineRename 比 Zush 更好用吗？",
+          "a": "是的。Zush 是通用 AI 文档重命名工具，而 CineRename 专为 Plex、Jellyfin、Kodi、Emby 与 Infuse 设计，内置 TheTVDB/OMDb/AniDB/AniList/Jikan 匹配、MediaInfo 标签、字幕同步与多版本查重。"
+        },
+        {
+          "q": "CineRename 需要付费 AI 订阅或部署 Ollama 吗？",
+          "a": "不需要。CineRename 采用高速本地解析与官方影视数据库，无任何 AI Token 费用，也不必下载大型本地模型。"
+        },
+        {
+          "q": "Zush 支持 Linux、Unraid 或群晖 NAS 吗？",
+          "a": "不支持，Zush 仅支持 macOS 与 Windows。CineRename 原生支持 Windows、macOS、Linux、群晖/威联通 NAS、Unraid 与 Docker。"
+        }
+      ]
+    },
+    "ctaButton": "免费试用 CineRename"
   }
 }

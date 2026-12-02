@@ -64,6 +64,7 @@ The site is available in English (default), French (/fr), Spanish (/es) and Simp
 - [CineRename vs mnamer](https://cinerename.app/vs-mnamer)
 - [CineRename vs RenameFlow](https://cinerename.app/vs-renameflow)
 - [CineRename vs Grand Media Station](https://cinerename.app/vs-grand-media-station)
+- [CineRename vs Zush](https://cinerename.app/vs-zush)
 
 ## Key facts
 - Category: media file renamer and library organizer

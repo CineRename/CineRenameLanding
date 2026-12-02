@@ -80,6 +80,7 @@ const DEDICATED_OG_BY_PATH: Record<string, string> = {
   '/vs-mnamer': '/assets/img/og/vs-mnamer.png',
   '/vs-renameflow': '/assets/img/og/vs-renameflow.png',
   '/vs-grand-media-station': '/assets/img/og/vs-grand-media-station.png',
+  '/vs-zush': '/assets/img/og/vs-zush.png',
   '/download/macos': '/assets/img/og/download-macos.png',
   '/download/windows': '/assets/img/og/download-windows.png',
   '/download/linux': '/assets/img/og/download-linux.png',

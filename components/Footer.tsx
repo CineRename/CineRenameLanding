@@ -194,6 +194,7 @@ const Footer = () => {
               { href: "/vs-mnamer", label: "vs mnamer", id: "vs-mnamer" },
               { href: "/vs-renameflow", label: "vs RenameFlow", id: "vs-renameflow" },
               { href: "/vs-grand-media-station", label: "vs Grand Media Station", id: "vs-grand-media-station" },
+              { href: "/vs-zush", label: "vs Zush", id: "vs-zush" },
             ].map((item) => (
               <li key={item.href}>
                 <Link

@@ -123,6 +123,15 @@ const SIBLING_LINKS = {
     },
   },
   comparisonGrandMediaStation: {
+    href: "/vs-zush",
+    label: {
+      fr: "Lire aussi : comparatif vs Zush",
+      es: "Ver también: comparativa vs Zush",
+      zh: "另见对比：vs Zush",
+      en: "Also see: vs Zush comparison",
+    },
+  },
+  comparisonZush: {
     href: "/vs-filebot",
     label: {
       fr: "Lire aussi : comparatif vs FileBot",

@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "CineRename — Rename Movies & TV Shows (FileBot Alternative)",
-    "description": "Automatically rename movies, TV shows and anime for Plex, Jellyfin and Emby. Smart matching, subtitles and duplicate cleanup. Free for Windows, Mac and Linux."
+    "title": "CineRename — Movie & TV Media Renamer for Plex & Jellyfin",
+    "description": "Free FileBot alternative & local media file renamer for Plex, Jellyfin, Kodi, Emby & Infuse. Batch rename movies, TV shows, anime & subtitles on Win, Mac, Linux."
   },
   "nav": {
     "features": "Features",
@@ -17,10 +17,10 @@
   "hero": {
     "badge": "Automatic Movie & TV Series Renamer",
     "title": "Automatic movie, TV & anime renamer built for Plex, Jellyfin & Emby.",
-    "titleLine1": "Automatic movie, TV & anime renamer",
-    "titleLine2": "built for Plex, Jellyfin & Emby.",
+    "titleLine1": "Media file renamer for movies, TV & anime",
+    "titleLine2": "built for Plex, Jellyfin & Kodi.",
     "subtitle": "Drop a folder. Get a clean library.",
-    "description": "CineRename automatically identifies your movies, TV shows and anime series, matches official titles, downloads subtitles and organizes your video folders for Plex, Jellyfin and Emby.",
+    "description": "CineRename automatically identifies movies, TV shows and anime, applies official titles, syncs subtitles and organizes your media library for Plex, Jellyfin, Kodi, Emby and Infuse.",
     "cta": {
       "main": "Download CineRename for free",
       "secondary": "Watch a demo",
@@ -610,8 +610,8 @@
     }
   },
   "metadata": {
-    "title": "CineRename — Rename Movies & TV Shows (FileBot Alternative)",
-    "description": "Automatically rename movies, TV shows and anime for Plex, Jellyfin and Emby. Smart matching, subtitles and duplicate cleanup. Free for Windows, Mac and Linux.",
+    "title": "CineRename — Movie & TV Media Renamer for Plex & Jellyfin",
+    "description": "Free FileBot alternative & local media file renamer for Plex, Jellyfin, Kodi, Emby & Infuse. Batch rename movies, TV shows, anime & subtitles on Win, Mac, Linux.",
     "download": {
       "title": "Download CineRename Free — Windows, macOS, Linux",
       "description": "Download CineRename for Windows (Microsoft Store, .exe), macOS (.dmg, Homebrew), Linux (AppImage, .deb, .rpm, Snap), Unraid, NAS and Docker. Free to try."
@@ -621,8 +621,8 @@
       "description": "Get your CineRename license: try for free, get a Monthly Pro plan, or buy a Lifetime Pro license. 14-day money-back guarantee."
     },
     "vsFilebot": {
-      "title": "Best FileBot Alternative 2026: CineRename vs FileBot",
-      "description": "Modern FileBot alternative in 2026: visual before/after preview, TheTVDB & AniList matching, auto subtitles, duplicate cleanup, 1-click undo, no Java."
+      "title": "Free & Modern FileBot Alternative: CineRename vs FileBot",
+      "description": "Free FileBot alternative in 2026: native Rust media file renamer with before/after preview, TheTVDB/OMDb/AniDB matching, subtitles, duplicates & 1-click undo."
     },
     "vsTinymediamanager": {
       "title": "CineRename vs tinyMediaManager — Best TMM Alternative",
@@ -759,6 +759,10 @@
     "downloadDocker": {
       "title": "Docker & NAS Media Renamer (Unraid, Synology)",
       "description": "Run CineRename headless on Unraid, Synology, QNAP or TrueNAS with Docker x64/ARM64 and automated Watch Folders for Plex, Jellyfin and Emby libraries."
+    },
+    "vsZush": {
+      "title": "CineRename vs Zush — Dedicated Plex & Jellyfin Renamer",
+      "description": "Compare CineRename vs Zush: dedicated movie, TV & anime databases, Linux/Docker NAS support, subtitles, duplicate cleanup & €1/mo or €30 lifetime vs $10/mo AI."
     }
   },
   "footer": {
@@ -4509,5 +4513,130 @@
       "ctaBody": "Start free and unlock unlimited Watch Folders and headless NAS automation from €1/month or €30 lifetime.",
       "ctaButton": "View pricing & free trial"
     }
+  },
+  "comparisonZush": {
+    "eyebrow": "Comparison",
+    "title": "CineRename vs Zush",
+    "subtitle": "Zush is a general-purpose AI file renamer for Mac and Windows ($10/month or $36–$48) that relies on LLM prompts to rename documents and files. CineRename is purpose-built in native Rust for Plex, Jellyfin, Kodi, Emby and Infuse media libraries across Windows, macOS, Linux, Unraid and Docker starting at €1/month or €30 lifetime.",
+    "summary": {
+      "cards": [
+        {
+          "title": "Official Media Databases vs AI Guessing",
+          "description": "Instead of spending AI tokens guessing episode titles, CineRename matches exact seasons, specials, editions and anime order against TheTVDB, OMDb, AniDB, AniList and Jikan."
+        },
+        {
+          "title": "Up to 10x Cheaper (€1/mo or €30 Lifetime)",
+          "description": "Zush charges $10/month for cloud AI plans (or $36–$48 desktop tiers). CineRename starts with a free tier and Pro at €1/month, €5/year or €30 lifetime for up to 20 devices."
+        },
+        {
+          "title": "Linux, Docker & NAS Watch Folders Included",
+          "description": "Zush runs on macOS and Windows desktop only. CineRename also ships Linux (AppImage, .deb, .rpm, Snap), headless NAS binaries, Unraid templates and Docker x64/ARM64."
+        }
+      ]
+    },
+    "table": {
+      "caption": "Feature and pricing comparison between CineRename and Zush",
+      "headers": {
+        "feature": "Criteria",
+        "cineRename": "CineRename",
+        "competitor": "Zush"
+      },
+      "rows": [
+        {
+          "label": "Core Purpose",
+          "cineRename": "Dedicated media library renamer & organizer for Plex, Jellyfin, Kodi, Emby & Infuse.",
+          "competitor": "General-purpose AI file renamer for PDFs, screenshots, photos and generic files.",
+          "tone": "warn",
+          "highlight": true
+        },
+        {
+          "label": "Metadata Accuracy",
+          "cineRename": "Deterministic matching via TheTVDB, OMDb, AniDB, AniList, Jikan + local MediaInfo.",
+          "competitor": "LLM/AI-based filename inference (cloud AI or local Ollama/LM Studio setup).",
+          "tone": "warn",
+          "highlight": true
+        },
+        {
+          "label": "Pricing",
+          "cineRename": "Free tier + €1/mo, €5/yr or €30 lifetime (up to 20 devices) with 14-day refund.",
+          "competitor": "50-rename trial, then $10/month AI subscription or $36–$48 desktop plans.",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "Supported Platforms",
+          "cineRename": "Windows, macOS (Apple Silicon & Intel), Linux, NAS x64/ARM64, Unraid & Docker.",
+          "competitor": "macOS and Windows desktop only (no Linux, no Docker, no NAS).",
+          "tone": "bad",
+          "highlight": true
+        },
+        {
+          "label": "Subtitles & Sidecar Sync",
+          "cineRename": "OpenSubtitles search, visual subtitle inspector & automatic .forced/.sdh sidecar sync.",
+          "competitor": "No subtitle search, visualizer or media sidecar language sync.",
+          "tone": "bad"
+        },
+        {
+          "label": "Multi-Quality Duplicate Cleanup",
+          "cineRename": "Built-in cluster detection comparing 4K, HDR10, Dolby Vision and codecs via MediaInfo.",
+          "competitor": "Not available.",
+          "tone": "bad"
+        },
+        {
+          "label": "Anime Absolute → Season Order",
+          "cineRename": "Native AniDB/AniList/Jikan mapping converting fansub absolute numbering to Plex/Jellyfin seasons.",
+          "competitor": "No dedicated anime episode order database mapping.",
+          "tone": "bad"
+        },
+        {
+          "label": "100% Local & 1-Click Undo",
+          "cineRename": "Yes — zero file uploads, SHA-256 verified builds, full transaction history & 1-click Undo.",
+          "competitor": "Local mode requires configuring your own Ollama/API keys; undo supported.",
+          "tone": "ok"
+        }
+      ]
+    },
+    "choose": {
+      "cards": [
+        {
+          "title": "Why choose CineRename:",
+          "items": [
+            "You organize movies, TV shows or anime for Plex, Jellyfin, Kodi, Emby or Infuse and want exact database IDs rather than AI guesses.",
+            "You need MediaInfo tags (4K, HDR10, Dolby Vision, Atmos), OpenSubtitles sync, and duplicate cleanup in one fast Rust app.",
+            "You run Linux, Unraid, Synology/QNAP NAS or Docker Watch Folders alongside Mac or Windows.",
+            "You prefer transparent pricing (€1/mo, €5/yr or €30 lifetime) with zero AI credit limits."
+          ]
+        },
+        {
+          "title": "When Zush may fit better:",
+          "items": [
+            "You mainly want an AI utility to rename PDFs, invoices, screenshots and general office documents by reading file content.",
+            "You only use macOS or Windows desktop and do not need Linux, Docker, subtitles or anime database matching."
+          ]
+        }
+      ]
+    },
+    "verdict": {
+      "title": "The Verdict",
+      "description": "Zush is handy if you want a general AI file renamer for PDFs and screenshots on Mac or Windows. For movies, TV shows, anime and Plex/Jellyfin/Kodi libraries, CineRename delivers exact TheTVDB/OMDb/AniDB metadata, real MediaInfo tags, subtitle sync, duplicate detection, and Linux/Docker Watch Folders at a fraction of the price (€1/mo or €30 lifetime)."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Is CineRename better than Zush for Plex and Jellyfin libraries?",
+          "a": "Yes. While Zush is a general AI file renamer for documents and photos, CineRename is built specifically for Plex, Jellyfin, Kodi, Emby and Infuse with TheTVDB, OMDb, AniDB, AniList and Jikan matching, real MediaInfo tags, subtitle sidecar sync and duplicate cleanup."
+        },
+        {
+          "q": "Does CineRename need an AI subscription or OpenAI/Ollama API key?",
+          "a": "No. CineRename uses deterministic local parsing and official media databases with zero AI token costs or heavy local LLM downloads."
+        },
+        {
+          "q": "Does Zush work on Linux, Unraid or Synology NAS?",
+          "a": "No, Zush is available on macOS and Windows only. CineRename runs on Windows, macOS (Apple Silicon & Intel), Linux (AppImage, .deb, .rpm, Snap), Synology/QNAP NAS, Unraid and Docker."
+        }
+      ]
+    },
+    "ctaButton": "Try CineRename for Free"
   }
 }

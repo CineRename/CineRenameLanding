@@ -58,6 +58,7 @@ const vsKeys = {
   vsMnamer: "vs-mnamer",
   vsRenameflow: "vs-renameflow",
   vsGrandMediaStation: "vs-grand-media-station",
+  vsZush: "vs-zush",
 };
 for (const [key, slug] of Object.entries(vsKeys)) {
   const meta = en.metadata[key];

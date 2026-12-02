@@ -637,6 +637,7 @@ export default function AlternativesHub() {
               { href: "/vs-mnamer", label: "vs mnamer", category: "Python CLI" },
               { href: "/vs-renameflow", label: "vs RenameFlow", category: "Web App" },
               { href: "/vs-grand-media-station", label: "vs Grand Media Station", category: "Desktop Suite" },
+              { href: "/vs-zush", label: "vs Zush", category: "AI Renamer" },
             ].map((c) => (
               <Link
                 key={c.href}

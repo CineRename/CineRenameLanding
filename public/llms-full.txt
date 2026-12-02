@@ -73,7 +73,7 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 
 ## Comparisons with other tools
 
-- [Best FileBot Alternative 2026: CineRename vs FileBot](https://cinerename.app/vs-filebot): Modern FileBot alternative in 2026: visual before/after preview, TheTVDB & AniList matching, auto subtitles, duplicate cleanup, 1-click undo, no Java.
+- [Free & Modern FileBot Alternative: CineRename vs FileBot](https://cinerename.app/vs-filebot): Free FileBot alternative in 2026: native Rust media file renamer with before/after preview, TheTVDB/OMDb/AniDB matching, subtitles, duplicates & 1-click undo.
 - [CineRename vs tinyMediaManager — Best TMM Alternative](https://cinerename.app/vs-tinymediamanager): Why CineRename is the best tinyMediaManager alternative: fast native Rust app, no mandatory yearly subscription, live visual preview and 1-click undo.
 - [CineRename vs Sonarr — Best Sonarr Alternative](https://cinerename.app/vs-sonarr): Why choose CineRename over Sonarr? A visual desktop app for movies, TV series and anime — no server, no Docker, no port configuration required.
 - [CineRename vs Radarr — Best Radarr Alternative](https://cinerename.app/vs-radarr): CineRename vs Radarr: instant drag-and-drop, visual preview with posters, TV series and anime support alongside movies, and 1-click undo.
@@ -88,6 +88,7 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 - [CineRename vs mnamer: Visual & Active Alternative (2026)](https://cinerename.app/vs-mnamer): Compare CineRename vs mnamer: active Rust desktop & headless app with visual before/after Studio, subtitle sync, duplicate cleaner and 1-click undo.
 - [CineRename vs RenameFlow: Native Desktop vs Browser (2026)](https://cinerename.app/vs-renameflow): Compare CineRename vs RenameFlow: native desktop & NAS power, background watched folders, subtitles, duplicate cleanup and €30 lifetime vs €69 browser tool.
 - [CineRename vs Grand Media Station (2026)](https://cinerename.app/vs-grand-media-station): Compare CineRename vs Grand Media Station: native macOS and Docker/NAS support, €30 vs $149.99 lifetime pricing, 14-day refund guarantee, and Rust speed.
+- [CineRename vs Zush — Dedicated Plex & Jellyfin Renamer](https://cinerename.app/vs-zush): Compare CineRename vs Zush: dedicated movie, TV & anime databases, Linux/Docker NAS support, subtitles, duplicate cleanup & €1/mo or €30 lifetime vs $10/mo AI.
 
 ## Free tools, guides and trust pages
 

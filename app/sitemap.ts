@@ -44,6 +44,7 @@ const PAGES: Array<{ path: string }> = [
   { path: '/vs-mnamer' },
   { path: '/vs-renameflow' },
   { path: '/vs-grand-media-station' },
+  { path: '/vs-zush' },
   { path: '/legal' },
   { path: '/privacy' },
   { path: '/terms' },

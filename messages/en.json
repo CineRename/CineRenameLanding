@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "CineRename — Movie & TV Media Renamer for Plex & Jellyfin",
-    "description": "Free FileBot alternative & local media file renamer for Plex, Jellyfin, Kodi, Emby & Infuse. Batch rename movies, TV shows, anime & subtitles on Win, Mac, Linux."
+    "description": "Free FileBot alternative and local media file renamer for Plex, Jellyfin, Kodi, Emby and Infuse. Batch rename movies, TV shows, anime and subtitles."
   },
   "nav": {
     "features": "Features",
@@ -611,7 +611,7 @@
   },
   "metadata": {
     "title": "CineRename — Movie & TV Media Renamer for Plex & Jellyfin",
-    "description": "Free FileBot alternative & local media file renamer for Plex, Jellyfin, Kodi, Emby & Infuse. Batch rename movies, TV shows, anime & subtitles on Win, Mac, Linux.",
+    "description": "Free FileBot alternative and local media file renamer for Plex, Jellyfin, Kodi, Emby and Infuse. Batch rename movies, TV shows, anime and subtitles.",
     "download": {
       "title": "Download CineRename Free — Windows, macOS, Linux",
       "description": "Download CineRename for Windows (Microsoft Store, .exe), macOS (.dmg, Homebrew), Linux (AppImage, .deb, .rpm, Snap), Unraid, NAS and Docker. Free to try."

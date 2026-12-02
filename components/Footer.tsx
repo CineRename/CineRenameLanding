@@ -118,6 +118,15 @@ const Footer = () => {
                 <Link href="/download" onClick={() => trackEvent("clic_bouton_action", { location: "footer", type: "download" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
                   {t("footer.resources.download")}
                 </Link>
+                <div className="mt-1.5 flex flex-wrap gap-x-2.5 gap-y-1 text-xs text-gray-500">
+                  <Link href="/download/macos" className="hover:text-primary-400 transition-colors">macOS</Link>
+                  <span>·</span>
+                  <Link href="/download/windows" className="hover:text-primary-400 transition-colors">Windows</Link>
+                  <span>·</span>
+                  <Link href="/download/linux" className="hover:text-primary-400 transition-colors">Linux</Link>
+                  <span>·</span>
+                  <Link href="/download/docker" className="hover:text-primary-400 transition-colors">Docker</Link>
+                </div>
               </li>
               <li className="mb-3">
                 <Link href="/tools/plex-naming-generator" onClick={() => trackEvent("clic_lien_footer", { link: "naming-tool" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">

@@ -3,8 +3,10 @@ import { getTranslations } from 'next-intl/server';
 import dynamic from 'next/dynamic';
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import HomeDemo from "@/components/HomeDemo";
 import Footer from "@/components/Footer";
 import AtAGlance from "@/components/AtAGlance";
+import ScopedMessages from "@/components/ScopedMessages";
 
 const SocialProof = dynamic(() => import("@/components/SocialProof"));
 const ProcessSteps = dynamic(() => import("@/components/ProcessSteps"));
@@ -81,16 +83,34 @@ export default async function Home({ params }: Props) {
       />
       <Header />
       <main>
-        <Hero />
-        <ProcessSteps />
-        <SocialProof />
-        <PerksGrid />
-        <ComparisonFilebot showFaq={false} />
-        <AtAGlance />
-        <FAQ />
-        <Testimonials />
-        <Contact />
-        <FinalCTA />
+        <ScopedMessages
+          namespaces={[
+            "hero",
+            "homeDemo",
+            "socialProof",
+            "processSteps",
+            "howItWorks",
+            "perksGrid",
+            "comparisonFilebot",
+            "atAGlance",
+            "faq",
+            "testimonials",
+            "contact",
+            "finalCTA",
+          ]}
+        >
+          <Hero />
+          <HomeDemo />
+          <ProcessSteps />
+          <SocialProof />
+          <PerksGrid />
+          <ComparisonFilebot showFaq={false} />
+          <AtAGlance />
+          <FAQ />
+          <Testimonials />
+          <Contact />
+          <FinalCTA />
+        </ScopedMessages>
       </main>
       <Footer />
     </div>

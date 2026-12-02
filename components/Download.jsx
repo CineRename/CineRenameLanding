@@ -447,6 +447,32 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
               </div>
             ))}
           </div>
+          <div className="mt-5 pt-4 border-t border-border/60 flex flex-wrap items-center gap-2 text-xs">
+            <span className="text-gray-400 mr-1">
+              {locale === "fr"
+                ? "Pages dédiées par OS :"
+                : locale === "es"
+                  ? "Guías por plataforma:"
+                  : locale === "zh"
+                    ? "各平台专属下载页："
+                    : "Platform guides:"}
+            </span>
+            {[
+              { href: "/download/macos", label: "macOS" },
+              { href: "/download/windows", label: "Windows" },
+              { href: "/download/linux", label: "Linux" },
+              { href: "/download/docker", label: "Docker & NAS" },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                href={item.href}
+                className="px-3 py-1 rounded-lg border border-border bg-surface text-gray-300 hover:border-primary-500/60 hover:text-primary-300 transition-colors"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
         </div>
 
         <p className="text-sm text-gray-500 mt-6">

@@ -3,7 +3,33 @@ import { getTranslations } from 'next-intl/server';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Download from "@/components/Download";
+import ScopedMessages from "@/components/ScopedMessages";
 import latestRelease from "@/public/releases/latest.json";
+
+type RawRelease = typeof latestRelease & {
+  localizedChangelog?: Record<string, unknown>;
+  localizedHistory?: Record<string, unknown>;
+};
+
+function trimReleaseForLocale(raw: RawRelease, locale: string) {
+  const lang = locale.split("-")[0];
+  const localizedChangelog = raw.localizedChangelog?.[locale] ?? raw.localizedChangelog?.[lang] ?? raw.localizedChangelog?.en;
+  const localizedHistory = raw.localizedHistory?.[locale] ?? raw.localizedHistory?.[lang] ?? raw.localizedHistory?.en;
+
+  return {
+    schemaVersion: raw.schemaVersion,
+    productName: raw.productName,
+    version: raw.version,
+    tag: raw.tag,
+    generatedAt: raw.generatedAt,
+    publishedAt: raw.publishedAt,
+    releaseUrl: raw.releaseUrl,
+    downloads: raw.downloads,
+    changelog: localizedChangelog ? undefined : raw.changelog,
+    localizedChangelog: localizedChangelog ? { [locale]: localizedChangelog } : undefined,
+    localizedHistory: localizedHistory ? { [locale]: localizedHistory } : undefined,
+  };
+}
 
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle, getSimpleBreadcrumbJsonLd } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
@@ -61,7 +87,9 @@ export default async function DownloadPage({ params }: Props) {
       />
       <Header />
       <main>
-        <Download initialReleaseInfo={latestRelease} />
+        <ScopedMessages namespaces={["download", "changelog"]}>
+          <Download initialReleaseInfo={trimReleaseForLocale(latestRelease as RawRelease, locale)} />
+        </ScopedMessages>
       </main>
       <Footer />
     </div>

@@ -53,7 +53,7 @@ export default async function VsPage({ params }: Props) {
     inLanguage: locale,
     headline: t("title"),
     description: t("subtitle"),
-    image: ["https://cinerename.app/assets/img/screen-studio.png"],
+    image: ["https://cinerename.app/assets/img/screen-studio.webp"],
     author: {
       "@type": "Organization",
       "@id": "https://cinerename.app/#organization",

@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Pricing from "@/components/Pricing";
+import ScopedMessages from "@/components/ScopedMessages";
 
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle, getSimpleBreadcrumbJsonLd } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
@@ -60,7 +61,9 @@ export default async function PricingPage({ params }: Props) {
       />
       <Header />
       <main className="pt-16">
-        <Pricing asHeading="h1" />
+        <ScopedMessages namespaces={["pricing"]}>
+          <Pricing asHeading="h1" />
+        </ScopedMessages>
       </main>
       <Footer />
     </div>

@@ -63,6 +63,54 @@ export function formatMetaTitle(rawTitle: string): { absolute: string } {
   return { absolute: full };
 }
 
+const DEDICATED_OG_BY_PATH: Record<string, string> = {
+  '/alternatives': '/assets/img/og/alternatives.png',
+  '/vs-filebot': '/assets/img/og/vs-filebot.png',
+  '/vs-tinymediamanager': '/assets/img/og/vs-tinymediamanager.png',
+  '/vs-sonarr': '/assets/img/og/vs-sonarr.png',
+  '/vs-radarr': '/assets/img/og/vs-radarr.png',
+  '/vs-rename-my-tv-series': '/assets/img/og/vs-rename-my-tv-series.png',
+  '/vs-tv-rename': '/assets/img/og/vs-tv-rename.png',
+  '/vs-advanced-renamer': '/assets/img/og/vs-advanced-renamer.png',
+  '/vs-bulk-rename-utility': '/assets/img/og/vs-bulk-rename-utility.png',
+  '/vs-mediaelch': '/assets/img/og/vs-mediaelch.png',
+  '/vs-shoko-anime': '/assets/img/og/vs-shoko-anime.png',
+  '/vs-movie-renamer': '/assets/img/og/vs-movie-renamer.png',
+  '/vs-therenamer': '/assets/img/og/vs-therenamer.png',
+  '/vs-mnamer': '/assets/img/og/vs-mnamer.png',
+  '/vs-renameflow': '/assets/img/og/vs-renameflow.png',
+  '/vs-grand-media-station': '/assets/img/og/vs-grand-media-station.png',
+  '/download/macos': '/assets/img/og/download-macos.png',
+  '/download/windows': '/assets/img/og/download-windows.png',
+  '/download/linux': '/assets/img/og/download-linux.png',
+  '/download/docker': '/assets/img/og/download-docker.png',
+  '/guides': '/assets/img/og/guides.png',
+  '/guides/plex-jellyfin-naming-conventions': '/assets/img/og/guide-plex-jellyfin.png',
+  '/guides/fix-wrong-plex-jellyfin-matches': '/assets/img/og/guide-fix-matches.png',
+  '/guides/subtitle-naming-guide-plex-jellyfin': '/assets/img/og/guide-subtitles.png',
+  '/guides/kodi-emby-infuse-naming-guide': '/assets/img/og/guide-kodi-emby-infuse.png',
+  '/guides/find-remove-duplicate-movies-plex-jellyfin': '/assets/img/og/guide-duplicates.png',
+  '/guides/batch-rename-movies-tv-shows-mac-windows-linux': '/assets/img/og/guide-cross-platform.png',
+  '/guides/synology-qnap-nas-media-organization': '/assets/img/og/guide-nas.png',
+  '/guides/unraid-docker-media-renamer': '/assets/img/og/guide-unraid.png',
+  '/guides/anime-naming-absolute-vs-season': '/assets/img/og/guide-anime.png',
+  '/tools/plex-naming-generator': '/assets/img/og/tool-naming-generator.png',
+  '/about': '/assets/img/og/about.png',
+  '/security': '/assets/img/og/security.png',
+};
+
+export function getSocialImageForUrl(url: string, locale: string): string {
+  try {
+    const pathname = new URL(url).pathname.replace(/^\/(fr|es|zh)(?=\/|$)/, '') || '/';
+    if (DEDICATED_OG_BY_PATH[pathname]) {
+      return DEDICATED_OG_BY_PATH[pathname];
+    }
+  } catch {
+    // fall back to locale image
+  }
+  return getSocialImageForLocale(locale);
+}
+
 /**
  * Next.js replaces (shallow-merges) the whole `openGraph` / `twitter` objects when a page defines
  * its own, so every page that overrides them must re-declare the image, siteName and type.
@@ -76,6 +124,7 @@ export function getSocialMetadata({
   type = 'website',
   publishedTime,
   modifiedTime,
+  image,
 }: {
   locale: string;
   title: string;
@@ -84,10 +133,11 @@ export function getSocialMetadata({
   type?: 'website' | 'article';
   publishedTime?: string;
   modifiedTime?: string;
+  image?: string;
 }) {
   const currentOgLocale = OG_LOCALE_MAP[locale] || 'en_US';
   const alternateLocales = Object.values(OG_LOCALE_MAP).filter((l) => l !== currentOgLocale);
-  const imageUrl = getSocialImageForLocale(locale);
+  const imageUrl = image || getSocialImageForUrl(url, locale);
 
   return {
     openGraph: {

@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HowToRename from "@/components/HowToRename";
+import ScopedMessages from "@/components/ScopedMessages";
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle, getLastmodDate, getSimpleBreadcrumbJsonLd } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
 
@@ -49,7 +50,7 @@ export default async function HowToRenamePage({ params }: Props) {
     inLanguage: locale,
     headline: t("title"),
     description: t("subtitle"),
-    image: [`${siteUrl}/assets/img/screen-studio.png`],
+    image: [`${siteUrl}/assets/img/screen-studio.webp`],
     datePublished: "2026-06-01T00:00:00Z",
     dateModified: getLastmodDate("/how-to-rename"),
     author: {
@@ -80,7 +81,7 @@ export default async function HowToRenamePage({ params }: Props) {
     name: t("title"),
     description: t("subtitle"),
     totalTime: "PT2M",
-    image: `${siteUrl}/assets/img/screen-studio.png`,
+    image: `${siteUrl}/assets/img/screen-studio.webp`,
     tool: [
       {
         "@type": "HowToTool",
@@ -121,7 +122,9 @@ export default async function HowToRenamePage({ params }: Props) {
       />
       <Header />
       <main className="flex-grow pt-16">
-        <HowToRename />
+        <ScopedMessages namespaces={["howToRenamePage"]}>
+          <HowToRename />
+        </ScopedMessages>
       </main>
       <Footer />
     </div>

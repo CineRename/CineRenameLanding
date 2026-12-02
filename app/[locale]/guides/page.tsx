@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GuidesHub from "@/components/GuidesHub";
+import ScopedMessages from "@/components/ScopedMessages";
 import {
   getSeoMetadata,
   getSocialMetadata,
@@ -130,7 +131,9 @@ export default async function GuidesHubPage({ params }: Props) {
       />
       <Header />
       <main className="flex-grow pt-16">
-        <GuidesHub />
+        <ScopedMessages namespaces={["guidesHub"]}>
+          <GuidesHub />
+        </ScopedMessages>
       </main>
       <Footer />
     </div>

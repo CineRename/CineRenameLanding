@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ComparisonFilebot from "@/components/ComparisonFilebot";
+import ScopedMessages from "@/components/ScopedMessages";
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle, getLastmodDate, getComparisonBreadcrumbJsonLd } from "@/lib/seo";
 
 type Props = {
@@ -53,7 +54,7 @@ export default async function VsPage({ params }: Props) {
     inLanguage: locale,
     headline: t("title"),
     description: t("subtitle"),
-    image: ["https://cinerename.app/assets/img/screen-studio.png"],
+    image: ["https://cinerename.app/assets/img/screen-studio.webp"],
     author: {
       "@type": "Organization",
       "@id": "https://cinerename.app/#organization",
@@ -110,7 +111,9 @@ export default async function VsPage({ params }: Props) {
       <Header />
       <main className="flex-grow pt-16">
         <div className="w-full">
-          <ComparisonFilebot asHeading="h1" />
+          <ScopedMessages namespaces={["comparisonFilebot"]}>
+            <ComparisonFilebot asHeading="h1" />
+          </ScopedMessages>
         </div>
       </main>
       <Footer />

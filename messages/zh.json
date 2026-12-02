@@ -743,6 +743,22 @@
     "guideCrossPlatform": {
       "title": "Mac、Windows 与 Linux 批量重命名电影与剧集指南",
       "description": "了解如何在 macOS Apple Silicon、Windows 11 与 Linux 上通过 Homebrew、Microsoft Store、Snap 或 AppImage 极速批量重命名 MKV 电影与剧集。"
+    },
+    "downloadMacos": {
+      "title": "macOS 电影剧集批量重命名工具 (Apple Silicon & Intel)",
+      "description": "下载 CineRename macOS 版，原生 Rust 应用全面支持 M1–M4 与 Intel Mac，为 Plex、Jellyfin 和 Infuse 媒体库快速自动重命名电影、剧集、动漫及字幕文件。"
+    },
+    "downloadWindows": {
+      "title": "Windows 10/11 电影剧集批量重命名软件 (.exe / Store)",
+      "description": "下载 CineRename Windows 版（支持 Microsoft Store、.exe、.msi 及便携 .zip），无需 Java 运行环境，一键整理 Plex、Jellyfin、Emby 和 Kodi 影视媒体库。"
+    },
+    "downloadLinux": {
+      "title": "Linux 电影剧集与动漫重命名工具 (AppImage / Deb / Snap)",
+      "description": "下载 CineRename Linux 桌面与服务器版，提供 AppImage、.deb、.rpm、Snap 与便携包，专为 Plex、Jellyfin、Emby 和 Kodi 媒体服务器打造高速本地重命名体验。"
+    },
+    "downloadDocker": {
+      "title": "Docker 与 NAS 媒体自动重命名 (Unraid / 群晖 / TrueNAS)",
+      "description": "在 Unraid、群晖 Synology、威联通 QNAP、TrueNAS 或树莓派上部署轻量级 Rust Docker 镜像（x64/ARM64），通过监控文件夹 24 小时自动整理 Plex 与 Jellyfin 媒体库。"
     }
   },
   "footer": {
@@ -4172,5 +4188,326 @@
         "answer": "可以。每份 CineRename Pro 许可证均支持跨平台，最多可激活 20 台个人设备。"
       }
     ]
+  },
+  "homeDemo": {
+    "eyebrow": "交互式 Studio 实时预览",
+    "title": "将杂乱的下载文件一键整理为规范的 Plex 与 Jellyfin 媒体库",
+    "subtitle": "切换电影、剧集和动漫场景，开启 MediaInfo 参数标签，或体验一键撤销功能。",
+    "statusLocal": "100% 本地处理 · 实时预览",
+    "tabs": {
+      "movies": "电影 (4K / HDR)",
+      "tv": "电视剧集",
+      "anime": "动漫番剧"
+    },
+    "mediaInfoToggle": "MediaInfo 标签 [2160p HDR10]",
+    "renameBtn": "模拟重命名",
+    "undoBtn": "体验一键撤销",
+    "beforeLabel": "重命名前",
+    "afterLabel": "重命名后 (适配 Plex / Jellyfin)",
+    "pendingLabel": "已恢复原文件名",
+    "footnote": "接入 TheTVDB、OMDb、AniDB、AniList、Jikan 与本地 MediaInfo — 绝不上传任何视频文件。",
+    "ctaLink": "免费下载 CineRename"
+  },
+  "platformPages": {
+    "macos": {
+      "breadcrumbLabel": "macOS",
+      "badge": "macOS 12+ · Apple Silicon 与 Intel",
+      "h1": "macOS 原生电影与剧集自动重命名工具",
+      "subtitle": "采用原生 Rust 为 Apple Silicon（M1–M4）与 Intel Mac 打造，无需 Java 环境，即可批量整理 Plex、Jellyfin 和 Infuse 所需的电影、剧集、动漫与字幕。",
+      "downloadsTitle": "下载 CineRename macOS 版",
+      "quickInstallTitle": "通过 Homebrew 或终端安装",
+      "quickInstallNote": "可使用官方 Homebrew Tap 一键安装，或在下载直装 .dmg 后清除 macOS 隔离属性。",
+      "commands": [
+        {
+          "label": "Homebrew Cask（推荐命令行用户）",
+          "code": "brew tap CineRename/cinerename\nbrew install --cask cinerename"
+        },
+        {
+          "label": "直装 .dmg 首次启动（Gatekeeper 放行）",
+          "code": "xattr -dr com.apple.quarantine /Applications/CineRename.app"
+        }
+      ],
+      "highlightsTitle": "为什么 Mac 用户选择 CineRename",
+      "highlights": [
+        {
+          "title": "原生 Apple Silicon 极速体验（零 Java）",
+          "body": "告别高内存占用的 Java 工具，原生 arm64 Rust 二进制秒级启动，流畅处理上万部影片。"
+        },
+        {
+          "title": "完美适配 Infuse、Plex 与 Jellyfin",
+          "body": "自动生成规范电影目录、剧集季目录、{edition-...} 版本标签、MediaInfo 4K/DV/Atmos 参数与字幕语言后缀。"
+        },
+        {
+          "title": "支持外接硬盘与 SMB NAS 共享",
+          "body": "直接拖入移动 SSD 或挂载的群晖/Unraid SMB 共享目录，先预览前后对比，并支持一键撤销。"
+        },
+        {
+          "title": "100% 本地隐私安全",
+          "body": "视频文件永不上传，仅向 TheTVDB、OMDb、AniDB、AniList 或 Jikan 发送清理后的片名查询。"
+        }
+      ],
+      "stepsTitle": "3 步在 macOS 上安装 CineRename",
+      "steps": [
+        {
+          "title": "下载对应芯片的 .dmg 或使用 Homebrew",
+          "body": "选择 Apple Silicon（M1–M4）或 Intel 版本（.dmg/.pkg），或运行上方 Homebrew 命令。"
+        },
+        {
+          "title": "拖入「应用程序」文件夹",
+          "body": "打开镜像将 CineRename 拖入 /Applications，首次打开时右键点击「打开」或运行 xattr 命令。"
+        },
+        {
+          "title": "拖入媒体目录并预览效果",
+          "body": "确认每一条前后命名、字幕同步与 MediaInfo 标签，确认无误后一键执行。"
+        }
+      ],
+      "faqTitle": "macOS 常见问题",
+      "faq": [
+        {
+          "q": "CineRename 是否原生支持 Apple Silicon M1、M2、M3 和 M4 芯片？",
+          "a": "是的，提供专为 Apple Silicon 编译的原生 arm64 .dmg、.pkg 与 Homebrew 安装方式，同时支持 Intel Mac。"
+        },
+        {
+          "q": "为什么直接下载 .dmg 时 macOS 会弹出 Gatekeeper 提示？",
+          "a": "直装 .dmg 暂未经过 Apple 公证。在应用程序中右键选择「打开」一次，或执行 xattr -dr com.apple.quarantine /Applications/CineRename.app 即可。"
+        },
+        {
+          "q": "CineRename 适合作为 macOS 上的 FileBot 替代品吗？",
+          "a": "非常适合：无需 Java，价格低至 €1/月、€5/年或 €30 终身（含 14 天退款保证），并内置字幕可视化、查重与监控文件夹。"
+        }
+      ],
+      "otherPlatformsTitle": "其他平台与相关指南",
+      "relatedGuideHref": "/guides/batch-rename-movies-tv-shows-mac-windows-linux",
+      "relatedGuideLabel": "跨平台批量重命名指南",
+      "ctaTitle": "几分钟整理完您的 Mac 影视媒体库",
+      "ctaBody": "立即免费试用，或升级 Pro 解锁无限批量重命名与自动化功能。",
+      "ctaButton": "查看定价与免费试用"
+    },
+    "windows": {
+      "breadcrumbLabel": "Windows",
+      "badge": "Windows 10 与 11 · x64",
+      "h1": "Windows 高速电影与剧集批量重命名工具",
+      "subtitle": "专为 Windows 10 和 11 打造的原生 Rust 视频重命名软件。支持 Microsoft Store、.exe、.msi 与免安装便携 .zip，全面兼容 Plex、Jellyfin、Emby 与 Kodi。",
+      "downloadsTitle": "下载 CineRename Windows 版",
+      "quickInstallTitle": "安装方式与 SHA-256 校验",
+      "quickInstallNote": "推荐通过 Microsoft Store 安装以获取自动更新，也可在 PowerShell 中校验直装包 SHA-256 摘要。",
+      "commands": [
+        {
+          "label": "在 PowerShell 中校验 SHA-256",
+          "code": "Get-FileHash .\\CineRename_*_x64-setup.exe -Algorithm SHA256"
+        },
+        {
+          "label": "免安装便携版运行方式",
+          "code": "Expand-Archive .\\CineRename_*_windows_x64_portable.zip -DestinationPath .\\CineRename\n.\\CineRename\\CineRename.exe"
+        }
+      ],
+      "highlightsTitle": "为什么在 Windows 上选择 CineRename",
+      "highlights": [
+        {
+          "title": "支持 Microsoft Store 与免安装便携版",
+          "body": "商店版自动更新无 SmartScreen 弹窗；便携 .zip 可直接解压放在移动硬盘或数据盘运行。"
+        },
+        {
+          "title": "本地 MediaInfo 读取与字幕同步",
+          "body": "自动识别真实 4K、HDR10/Dolby Vision、Atmos 音轨，并同步重命名同目录 .srt/.ass/.sub 字幕。"
+        },
+        {
+          "title": "支持映射网络驱动器与 NAS UNC 路径",
+          "body": "直接处理挂载到 Windows 的群晖、威联通或 Unraid SMB 共享目录，并保留完整撤销记录。"
+        },
+        {
+          "title": "自动过滤 Windows 非法文件名字符",
+          "body": "智能清理 : * ? \" < > | 等系统保留字符，输出符合 Plex 与 Jellyfin 规范的目录结构。"
+        }
+      ],
+      "stepsTitle": "在 Windows 10/11 上快速上手",
+      "steps": [
+        {
+          "title": "选择 Microsoft Store 或独立安装包",
+          "body": "日常使用推荐 Microsoft Store；离线环境可下载 .exe、.msi 或便携 .zip。"
+        },
+        {
+          "title": "如直装 .exe 触发 SmartScreen 提示",
+          "body": "独立安装包暂未签名，点击「更多信息」->「仍要运行」即可，也可在安全页面核对 SHA-256。"
+        },
+        {
+          "title": "拖入视频目录并一键整理",
+          "body": "选择 Plex、Jellyfin 或 Kodi 预设，预览无误后批量重命名，支持随时一键撤销。"
+        }
+      ],
+      "faqTitle": "Windows 常见问题",
+      "faq": [
+        {
+          "q": "应该选择 Microsoft Store 还是 .exe 安装包？",
+          "a": "大多数 Windows 10/11 用户推荐 Microsoft Store，可自动更新且无 SmartScreen 拦截；离线或企业部署可选 .exe、.msi 或便携 .zip。"
+        },
+        {
+          "q": "支持直接重命名 Windows 映射的 NAS 网络磁盘吗？",
+          "a": "支持，可流畅处理本地 NTFS/exFAT 硬盘及群晖、QNAP、Unraid、TrueNAS 的 SMB 网络路径。"
+        },
+        {
+          "q": "运行 CineRename 需要安装 Java 或 .NET 吗？",
+          "a": "不需要。CineRename 是独立的原生 Rust 可执行文件，零外部运行库依赖。"
+        }
+      ],
+      "otherPlatformsTitle": "其他平台与相关指南",
+      "relatedGuideHref": "/guides/plex-jellyfin-naming-conventions",
+      "relatedGuideLabel": "Plex 与 Jellyfin 命名规范指南",
+      "ctaTitle": "轻松整理您的 Windows 影视收藏",
+      "ctaBody": "立即免费体验，Pro 订阅低至 €1/月、€5/年或 €30 终身。",
+      "ctaButton": "查看定价与免费试用"
+    },
+    "linux": {
+      "breadcrumbLabel": "Linux",
+      "badge": "Linux x64 与 ARM64 · 桌面与 CLI",
+      "h1": "Linux 原生电影、剧集与动漫重命名工具",
+      "subtitle": "原生支持 Ubuntu、Debian、Fedora、Arch 及无头 Linux 服务器，提供 AppImage、.deb、.rpm、Snap 与便携 .tar.xz，高效整理 Plex、Jellyfin、Emby 与 Kodi 媒体库。",
+      "downloadsTitle": "下载 CineRename Linux 版",
+      "quickInstallTitle": "通过 Snap、AppImage 或原生包安装",
+      "quickInstallNote": "根据发行版选择最合适的包格式。使用 Snap 时请连接 removable-media 接口以访问 /mnt 和 /media。",
+      "commands": [
+        {
+          "label": "Snap Store（Ubuntu / Mint / Debian / Fedora）",
+          "code": "sudo snap install cinerename\nsudo snap connect cinerename:removable-media"
+        },
+        {
+          "label": "AppImage（通用 Linux）",
+          "code": "chmod +x CineRename_*.AppImage\n./CineRename_*.AppImage"
+        },
+        {
+          "label": "Debian / Ubuntu (.deb)",
+          "code": "sudo apt install ./CineRename_*_amd64.deb"
+        }
+      ],
+      "highlightsTitle": "专为 Linux 桌面与家庭服务器打造",
+      "highlights": [
+        {
+          "title": "覆盖所有主流 Linux 包格式",
+          "body": "提供免安装 AppImage、原生 .deb/.rpm、自动更新 Snap Store 以及轻量无头 POSIX .tar.xz。"
+        },
+        {
+          "title": "可视化 Studio + 无头 CLI 双模式",
+          "body": "在 GNOME/KDE/Wayland 桌面可视化操作，或在服务器通过 CLI 与监控文件夹自动化运行。"
+        },
+        {
+          "title": "多元数据提供商，告别 Java 臃肿",
+          "body": "Rust 原生接入 TheTVDB、OMDb、AniDB、AniList 与 Jikan，极低内存占用。"
+        },
+        {
+          "title": "适配 ext4、Btrfs 与 ZFS 文件系统",
+          "body": "专为自托管 Jellyfin、Plex 与 *arr 媒体栈设计，每次重命名均支持一键回滚。"
+        }
+      ],
+      "stepsTitle": "3 步在 Linux 上安装 CineRename",
+      "steps": [
+        {
+          "title": "下载 AppImage / .deb / .rpm 或安装 Snap",
+          "body": "Snap 自动管理更新，.deb/.rpm 深度集成系统，AppImage 无需 root 权限即可运行。"
+        },
+        {
+          "title": "为 Snap 授予外部挂载盘权限",
+          "body": "运行 sudo snap connect cinerename:removable-media 即可读写 /mnt 与 /media 挂载卷。"
+        },
+        {
+          "title": "配置命名模板并安全重命名",
+          "body": "在 Studio 或 CLI dry-run 预览所有改动，确认后一键执行并保留撤销日志。"
+        }
+      ],
+      "faqTitle": "Linux 常见问题",
+      "faq": [
+        {
+          "q": "支持哪些 Linux 发行版？",
+          "a": "支持 Ubuntu、Debian、Linux Mint、Pop!_OS、Fedora、openSUSE、Arch Linux 及各类无头 Linux 服务器。"
+        },
+        {
+          "q": "为什么 Snap 版本看不到 /mnt 或 /media 中的硬盘？",
+          "a": "Snap 沙箱默认隔离外部挂载卷，执行 sudo snap connect cinerename:removable-media 即可开启访问。"
+        },
+        {
+          "q": "可以在没有图形界面的 Linux 服务器上运行吗？",
+          "a": "可以。下载无头 NAS/POSIX .tar.xz 或 Docker 镜像即可通过 CLI 和监控文件夹自动运行。"
+        }
+      ],
+      "otherPlatformsTitle": "其他平台与相关指南",
+      "relatedGuideHref": "/guides/unraid-docker-media-renamer",
+      "relatedGuideLabel": "Docker 与 Unraid 自动化指南",
+      "ctaTitle": "高速、原生的 Linux 媒体库整理工具",
+      "ctaBody": "免费试用 CineRename，Pro 授权低至 €1/月或 €30 终身。",
+      "ctaButton": "查看定价与免费试用"
+    },
+    "docker": {
+      "breadcrumbLabel": "Docker 与 NAS",
+      "badge": "Docker x64 / ARM64 · Unraid · 群晖 · TrueNAS",
+      "h1": "Docker 与 NAS 无头媒体自动重命名工具",
+      "subtitle": "在 Unraid、群晖 Synology DSM、威联通 QNAP、TrueNAS 或树莓派上自动整理电影、剧集与动漫。超轻量 Rust 容器搭配监控文件夹，彻底告别 Java 高内存占用。",
+      "downloadsTitle": "下载 CineRename Docker 与 NAS 版",
+      "quickInstallTitle": "在 Docker、Unraid 或 NAS 上快速部署",
+      "quickInstallNote": "加载官方 x64/ARM64 Docker 镜像归档，或在 Unraid 中添加官方模板仓库。",
+      "commands": [
+        {
+          "label": "加载官方 Docker 镜像",
+          "code": "docker load -i cinerename-docker-x64.tar.gz\ndocker run -d --name cinerename \\\n  -v /path/to/config:/config \\\n  -v /path/to/media:/media \\\n  cinerename:latest"
+        },
+        {
+          "label": "Unraid 官方模板仓库地址",
+          "code": "https://github.com/CineRename/unraid-templates"
+        }
+      ],
+      "highlightsTitle": "为什么在 NAS 上用 Docker 运行 CineRename",
+      "highlights": [
+        {
+          "title": "极低内存占用，低功耗 NAS 轻松运行",
+          "body": "原生 Rust 编译，在群晖赛扬、威联通 ARM64 或树莓派上流畅运行，远低于 Java 容器开销。"
+        },
+        {
+          "title": "24/7 监控文件夹自动整理",
+          "body": "下载完成后自动识别影片、同步字幕并按 Plex/Jellyfin/Emby 规范重命名归档。"
+        },
+        {
+          "title": "官方 Unraid 模板与完整 ARM64 支持",
+          "body": "每次发布同步提供 x64 与 ARM64 Docker 归档以及独立无头 NAS 二进制包（.tar.xz）。"
+        },
+        {
+          "title": "完整本地事务日志与一键回滚",
+          "body": "所有自动重命名记录均保存在本地配置卷中，随时可查可撤，零风险整理媒体库。"
+        }
+      ],
+      "stepsTitle": "3 步在 NAS 上部署 CineRename",
+      "steps": [
+        {
+          "title": "下载 Docker 归档或添加 Unraid 模板仓库",
+          "body": "Intel/AMD NAS 选择 x64，树莓派/ARM NAS 选择 ARM64；Unraid 用户可直接添加官方模板仓库。"
+        },
+        {
+          "title": "挂载 /config 与 /media 数据卷",
+          "body": "映射持久化配置目录和影视根目录，确保与 Plex/Jellyfin 保持一致的读写权限。"
+        },
+        {
+          "title": "启用监控文件夹并验证规则",
+          "body": "先在测试目录验证 Plex/Jellyfin 模板输出，确认无误后开启全自动监控整理。"
+        }
+      ],
+      "faqTitle": "Docker 与 NAS 常见问题",
+      "faq": [
+        {
+          "q": "是否支持群晖 DSM、威联通 QNAP、Unraid 和 TrueNAS？",
+          "a": "支持。可通过群晖 Container Manager、威联通 Container Station、TrueNAS、Portainer 或官方 Unraid 模板部署。"
+        },
+        {
+          "q": "是否支持树莓派或 ARM 架构 NAS？",
+          "a": "支持。每个版本均同步提供 ARM64 Docker 归档与独立 Linux ARM64 NAS 二进制包。"
+        },
+        {
+          "q": "与 Docker 版 Sonarr/Radarr 或 FileBot Node 相比有什么优势？",
+          "a": "CineRename 无需繁琐索引器即可整理现有与手动下载的媒体库；相比 FileBot Node 无需 Java，内存占用大幅降低。"
+        }
+      ],
+      "otherPlatformsTitle": "其他平台与相关指南",
+      "relatedGuideHref": "/guides/synology-qnap-nas-media-organization",
+      "relatedGuideLabel": "群晖与威联通 NAS 整理指南",
+      "ctaTitle": "让您的 NAS 媒体库 24 小时自动保持整洁",
+      "ctaBody": "免费开始体验，Pro 订阅低至 €1/月或 €30 终身，解锁无限监控文件夹。",
+      "ctaButton": "查看定价与免费试用"
+    }
   }
 }

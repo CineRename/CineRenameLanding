@@ -2,7 +2,7 @@
 
 import { useEffect, useCallback, useRef } from "react";
 import { useSearchParams } from "next/navigation";
-import posthog from "posthog-js";
+import { getLoadedPostHogDistinctId, loadPostHog } from "@/lib/tracking";
 
 // Attribution data structure matching what the app expects
 export interface AttributionData {
@@ -81,12 +81,16 @@ export function useAttribution() {
     try {
       const attributionData = getStoredAttribution() || { ts: Date.now() };
 
-      // Get PostHog visitor ID if available
-      if (typeof posthog !== "undefined" && posthog.__loaded) {
-        const distinctId = posthog.get_distinct_id();
-        if (distinctId) {
-          attributionData.v = distinctId;
+      // Get PostHog visitor ID if available (without pulling posthog-js into initial bundle)
+      let distinctId = getLoadedPostHogDistinctId();
+      if (!distinctId) {
+        const client = await loadPostHog();
+        if (client?.__loaded && typeof client.get_distinct_id === "function") {
+          distinctId = client.get_distinct_id() ?? null;
         }
+      }
+      if (distinctId) {
+        attributionData.v = distinctId;
       }
 
       // Update timestamp to current time
@@ -114,11 +118,9 @@ export function useAttribution() {
     if (!data) return null;
 
     // Add PostHog visitor ID if available
-    if (typeof posthog !== "undefined" && posthog.__loaded) {
-      const distinctId = posthog.get_distinct_id();
-      if (distinctId) {
-        data.v = distinctId;
-      }
+    const distinctId = getLoadedPostHogDistinctId();
+    if (distinctId) {
+      data.v = distinctId;
     }
 
     return data;
@@ -142,11 +144,9 @@ export function useAttribution() {
       if (attribution.k) url.searchParams.set("checkout[custom][utm_term]", attribution.k);
 
       // Add visitor ID for cross-platform attribution
-      if (typeof posthog !== "undefined" && posthog.__loaded) {
-        const distinctId = posthog.get_distinct_id();
-        if (distinctId) {
-          url.searchParams.set("checkout[custom][visitor_id]", distinctId);
-        }
+      const distinctId = getLoadedPostHogDistinctId();
+      if (distinctId) {
+        url.searchParams.set("checkout[custom][visitor_id]", distinctId);
       }
 
       return url.toString();

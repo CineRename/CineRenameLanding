@@ -136,15 +136,18 @@ export function getSoftwareApplicationJsonLd({
     },
     applicationCategory: "MultimediaApplication",
     applicationSubCategory: "Video Renamer & Media Organizer",
-    operatingSystem: "Windows 10, Windows 11, macOS, Linux",
+    operatingSystem: "Windows 10, Windows 11, macOS, Linux, Docker",
     softwareRequirements: "No runtime dependencies. Standalone Rust binary.",
-    releaseNotes: `${siteUrl}/docs/changelog`,
+    releaseNotes:
+      locale === routing.defaultLocale
+        ? `${siteUrl}/docs/changelog`
+        : `${siteUrl}/docs/${locale}/changelog`,
     description,
     url: siteUrl,
     downloadUrl: localizedUrl(siteUrl, locale, "/download"),
     sameAs: [...ORGANIZATION_SAME_AS],
-    image: [`${siteUrl}/assets/img/screen-studio.png`],
-    screenshot: `${siteUrl}/assets/img/screen-studio.png`,
+    image: [`${siteUrl}/assets/img/screen-studio.webp`],
+    screenshot: `${siteUrl}/assets/img/screen-studio.webp`,
     softwareVersion: PRODUCT_VERSION,
     datePublished: PRODUCT_RELEASE_DATE,
     offers: PRODUCT_OFFERS.map((offer) => ({
@@ -157,12 +160,12 @@ export function getSoftwareApplicationJsonLd({
       availability: "https://schema.org/InStock",
     })),
     featureList: [
-      "Automatic movie and TV series renaming with TheTVDB & TVmaze",
-      "Bulk renaming for movies, TV shows and anime",
-      "Plex, Jellyfin and Emby media library organization",
-      "Subtitle search, preview and download with OpenSubtitles",
-      "Multi-quality duplicate detection",
-      "Automatic batch renaming with 100% local processing and 1-click Undo",
+      "Automatic movie, TV show and anime renaming with TheTVDB, OMDb, AniDB, AniList & Jikan",
+      "Bulk renaming for Plex, Jellyfin, Emby, Kodi and Infuse media libraries",
+      "MediaInfo technical tags (4K, HDR, Dolby Vision, Atmos, HEVC, AV1) in custom templates",
+      "Subtitle search, visualizer and synced sidecar renaming with OpenSubtitles",
+      "Multi-quality duplicate cluster detection and safe cleanup",
+      "Headless Docker & NAS Watch Folders with 100% local processing and 1-click Undo",
     ],
   };
 }

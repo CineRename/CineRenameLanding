@@ -10,12 +10,14 @@ type TrackingParams = Record<string, string | number | boolean | Record<string, 
 type PostHogClient = {
   __loaded?: boolean;
   capture: (eventName: string, properties?: TrackingParams) => void;
+  get_distinct_id?: () => string | undefined;
 };
 
 type PostHogRuntimeConfig = {
   key?: string;
   host?: string;
   initialized?: boolean;
+  client?: PostHogClient | null;
   loading?: Promise<PostHogClient | null>;
 };
 
@@ -75,11 +77,20 @@ export const loadPostHog = async (): Promise<PostHogClient | null> => {
         config.initialized = true;
       }
 
+      config.client = client;
       return client;
     })
     .catch(() => null);
 
   return config.loading;
+};
+
+export const getLoadedPostHogDistinctId = (): string | null => {
+  const client = getRuntimeConfig()?.client;
+  if (client?.__loaded && typeof client.get_distinct_id === "function") {
+    return client.get_distinct_id() ?? null;
+  }
+  return null;
 };
 
 const captureWhenReady = (eventName: string, params?: TrackingParams): void => {

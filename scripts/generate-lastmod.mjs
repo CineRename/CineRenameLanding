@@ -18,7 +18,7 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outFile = join(root, "lib", "lastmod.generated.json");
 const pagesDir = join(root, "app", "[locale]");
-const SHARED = new Set(["Header", "Footer", "OptimizedImage"]);
+const SHARED = new Set(["Header", "Footer", "OptimizedImage", "ScopedMessages"]);
 
 function isShallowRepository() {
   try {

@@ -743,6 +743,22 @@
     "guideCrossPlatform": {
       "title": "Batch Rename Movies on Mac, Windows & Linux",
       "description": "How to bulk rename movies, TV shows, and MKV files on macOS Apple Silicon, Windows 11, and Linux with Homebrew, Microsoft Store, Snap, or AppImage."
+    },
+    "downloadMacos": {
+      "title": "Movie & TV Show Renamer for macOS (Apple Silicon & Intel)",
+      "description": "Download CineRename for macOS. Native Rust app for Apple Silicon and Intel Macs to batch rename movies, TV shows, anime and subtitles for Plex, Jellyfin and Infuse."
+    },
+    "downloadWindows": {
+      "title": "Batch Movie & TV Show Renamer for Windows 10 & 11",
+      "description": "Download CineRename for Windows (.exe, .msi, portable .zip or Microsoft Store). Fast native Rust video renamer for Plex, Jellyfin, Emby and Kodi libraries."
+    },
+    "downloadLinux": {
+      "title": "Linux Movie & TV Renamer (AppImage, Deb, RPM, Snap)",
+      "description": "Download CineRename for Linux desktop and servers. Universal AppImage, Debian .deb, Fedora .rpm and Snap packages for Plex, Jellyfin and Emby media libraries."
+    },
+    "downloadDocker": {
+      "title": "Docker & NAS Media Renamer for Unraid, Synology & TrueNAS",
+      "description": "Run CineRename headless on Unraid, Synology, QNAP or TrueNAS with Docker x64/ARM64 and automated Watch Folders for Plex, Jellyfin and Emby libraries."
     }
   },
   "footer": {
@@ -4172,5 +4188,326 @@
         "answer": "Yes. Every CineRename Pro license works cross-platform on up to 20 personal devices across Windows, macOS, Linux, NAS, and Docker."
       }
     ]
+  },
+  "homeDemo": {
+    "eyebrow": "Interactive Studio Preview",
+    "title": "See messy downloads turn into clean Plex & Jellyfin libraries",
+    "subtitle": "Switch between Movies, TV Shows and Anime, toggle MediaInfo tags, or test 1-click Undo.",
+    "statusLocal": "100% local · Instant preview",
+    "tabs": {
+      "movies": "Movies (4K / HDR)",
+      "tv": "TV Shows",
+      "anime": "Anime"
+    },
+    "mediaInfoToggle": "MediaInfo tags [2160p HDR10]",
+    "renameBtn": "Simulate Rename",
+    "undoBtn": "Test 1-Click Undo",
+    "beforeLabel": "Before",
+    "afterLabel": "After (Plex / Jellyfin ready)",
+    "pendingLabel": "Original restored",
+    "footnote": "Powered by TheTVDB, OMDb, AniDB, AniList, Jikan & local MediaInfo — zero file uploads.",
+    "ctaLink": "Download CineRename free"
+  },
+  "platformPages": {
+    "macos": {
+      "breadcrumbLabel": "macOS",
+      "badge": "macOS 12+ · Apple Silicon & Intel",
+      "h1": "Automatic Movie & TV Show Renamer for macOS",
+      "subtitle": "Built in native Rust for Apple Silicon (M1–M4) and Intel Macs. Batch rename movies, series, anime and subtitles for Plex, Jellyfin and Infuse with zero Java runtime.",
+      "downloadsTitle": "Download CineRename for Mac",
+      "quickInstallTitle": "Install via Homebrew or Terminal",
+      "quickInstallNote": "Install directly with the official Homebrew tap or remove the macOS quarantine attribute after downloading the unsigned .dmg build.",
+      "commands": [
+        {
+          "label": "Homebrew Cask (recommended for CLI users)",
+          "code": "brew tap CineRename/cinerename\nbrew install --cask cinerename"
+        },
+        {
+          "label": "First launch tip for direct .dmg (Gatekeeper)",
+          "code": "xattr -dr com.apple.quarantine /Applications/CineRename.app"
+        }
+      ],
+      "highlightsTitle": "Why Mac users switch to CineRename",
+      "highlights": [
+        {
+          "title": "Native Apple Silicon speed (zero Java)",
+          "body": "Unlike Java-based renamers that burn RAM and feel foreign on macOS, CineRename compiles to a lean native arm64 Rust binary that starts in under a second."
+        },
+        {
+          "title": "Built for Infuse, Plex & Jellyfin on Mac",
+          "body": "Automatically structures Movies, TV Seasons, {edition-...} tags, MediaInfo 4K/DV/Atmos labels and .fr.forced.srt sidecar subtitles."
+        },
+        {
+          "title": "Works on external drives & SMB NAS shares",
+          "body": "Drop folders from Thunderbolt SSDs, Time Capsule or mounted Synology/Unraid SMB volumes with instant dry-run preview and 1-click Undo."
+        },
+        {
+          "title": "100% local privacy",
+          "body": "No files ever leave your Mac. Only cleaned title queries are sent to TheTVDB, OMDb, AniDB, AniList or Jikan."
+        }
+      ],
+      "stepsTitle": "How to install CineRename on macOS in 3 steps",
+      "steps": [
+        {
+          "title": "Download the matching .dmg or install via Homebrew",
+          "body": "Pick Apple Silicon (M1/M2/M3/M4) or Intel (.dmg/.pkg), or run the Homebrew Cask command above."
+        },
+        {
+          "title": "Drag CineRename to Applications",
+          "body": "Open the disk image, drag CineRename into /Applications, then right-click -> Open on first launch (or clear quarantine via Terminal)."
+        },
+        {
+          "title": "Drop your media folder and preview",
+          "body": "Inspect every before/after rename, verify subtitle sync and MediaInfo tags, and apply with 1-click Undo safety."
+        }
+      ],
+      "faqTitle": "macOS Frequently Asked Questions",
+      "faq": [
+        {
+          "q": "Does CineRename run natively on Apple Silicon M1, M2, M3 and M4 Macs?",
+          "a": "Yes. CineRename ships dedicated arm64 .dmg, .pkg and Homebrew builds compiled natively for Apple Silicon, plus x86_64 builds for Intel Macs."
+        },
+        {
+          "q": "Why does macOS Gatekeeper warn on the direct .dmg download?",
+          "a": "Direct .dmg builds are currently unsigned/not notarized. Right-click CineRename in Applications and choose Open once, or run xattr -dr com.apple.quarantine /Applications/CineRename.app."
+        },
+        {
+          "q": "Is CineRename a good FileBot alternative on macOS?",
+          "a": "Yes. CineRename requires no Java runtime, costs €1/mo, €5/yr or €30 lifetime (with a 14-day refund guarantee), and includes subtitle visualizers, duplicate detection and Watch Folders."
+        }
+      ],
+      "otherPlatformsTitle": "Other platforms & guides",
+      "relatedGuideHref": "/guides/batch-rename-movies-tv-shows-mac-windows-linux",
+      "relatedGuideLabel": "Cross-Platform Batch Rename Guide",
+      "ctaTitle": "Organize your entire Mac media library in minutes",
+      "ctaBody": "Start with the free trial or unlock unlimited batch renaming, Watch Folders and subtitle tools from €1/month.",
+      "ctaButton": "View pricing & free trial"
+    },
+    "windows": {
+      "breadcrumbLabel": "Windows",
+      "badge": "Windows 10 & 11 · x64",
+      "h1": "Fast Batch Movie & TV Show Renamer for Windows",
+      "subtitle": "Standalone native Rust video renamer for Windows 10 and 11. Available via Microsoft Store, .exe, .msi or portable .zip with full Plex, Jellyfin, Emby and Kodi naming support.",
+      "downloadsTitle": "Download CineRename for Windows",
+      "quickInstallTitle": "Installation options & SHA-256 verification",
+      "quickInstallNote": "Install from the Microsoft Store for automatic updates, or verify the checksum of the standalone .exe/.msi/portable .zip in PowerShell.",
+      "commands": [
+        {
+          "label": "Verify SHA-256 checksum in PowerShell",
+          "code": "Get-FileHash .\\CineRename_*_x64-setup.exe -Algorithm SHA256"
+        },
+        {
+          "label": "Portable mode (extract and run without admin rights)",
+          "code": "Expand-Archive .\\CineRename_*_windows_x64_portable.zip -DestinationPath .\\CineRename\n.\\CineRename\\CineRename.exe"
+        }
+      ],
+      "highlightsTitle": "Why Windows media collectors choose CineRename",
+      "highlights": [
+        {
+          "title": "Microsoft Store + Portable ZIP included",
+          "body": "Install seamlessly from the Microsoft Store for automatic updates, or run the zero-install portable .zip from a USB stick or secondary drive."
+        },
+        {
+          "title": "Fast local MediaInfo & subtitle sync",
+          "body": "Reads real video resolution, HDR10/Dolby Vision, Atmos audio and renames matching .srt/.ass/.sub subtitle sidecars automatically."
+        },
+        {
+          "title": "Network drives & NAS UNC paths",
+          "body": "Rename thousands of movies and TV episodes directly on mapped SMB network shares (Synology, QNAP, Unraid) with full rollback history."
+        },
+        {
+          "title": "Windows-safe filename sanitization",
+          "body": "Automatically removes illegal Windows characters (: * ? \" < > |) and enforces clean folder hierarchies for Plex, Jellyfin and Kodi."
+        }
+      ],
+      "stepsTitle": "How to get started on Windows 10 & 11",
+      "steps": [
+        {
+          "title": "Choose Microsoft Store or Standalone .exe",
+          "body": "Use the Microsoft Store for zero SmartScreen prompts and automatic updates, or download the direct .exe / .msi / portable .zip."
+        },
+        {
+          "title": "If SmartScreen appears on direct .exe",
+          "body": "Direct standalone builds are currently unsigned. Click More info -> Run anyway, or verify the SHA-256 checksum on our Security page."
+        },
+        {
+          "title": "Drop your folders and rename safely",
+          "body": "Select your Plex, Jellyfin or Emby preset, preview every filename before touching disk, and undo anytime in 1 click."
+        }
+      ],
+      "faqTitle": "Windows Frequently Asked Questions",
+      "faq": [
+        {
+          "q": "Should I install CineRename from the Microsoft Store or use the .exe installer?",
+          "a": "The Microsoft Store is recommended for most Windows 10/11 users because it handles automatic updates with no SmartScreen prompt. Choose the .exe, .msi or portable .zip if you prefer offline installers."
+        },
+        {
+          "q": "Does CineRename work with mapped NAS drives on Windows?",
+          "a": "Yes. CineRename works with local NTFS/exFAT drives as well as mapped SMB network drives and UNC paths from Synology, QNAP, TrueNAS and Unraid."
+        },
+        {
+          "q": "Does CineRename need Java or .NET to run on Windows?",
+          "a": "No. CineRename is compiled to a self-contained native Rust executable with zero external runtime dependencies."
+        }
+      ],
+      "otherPlatformsTitle": "Other platforms & guides",
+      "relatedGuideHref": "/guides/plex-jellyfin-naming-conventions",
+      "relatedGuideLabel": "Plex & Jellyfin Naming Guide",
+      "ctaTitle": "Clean up your Windows video library effortlessly",
+      "ctaBody": "Try CineRename free today or upgrade to Pro from €1/month, €5/year or €30 lifetime.",
+      "ctaButton": "View pricing & free trial"
+    },
+    "linux": {
+      "breadcrumbLabel": "Linux",
+      "badge": "Linux x64 & ARM64 · Desktop & CLI",
+      "h1": "Native Linux Movie, TV & Anime Renamer",
+      "subtitle": "Rename Plex, Jellyfin, Emby and Kodi libraries natively on Ubuntu, Debian, Fedora, Arch and headless Linux servers. Ships as AppImage, .deb, .rpm, Snap and portable .tar.xz.",
+      "downloadsTitle": "Download CineRename for Linux",
+      "quickInstallTitle": "Install via Snap, AppImage or native package",
+      "quickInstallNote": "Pick the format that fits your distro. On Snap, connect removable-media if your library lives under /mnt or /media.",
+      "commands": [
+        {
+          "label": "Snap Store (Ubuntu, Mint, Debian, Fedora)",
+          "code": "sudo snap install cinerename\nsudo snap connect cinerename:removable-media"
+        },
+        {
+          "label": "AppImage (Universal Linux)",
+          "code": "chmod +x CineRename_*.AppImage\n./CineRename_*.AppImage"
+        },
+        {
+          "label": "Debian / Ubuntu (.deb)",
+          "code": "sudo apt install ./CineRename_*_amd64.deb"
+        }
+      ],
+      "highlightsTitle": "Built for Linux desktops & homelabs",
+      "highlights": [
+        {
+          "title": "Every major Linux package format",
+          "body": "Choose AppImage for universal portability, native .deb/.rpm packages, Snap Store with auto-updates, or a lean headless POSIX .tar.xz binary."
+        },
+        {
+          "title": "Desktop Studio UI + Headless CLI",
+          "body": "Use the visual Studio interface on GNOME/KDE/Wayland or automate cron/systemd Watch Folders on headless Linux servers."
+        },
+        {
+          "title": "Multi-provider matching without bloat",
+          "body": "Queries TheTVDB, OMDb, AniDB, AniList and Jikan locally with native Rust performance and minimal memory footprint."
+        },
+        {
+          "title": "Hardlink & permission aware",
+          "body": "Designed for self-hosted Jellyfin, Plex and *arr stacks on ext4, Btrfs and ZFS filesystems with full undo transaction logs."
+        }
+      ],
+      "stepsTitle": "How to install CineRename on Linux",
+      "steps": [
+        {
+          "title": "Download AppImage, .deb, .rpm or run Snap",
+          "body": "Use Snap for managed updates, .deb/.rpm for system integration, or AppImage to run immediately without root privileges."
+        },
+        {
+          "title": "Grant access to external or NAS mounts",
+          "body": "For Snap builds, run sudo snap connect cinerename:removable-media so CineRename can read /mnt and /media mount points."
+        },
+        {
+          "title": "Configure templates and Watch Folders",
+          "body": "Pick Plex, Jellyfin or Kodi naming presets, review matches in Studio or dry-run in CLI, and rename with 1-click rollback."
+        }
+      ],
+      "faqTitle": "Linux Frequently Asked Questions",
+      "faq": [
+        {
+          "q": "Which Linux distributions does CineRename support?",
+          "a": "CineRename runs on Ubuntu, Debian, Linux Mint, Pop!_OS, Fedora, openSUSE, Arch Linux and headless servers via AppImage, .deb, .rpm, Snap and portable .tar.xz."
+        },
+        {
+          "q": "Why can't the Snap version see my /mnt or /media drive?",
+          "a": "Snap sandboxes external mounts by default. Run sudo snap connect cinerename:removable-media to allow access to /media, /run/media and /mnt."
+        },
+        {
+          "q": "Can I run CineRename without a GUI on a Linux server?",
+          "a": "Yes. Download the headless NAS/POSIX .tar.xz archive or Docker image to run CineRename CLI and Watch Folders on any headless Linux server."
+        }
+      ],
+      "otherPlatformsTitle": "Other platforms & guides",
+      "relatedGuideHref": "/guides/unraid-docker-media-renamer",
+      "relatedGuideLabel": "Docker & Unraid Automation Guide",
+      "ctaTitle": "Fast, native Linux media organization",
+      "ctaBody": "Test CineRename free on your Linux desktop or server, then unlock Pro from €1/month or €30 lifetime.",
+      "ctaButton": "View pricing & free trial"
+    },
+    "docker": {
+      "breadcrumbLabel": "Docker & NAS",
+      "badge": "Docker x64 / ARM64 · Unraid · Synology · TrueNAS",
+      "h1": "Headless Docker & NAS Media Renamer for Plex & Jellyfin",
+      "subtitle": "Automate movie, TV show and anime renaming directly on Unraid, Synology DSM, QNAP, TrueNAS or Raspberry Pi. Lightweight Rust container with Watch Folders and zero Java overhead.",
+      "downloadsTitle": "Download CineRename for Docker & NAS",
+      "quickInstallTitle": "Deploy on Docker, Unraid or headless NAS",
+      "quickInstallNote": "Load the official x64 or ARM64 Docker image archive, or add our official Unraid Community Applications template repository.",
+      "commands": [
+        {
+          "label": "Load official Docker image archive",
+          "code": "docker load -i cinerename-docker-x64.tar.gz\ndocker run -d --name cinerename \\\n  -v /path/to/config:/config \\\n  -v /path/to/media:/media \\\n  cinerename:latest"
+        },
+        {
+          "label": "Unraid Template Repository URL",
+          "code": "https://github.com/CineRename/unraid-templates"
+        }
+      ],
+      "highlightsTitle": "Why self-hosters run CineRename in Docker",
+      "highlights": [
+        {
+          "title": "Tiny RAM footprint on NAS hardware",
+          "body": "Compiled in native Rust — runs smoothly on low-power Synology Celeron, QNAP ARM64 and Raspberry Pi devices where JVM tools struggle."
+        },
+        {
+          "title": "Automated Watch Folders 24/7",
+          "body": "Drop completed downloads into a watched directory and let CineRename automatically match, rename, sync subtitles and sort into Plex/Jellyfin folders."
+        },
+        {
+          "title": "Official Unraid template & ARM64 support",
+          "body": "Dedicated x64 and ARM64 Docker archives plus standalone headless NAS binaries (.tar.xz) if you prefer running directly on bare metal."
+        },
+        {
+          "title": "Complete transaction history & rollback",
+          "body": "Every automated rename is logged locally so you can inspect or reverse changes anytime without risking your media library."
+        }
+      ],
+      "stepsTitle": "How to deploy CineRename on your NAS in 3 steps",
+      "steps": [
+        {
+          "title": "Download the Docker archive or add the Unraid repo",
+          "body": "Pick Docker x64 for Intel/AMD NAS or ARM64 for Raspberry Pi/ARM NAS, or paste the Unraid template URL in Unraid WebGUI -> Docker -> Template Repositories."
+        },
+        {
+          "title": "Mount your /config and /media volumes",
+          "body": "Map your persistent config directory and media library root with matching read/write permissions for your Plex/Jellyfin user."
+        },
+        {
+          "title": "Enable Watch Folders & verify dry-run logs",
+          "body": "Test your Plex, Jellyfin or Emby template on a sample folder first, then switch Watch Folders to automatic mode."
+        }
+      ],
+      "faqTitle": "Docker & NAS Frequently Asked Questions",
+      "faq": [
+        {
+          "q": "Does CineRename work on Synology DSM, QNAP, Unraid and TrueNAS?",
+          "a": "Yes. Use the Docker x64/ARM64 archives with Synology Container Manager, QNAP Container Station, TrueNAS or Portainer, or install directly via our Unraid template."
+        },
+        {
+          "q": "Does CineRename support ARM64 servers like Raspberry Pi or ARM NAS?",
+          "a": "Yes. We publish dedicated ARM64 Docker archives (dockerArm64) and standalone Linux ARM64 NAS binaries (nasArm64) on every release."
+        },
+        {
+          "q": "How does CineRename compare to Sonarr/Radarr or FileBot Node in Docker?",
+          "a": "Unlike Sonarr/Radarr, CineRename focuses purely on organizing existing or manual libraries with zero indexer setup. Unlike FileBot Node, it needs no Java runtime and uses a fraction of the RAM."
+        }
+      ],
+      "otherPlatformsTitle": "Other platforms & guides",
+      "relatedGuideHref": "/guides/synology-qnap-nas-media-organization",
+      "relatedGuideLabel": "Synology & QNAP NAS Organization Guide",
+      "ctaTitle": "Automate your homelab media library 24/7",
+      "ctaBody": "Start free and unlock unlimited Watch Folders and headless NAS automation from €1/month or €30 lifetime.",
+      "ctaButton": "View pricing & free trial"
+    }
   }
 }

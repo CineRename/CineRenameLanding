@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
+import ScopedMessages from "@/components/ScopedMessages";
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle, getSimpleBreadcrumbJsonLd } from "@/lib/seo";
 
 type Props = {
@@ -68,8 +69,10 @@ export default async function FaqPage({ params }: Props) {
       />
       <Header />
       <main className="flex-grow pt-16">
-        <FAQ asHeading="h1" />
-        <Contact />
+        <ScopedMessages namespaces={["faq", "contact"]}>
+          <FAQ asHeading="h1" />
+          <Contact />
+        </ScopedMessages>
       </main>
       <Footer />
     </div>

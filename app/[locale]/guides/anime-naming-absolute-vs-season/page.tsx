@@ -55,7 +55,7 @@ export default async function GuideAnimeNamingPage({ params }: Props) {
     inLanguage: locale,
     headline: t("title"),
     description: t("subtitle"),
-    image: ["https://cinerename.app/assets/img/screen-studio.png"],
+    image: ["https://cinerename.app/assets/img/screen-studio.webp"],
     datePublished: "2026-10-20T00:00:00Z",
     dateModified: getLastmodDate("/guides/anime-naming-absolute-vs-season"),
     author: {

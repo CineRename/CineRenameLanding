@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AlternativesHub from "@/components/AlternativesHub";
+import ScopedMessages from "@/components/ScopedMessages";
 import { getSeoMetadata, getSocialMetadata, formatMetaTitle, getLastmodDate, getSimpleBreadcrumbJsonLd } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site";
 
@@ -48,7 +49,7 @@ export default async function AlternativesPage({ params }: Props) {
     inLanguage: locale,
     headline: t("title"),
     description: t("subtitle"),
-    image: ["https://cinerename.app/assets/img/screen-studio.png"],
+    image: ["https://cinerename.app/assets/img/screen-studio.webp"],
     author: {
       "@type": "Organization",
       "@id": "https://cinerename.app/#organization",
@@ -141,7 +142,9 @@ export default async function AlternativesPage({ params }: Props) {
       />
       <Header />
       <main className="flex-grow pt-16">
-        <AlternativesHub />
+        <ScopedMessages namespaces={["alternativesPage"]}>
+          <AlternativesHub />
+        </ScopedMessages>
       </main>
       <Footer />
     </div>

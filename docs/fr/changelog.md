@@ -14,10 +14,7 @@ Publié le 2026-12-08.
 
 ### Points importants
 
-- Extension de la version gratuite avec 20 renommages offerts le premier jour afin de tester CineRename sur une saison entière ou un dossier de films dès la première utilisation (puis 2 renommages gratuits par jour les jours suivants).
-- Suppression du blocage sec sur les grands lots en version gratuite : lorsqu’un dossier dépasse votre quota gratuit restant, le Studio renomme automatiquement les premiers fichiers disponibles, conserve les fichiers restants prêts dans la liste et affiche un récapitulatif clair après le succès.
-- Ouverture gratuite de l’analyse et de l’aperçu des doublons : vous pouvez désormais analyser votre médiathèque, comparer la qualité des fichiers et visualiser l’espace récupérable gratuitement avant de passer à Pro pour la suppression.
-- Amélioration des libellés et retours dans le Studio pour indiquer clairement combien de fichiers gratuits seront traités sur un grand lot, ainsi qu’un suivi amélioré des performances de correspondance lors des premiers imports.
+- Changement des fonctionnalités pour le plan gratuit.
 
 ## CineRename v0.5.16
 

@@ -14,10 +14,7 @@ Released on 2026-12-08.
 
 ### Highlights
 
-- Expanded the Free tier with a 20-file first-day rename allowance so you can test CineRename on a full season or movie folder right away (followed by 2 free renames per day afterwards).
-- Eliminated upfront batch blocking on the Free tier: when a selected folder exceeds your remaining free quota, Studio automatically renames the first available free files cleanly, keeps the remaining files ready in the preview list, and shows a clear post-rename Pro summary.
-- Made Duplicate Finder scanning and inspection completely free so you can scan your library, compare file quality, and inspect reclaimable disk space before upgrading to Pro to delete duplicates.
-- Improved Studio header labels and status feedback to clearly show how many free renames will run on large batches, and added richer product telemetry to measure first-import sizes and matching performance.
+- Updated features for the Free plan.
 
 ## CineRename v0.5.16
 

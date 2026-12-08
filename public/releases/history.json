@@ -11,10 +11,7 @@
       "publishedAt": "2026-12-08T13:03:45.092Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
       "items": [
-        "Expanded the Free tier with a 20-file first-day rename allowance so you can test CineRename on a full season or movie folder right away (followed by 2 free renames per day afterwards).",
-        "Eliminated upfront batch blocking on the Free tier: when a selected folder exceeds your remaining free quota, Studio automatically renames the first available free files cleanly, keeps the remaining files ready in the preview list, and shows a clear post-rename Pro summary.",
-        "Made Duplicate Finder scanning and inspection completely free so you can scan your library, compare file quality, and inspect reclaimable disk space before upgrading to Pro to delete duplicates.",
-        "Improved Studio header labels and status feedback to clearly show how many free renames will run on large batches, and added richer product telemetry to measure first-import sizes and matching performance."
+        "Updated features for the Free plan."
       ]
     },
     {
@@ -275,10 +272,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "Expanded the Free tier with a 20-file first-day rename allowance so you can test CineRename on a full season or movie folder right away (followed by 2 free renames per day afterwards).",
-          "Eliminated upfront batch blocking on the Free tier: when a selected folder exceeds your remaining free quota, Studio automatically renames the first available free files cleanly, keeps the remaining files ready in the preview list, and shows a clear post-rename Pro summary.",
-          "Made Duplicate Finder scanning and inspection completely free so you can scan your library, compare file quality, and inspect reclaimable disk space before upgrading to Pro to delete duplicates.",
-          "Improved Studio header labels and status feedback to clearly show how many free renames will run on large batches, and added richer product telemetry to measure first-import sizes and matching performance."
+          "Updated features for the Free plan."
         ]
       },
       {
@@ -538,10 +532,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "Extension de la version gratuite avec 20 renommages offerts le premier jour afin de tester CineRename sur une saison entière ou un dossier de films dès la première utilisation (puis 2 renommages gratuits par jour les jours suivants).",
-          "Suppression du blocage sec sur les grands lots en version gratuite : lorsqu’un dossier dépasse votre quota gratuit restant, le Studio renomme automatiquement les premiers fichiers disponibles, conserve les fichiers restants prêts dans la liste et affiche un récapitulatif clair après le succès.",
-          "Ouverture gratuite de l’analyse et de l’aperçu des doublons : vous pouvez désormais analyser votre médiathèque, comparer la qualité des fichiers et visualiser l’espace récupérable gratuitement avant de passer à Pro pour la suppression.",
-          "Amélioration des libellés et retours dans le Studio pour indiquer clairement combien de fichiers gratuits seront traités sur un grand lot, ainsi qu’un suivi amélioré des performances de correspondance lors des premiers imports."
+          "Changement des fonctionnalités pour le plan gratuit."
         ]
       },
       {
@@ -801,10 +792,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "Ampliación del plan gratuito con 20 renombrados el primer día para probar CineRename con una temporada completa o una carpeta de películas desde el inicio (y 2 renombrados gratuitos al día después).",
-          "Eliminación del bloqueo total en lotes grandes con la versión gratuita: cuando la selección supera el cupo gratuito restante, Studio renombra automáticamente los primeros archivos disponibles, deja los restantes listos en la vista previa y muestra un resumen claro tras completar el lote.",
-          "Escaneo e inspección de duplicados gratuitos: ahora puedes analizar tu biblioteca, comparar calidades y revisar el espacio recuperable antes de pasar a Pro para eliminar los archivos duplicados.",
-          "Mensajes más claros en la cabecera de Studio para indicar cuántos archivos gratuitos se procesarán en lotes grandes y mejor telemetría de rendimiento durante las primeras importaciones y emparejamientos."
+          "Cambios en las funciones del plan gratuito."
         ]
       },
       {
@@ -1064,10 +1052,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "扩展免费版体验：首次使用当天赠送 20 个免费重命名额度，方便一次性测试整季剧集或电影文件夹（此后每天提供 2 个免费重命名额度）。",
-          "取消免费版处理大批量文件时的直接拦截：当所选文件数超过剩余免费额度时，Studio 会自动优先重命名可用额度内的文件，将其余文件保留为就绪状态，并在重命名成功后展示清晰的升级提示。",
-          "免费开放重复文件扫描与预览功能：无需 Pro 即可扫描媒体库、对比画质参数并查看可释放空间，仅在执行删除操作时需要 Pro 许可证。",
-          "优化 Studio 操作栏与状态提示，清晰展示大批量任务中可免费处理的文件数量，并补充首次导入与匹配耗时的性能遥测。"
+          "免费版功能调整。"
         ]
       },
       {

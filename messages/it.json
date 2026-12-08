@@ -64,6 +64,8 @@
     "comingSoon": "In arrivo",
     "macDetected": "Rilevato per il tuo Mac",
     "macFirstLaunchTip": "Prima volta su Mac? Vedi la guida ai permessi",
+    "recommendedBadge": "Consigliato",
+    "linuxQuickTip": "AppImage funziona su qualsiasi distro (chmod +x) — oppure installa tramite Snap qui sotto. Include 20 rinomine gratuite il 1° giorno, poi 2/giorno.",
     "macModal": {
       "title": "Primo avvio su macOS",
       "badge": "Guida configurazione macOS",
@@ -93,7 +95,13 @@
       "emailSubject": "Scarica CineRename sul tuo computer",
       "emailBody": "Ciao! Ecco il link per scaricare CineRename sul tuo computer:\n\nhttps://cinerename.app/download\n\nCineRename rinomina automaticamente film, serie TV e anime e scarica i sottotitoli mancanti.",
       "emailButton": "Inviami un promemoria",
-      "orVisit": "Oppure apri questa pagina dal tuo computer:"
+      "orVisit": "Oppure apri questa pagina dal tuo computer:",
+      "copyButton": "Copia link di download",
+      "copiedButton": "Link copiato!",
+      "shareButton": "Condividi sul mio computer",
+      "tryOnlineTool": "Oppure prova il tester online di nomi Plex/Jellyfin",
+      "showDesktopDownloads": "Mostra comunque gli installer desktop",
+      "hideDesktopDownloads": "Nascondi gli installer desktop"
     },
     "advancedSection": {
       "title": "NAS, Docker e file avanzati",
@@ -435,7 +443,7 @@
   },
   "pricing": {
     "title": "Prova gratis, passa a Pro quando sei pronto",
-    "subtitle": "CineRename offre un piano gratuito limitato. Puoi rinominare fino a 2 file al giorno ed eseguire fino a 2 ricerche sottotitoli al giorno. Tutte le funzioni complete e illimitate sono incluse nella licenza Pro.",
+    "subtitle": "CineRename offre un piano gratuito con 20 rinomine gratuite il 1° giorno, poi 2 rinomine e 2 ricerche sottotitoli al giorno, oltre all'anteprima illimitata. Tutte le funzioni complete e illimitate sono incluse nella licenza Pro.",
     "plans": {
       "free": {
         "title": "Gratis",
@@ -443,7 +451,7 @@
         "period": "per sempre",
         "billing": "Nessun pagamento richiesto",
         "features": [
-          "Rinomina (2 file/giorno)",
+          "Rinomina (20 il 1° giorno, poi 2/giorno)",
           "Ricerca sottotitoli (2/giorno)",
           "Anteprima prima/dopo"
         ],
@@ -886,7 +894,7 @@
         },
         "pricing": {
           "label": "Prezzi",
-          "cineRename": "Generosa prova gratuita, poi licenza Pro accessibile anche con piano a vita.",
+          "cineRename": "Piano gratuito (20 il 1° giorno, poi 2/giorno), poi licenza Pro accessibile anche con piano a vita.",
           "filebot": "Abbonamento costoso o licenza a vita onerosa per un'app datata con pochissimi miglioramenti all'interfaccia."
         }
       }
@@ -2328,7 +2336,7 @@
         },
         {
           "q": "C'è un limite ai file nella prova gratuita?",
-          "a": "La versione gratuita ti permette di testare a fondo lo studio, l'anteprima e la rinomina in blocco per sperimentarne subito la velocità."
+          "a": "La versione gratuita include anteprima illimitata e 20 rinomine gratuite il 1° giorno, poi 2/giorno, così puoi testare a fondo lo studio e la rinomina in blocco sperimentandone subito la velocità."
         }
       ]
     },
@@ -2542,7 +2550,7 @@
       },
       {
         "label": "Prezzi",
-        "value": "Piano gratuito (2 rinomine e 2 ricerche sottotitoli al giorno). Pro: €1/mese, €5/anno o €30 a vita. Garanzia di rimborso 14 giorni"
+        "value": "Piano gratuito (20 rinomine il 1° giorno, poi 2/giorno, più 2 ricerche sottotitoli/giorno). Pro: €1/mese, €5/anno o €30 a vita. Garanzia di rimborso 14 giorni"
       },
       {
         "label": "Lingue dell'app",
@@ -2773,7 +2781,7 @@
       "items": [
         {
           "q": "Qual è la migliore alternativa gratuita a FileBot?",
-          "a": "CineRename offre un piano gratuito generoso (2 rinomine complete e 2 ricerche sottotitoli al giorno) senza limiti di tempo e senza carta di credito. È lo strumento più moderno, affidabile e completo per testare la rinomina in blocco sulla tua libreria."
+          "a": "CineRename offre un piano gratuito generoso (20 rinomine gratuite il 1° giorno, poi 2/giorno, più 2 ricerche sottotitoli/giorno) senza limiti di tempo e senza carta di credito. È lo strumento più moderno, affidabile e completo per testare la rinomina in blocco sulla tua libreria."
         },
         {
           "q": "Perché gli utenti stanno lasciando FileBot nel 2026?",
@@ -5043,5 +5051,12 @@
     "thumbnailAlt": "Tour video dell'app desktop CineRename con rinomina di film, serie TV e anime",
     "watchBadge": "Clicca per guardare la demo (YouTube)",
     "youtubeLink": "Guarda su YouTube"
+  },
+  "guideCta": {
+    "badge": "App Desktop Gratuita",
+    "title": "Applica queste regole automaticamente in 1 clic",
+    "subtitle": "Trascina la tua cartella, controlla ogni rinomina in anteprima e ottieni 20 rinomine gratuite il 1° giorno (poi 2/giorno) — senza account.",
+    "button": "Scarica CineRename Gratis",
+    "secondary": "Prova il tester online"
   }
 }

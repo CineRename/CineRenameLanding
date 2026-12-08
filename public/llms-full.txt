@@ -12,16 +12,16 @@ Website: https://cinerename.app · Latest version: 0.5.16 · Summary index: http
 - **Subtitles:** OpenSubtitles (file fingerprint first, then metadata)
 - **Media servers:** Plex, Jellyfin, Emby, Kodi
 - **Privacy:** 100% local processing: your video files stay on your computer and are never uploaded
-- **Pricing:** Free tier (2 renames and 2 subtitle searches per day). Pro: €1/month, €5/year or €30 lifetime. 14-day money-back guarantee
+- **Pricing:** Free tier (20 renames on day 1, then 2/day, plus 2 subtitle searches/day). Pro: €1/month, €5/year or €30 lifetime. 14-day money-back guarantee
 - **App languages:** English, French, Spanish, Simplified Chinese
 - **Safety & Control:** Live before/after preview and 1-click instant Undo rollback
 - **Latest version:** 0.5.16
 
 ## Pricing
 
-CineRename offers a limited free tier. You can rename up to 2 files per day and run up to 2 subtitle searches per day. Full and unlimited features are included in the Pro license.
+CineRename offers a free tier with 20 free renames on day 1, then 2 renames and 2 subtitle searches per day, plus unlimited preview. Full and unlimited features are included in the Pro license.
 
-- **Free:** €0 — Rename (2 files/day); Subtitle searches (2/day); Before/after preview. All other features require the Pro version.
+- **Free:** €0 — Rename (20 on day 1, then 2/day); Subtitle searches (2/day); Before/after preview. All other features require the Pro version.
 - **Monthly:** €1 /month — Multi-seat license (up to 20 concurrent devices); Unlimited processing of movies, TV shows and anime; Automatic subtitles download; Smart duplicate cleaning; 100% Autonomous mode; Command Line Interface (CLI); 100% unlocked app (all features included).
 - **Annual:** €5 /year — Multi-seat license (up to 20 concurrent devices); Unlimited processing of movies, TV shows and anime; Automatic subtitles download; Smart duplicate cleaning; 100% Autonomous mode; Command Line Interface (CLI); 100% unlocked app (all features included).
 - **Pro lifetime:** €30 lifetime — Multi-seat license (up to 20 concurrent devices); 100% unlocked app (all features included); All future updates included; Priority support channel.

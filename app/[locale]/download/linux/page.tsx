@@ -14,7 +14,8 @@ const OPTIONS: PlatformDownloadOption[] = [
   { label: "AppImage (x64)", subtitle: "Universal · Ubuntu, Fedora, Arch, Mint", downloadKey: "linuxAppImage", primary: true },
   { label: "Debian / Ubuntu (.deb)", subtitle: "apt / dpkg native package", downloadKey: "linuxDeb" },
   { label: "Fedora / openSUSE (.rpm)", subtitle: "dnf / zypper native package", downloadKey: "linuxRpm" },
-  { label: "Snap Store", subtitle: "snapcraft.io/cinerename", href: "https://snapcraft.io/cinerename" },
+  { label: "Portable POSIX (.tar.xz)", subtitle: "Headless servers · No install required", downloadKey: "posixPortable" },
+  { label: "Snap Store", subtitle: "snapcraft.io/cinerename", href: "https://snapcraft.io/cinerename", format: "snap" },
 ];
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

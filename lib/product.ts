@@ -64,7 +64,7 @@ export const PRODUCT_OFFERS = [
     name: "Free",
     price: "0",
     priceCurrency: "EUR",
-    description: "Free trial",
+    description: "Free tier (20 renames on day 1, then 2/day)",
   },
   {
     id: "monthly",

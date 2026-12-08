@@ -75,7 +75,7 @@ The site is available in 8 languages: English (default), French (/fr), Spanish (
 - Platforms: Windows 10/11, macOS, Linux, NAS/Docker (headless CLI, WebUI/TUI)
 - Built with Rust and Tauri (desktop), Svelte 5 (interface)
 - Features: drag and drop (files, folders, ZIP/RAR/7z), before/after preview, Plex/Jellyfin/Emby/Kodi presets, anime absolute numbering, subtitle search with preview, multi-quality duplicate detection, automatic pipeline mode, watch folders, CLI and scheduler, history with one-click undo
-- Pricing: free tier (2 renames and 2 subtitle searches per day); Pro €1/month, €5/year or €30 lifetime (taxes included); Pro license covers up to 20 concurrent devices
+- Pricing: free tier (20 renames on day 1, then 2/day, plus 2 subtitle searches/day); Pro €1/month, €5/year or €30 lifetime (taxes included); Pro license covers up to 20 concurrent devices
 - Contact: cinerename@gmail.com · X: https://x.com/CineRename · GitHub: https://github.com/CineRename · Product Hunt: https://www.producthunt.com/products/cinerename
 
 ## Optional

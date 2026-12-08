@@ -1,14 +1,26 @@
 "use client";
 import React from "react";
-import { ArrowRight, Check, X, AlertTriangle, Sparkles } from "lucide-react";
+import { ArrowRight, Check, Download, X, AlertTriangle, Sparkles } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
+import { trackEvent } from "@/lib/tracking";
+
+const CTA_STRIP_SUBTITLE = {
+  en: "20 free renames on day 1, then 2/day · macOS, Windows & Linux · No account required",
+  fr: "20 renommages offerts le jour 1, puis 2/jour · macOS, Windows et Linux · Sans compte",
+  es: "20 renombrados gratis el día 1, luego 2/día · macOS, Windows y Linux · Sin cuenta",
+  zh: "首日免费重命名 20 次，之后每日 2 次 · 支持 macOS、Windows 和 Linux · 无需注册",
+  de: "20 kostenlose Umbenennungen am 1. Tag, danach 2/Tag · macOS, Windows & Linux · Kein Konto nötig",
+  pt: "20 renomeações grátis no 1º dia, depois 2/dia · macOS, Windows e Linux · Sem conta",
+  it: "20 rinomine gratis il giorno 1, poi 2/giorno · macOS, Windows e Linux · Nessun account richiesto",
+  ja: "初日20件無料、その後毎日2件無料 · macOS・Windows・Linux対応 · アカウント不要",
+};
 
 const ComparisonFilebot = ({ asHeading = "h2", showFaq = true }) => {
   const HeadingTag = asHeading;
   const t = useTranslations();
   const currentLocale = useLocale();
-  const prefix = currentLocale === 'en' ? '' : `/${currentLocale}`;
+  const stripSubtitle = CTA_STRIP_SUBTITLE[currentLocale] || CTA_STRIP_SUBTITLE.en;
 
   const summaryCards = t.raw("comparisonFilebot.summary.cards");
   const chooseCards = t.raw("comparisonFilebot.choose.cards");
@@ -75,6 +87,25 @@ const ComparisonFilebot = ({ asHeading = "h2", showFaq = true }) => {
           <p className="text-lg text-gray-400 max-w-2xl mx-auto">
             {t("comparisonFilebot.subtitle")}
           </p>
+          {asHeading === "h1" && (
+            <div className="mt-6 flex flex-col items-center gap-2">
+              <Link
+                href="/download"
+                onClick={() =>
+                  trackEvent("comparison_cta_clicked", {
+                    competitor: "filebot",
+                    position: "hero",
+                  })
+                }
+                className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-primary-500 to-primary-600 text-primary-foreground font-semibold rounded-xl hover:from-primary-600 hover:to-primary-700 transition-all duration-200 shadow-md text-sm"
+              >
+                <Download className="h-4 w-4" aria-hidden="true" />
+                <span>{t("comparisonFilebot.ctaButton")}</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <span className="text-xs text-gray-400">{stripSubtitle}</span>
+            </div>
+          )}
         </div>
 
         <div className="grid gap-4 md:grid-cols-3 mb-10">
@@ -131,6 +162,32 @@ const ComparisonFilebot = ({ asHeading = "h2", showFaq = true }) => {
           </div>
         </div>
 
+        {/* Compact Inline CTA Strip */}
+        <div className="mt-8 rounded-2xl border border-primary-500/30 bg-gradient-to-r from-primary-950/35 via-surface-elevated to-amber-950/20 px-6 py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div className="text-left">
+            <p className="text-base font-semibold text-foreground">
+              {t("comparisonFilebot.ctaButton")}
+            </p>
+            <p className="text-xs sm:text-sm text-gray-300 mt-1">
+              {stripSubtitle}
+            </p>
+          </div>
+          <Link
+            href="/download"
+            onClick={() =>
+              trackEvent("comparison_cta_clicked", {
+                competitor: "filebot",
+                position: "after_table",
+              })
+            }
+            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-gradient-to-r from-primary-500 to-primary-600 text-primary-foreground font-semibold rounded-xl hover:from-primary-600 hover:to-primary-700 transition-all duration-200 shadow-md text-sm whitespace-nowrap shrink-0"
+          >
+            <Download className="h-4 w-4" aria-hidden="true" />
+            <span>{t("comparisonFilebot.ctaButton")}</span>
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>
+
         <div className="grid gap-6 lg:grid-cols-2 mt-12">
           {chooseCards.map((card, idx) => (
             <div
@@ -184,6 +241,12 @@ const ComparisonFilebot = ({ asHeading = "h2", showFaq = true }) => {
         <div className="text-center mt-12">
           <Link
             href="/download"
+            onClick={() =>
+              trackEvent("comparison_cta_clicked", {
+                competitor: "filebot",
+                position: "bottom",
+              })
+            }
             className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-500 to-primary-600 text-primary-foreground font-semibold rounded-xl hover:from-primary-600 hover:to-primary-700 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
           >
             <span>{t("comparisonFilebot.ctaButton")}</span>

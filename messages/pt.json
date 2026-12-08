@@ -64,6 +64,8 @@
     "comingSoon": "Em breve",
     "macDetected": "Detectado para o seu Mac",
     "macFirstLaunchTip": "Primeira vez no Mac? Veja o guia de permissões",
+    "recommendedBadge": "Recomendado",
+    "linuxQuickTip": "O AppImage funciona em qualquer distro (chmod +x) — ou instale via Snap abaixo. Inclui 20 renomeações grátis no 1º dia, depois 2/dia.",
     "macModal": {
       "title": "Primeira abertura no macOS",
       "badge": "Guia de configuração no macOS",
@@ -93,7 +95,13 @@
       "emailSubject": "Baixar o CineRename no seu computador",
       "emailBody": "Olá! Aqui está o link para baixar o CineRename no seu computador:\n\nhttps://cinerename.app/download\n\nO CineRename renomeia automaticamente seus filmes, séries e animes e baixa legendas ausentes.",
       "emailButton": "Enviar lembrete para mim",
-      "orVisit": "Ou abra esta página no seu computador:"
+      "orVisit": "Ou abra esta página no seu computador:",
+      "copyButton": "Copiar link de download",
+      "copiedButton": "Link copiado!",
+      "shareButton": "Compartilhar para o meu computador",
+      "tryOnlineTool": "Ou teste o verificador online de nomes Plex/Jellyfin",
+      "showDesktopDownloads": "Ver instaladores para desktop mesmo assim",
+      "hideDesktopDownloads": "Ocultar instaladores para desktop"
     },
     "advancedSection": {
       "title": "NAS, Docker e arquivos avançados",
@@ -435,7 +443,7 @@
   },
   "pricing": {
     "title": "Teste grátis e assine o Pro quando estiver pronto",
-    "subtitle": "O CineRename oferece um plano gratuito limitado. Você pode renomear até 2 arquivos por dia e fazer até 2 buscas de legendas por dia. Os recursos completos e ilimitados estão incluídos na licença Pro.",
+    "subtitle": "O CineRename oferece um plano gratuito com 20 renomeações grátis no 1º dia, depois 2 renomeações e 2 buscas de legendas por dia, além de pré-visualização ilimitada. Os recursos completos e ilimitados estão incluídos na licença Pro.",
     "plans": {
       "free": {
         "title": "Grátis",
@@ -443,7 +451,7 @@
         "period": "para sempre",
         "billing": "Sem pagamento necessário",
         "features": [
-          "Renomeação (2 arquivos/dia)",
+          "Renomeação (20 no 1º dia, depois 2/dia)",
           "Buscas de legendas (2/dia)",
           "Pré-visualização antes/depois"
         ],
@@ -886,7 +894,7 @@
         },
         "pricing": {
           "label": "Preços",
-          "cineRename": "Teste gratuito generoso e licença Pro acessível com plano vitalício econômico.",
+          "cineRename": "Plano gratuito (20 no 1º dia, depois 2/dia) e licença Pro acessível com plano vitalício econômico.",
           "filebot": "Assinatura cara ou licença vitalícia onerosa para um aplicativo antigo com pouquíssimas melhorias de interface."
         }
       }
@@ -2328,7 +2336,7 @@
         },
         {
           "q": "Há limite de arquivos no teste gratuito?",
-          "a": "A versão gratuita permite testar minuciosamente o estúdio, a pré-visualização e a renomeação em lote para comprovar sua velocidade na prática."
+          "a": "A versão gratuita inclui pré-visualização ilimitada e 20 renomeações grátis no 1º dia, depois 2/dia, para você testar o estúdio e a renomeação em lote e comprovar sua velocidade na prática."
         }
       ]
     },
@@ -2542,7 +2550,7 @@
       },
       {
         "label": "Preços",
-        "value": "Plano gratuito (2 renomeações e 2 buscas de legendas por dia). Pro: €1/mês, €5/ano ou €30 vitalício. Garantia de reembolso de 14 dias"
+        "value": "Plano gratuito (20 renomeações no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia). Pro: €1/mês, €5/ano ou €30 vitalício. Garantia de reembolso de 14 dias"
       },
       {
         "label": "Idiomas do aplicativo",
@@ -2773,7 +2781,7 @@
       "items": [
         {
           "q": "Qual é a melhor alternativa gratuita ao FileBot?",
-          "a": "O CineRename oferece um plano gratuito generoso (2 renomeações completas e 2 buscas de legendas por dia) sem limite de tempo e sem exigir cartão de crédito. É a ferramenta mais moderna, confiável e completa para testar renomeação em lote na sua biblioteca de mídia."
+          "a": "O CineRename oferece um plano gratuito generoso (20 renomeações grátis no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia) sem limite de tempo e sem exigir cartão de crédito. É a ferramenta mais moderna, confiável e completa para testar renomeação em lote na sua biblioteca de mídia."
         },
         {
           "q": "Por que os usuários estão deixando o FileBot em 2026?",
@@ -5043,5 +5051,12 @@
     "thumbnailAlt": "Demonstração em vídeo do aplicativo desktop CineRename mostrando renomeação de filmes, séries e animes",
     "watchBadge": "Clique para assistir à demo (YouTube)",
     "youtubeLink": "Assistir no YouTube"
+  },
+  "guideCta": {
+    "badge": "App Desktop Gratuito",
+    "title": "Aplique essas regras automaticamente em 1 clique",
+    "subtitle": "Arraste sua pasta, pré-visualize cada alteração e ganhe 20 renomeações grátis no 1º dia (depois 2/dia) — sem precisar de conta.",
+    "button": "Baixar CineRename Grátis",
+    "secondary": "Testar ferramenta online"
   }
 }

@@ -36,7 +36,7 @@ Yes. See the [CLI](/cli) page. Available on all three OS, perfect for automating
 
 | Feature | Free | Pro |
 | --- | --- | --- |
-| Studio (renaming) | ✅ 2 files / day | ✅ unlimited |
+| Studio (renaming) | ✅ 20 on day 1, then 2 / day | ✅ unlimited |
 | Before / After preview | ✅ | ✅ |
 | Basic metadata matching | ✅ | ✅ |
 | OpenSubtitles subtitle searches | ✅ 2 searches / day | ✅ unlimited |
@@ -49,7 +49,7 @@ See the [Pricing](/pro) page for details on the Pro license.
 
 ## Can I continue using CineRename for free?
 
-Yes. The free version has **no time limit** and includes unlimited preview, **2 file renames per day** and **2 manual subtitle searches per day**. Unlimited execution and the automation pipeline require Pro.
+Yes. The free version has **no time limit** and includes unlimited preview, **20 free renames on day 1, then 2/day**, and **2 manual subtitle searches per day**. Unlimited execution and the automation pipeline require Pro.
 
 ## How does duplicate hunting work?
 

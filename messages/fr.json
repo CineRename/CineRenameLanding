@@ -64,6 +64,8 @@
     "comingSoon": "Bientôt",
     "macDetected": "Détecté pour votre Mac",
     "macFirstLaunchTip": "Premier lancement sur Mac ? Consultez le guide d'autorisation",
+    "recommendedBadge": "Recommandé",
+    "linuxQuickTip": "L'AppImage fonctionne sur toutes les distributions (chmod +x) — ou installez via Snap ci-dessous. Inclut 20 renommages gratuits le 1er jour, puis 2/jour.",
     "macModal": {
       "title": "Premier lancement sur macOS",
       "badge": "Guide d'installation macOS",
@@ -93,7 +95,13 @@
       "emailSubject": "Télécharger CineRename sur ton ordinateur",
       "emailBody": "Salut ! Voici le lien pour télécharger CineRename sur ton ordinateur :\n\nhttps://cinerename.app/fr/download\n\nCineRename renomme automatiquement tes films, séries et animes et télécharge les sous-titres manquants.",
       "emailButton": "M'envoyer un rappel",
-      "orVisit": "Ou visitez cette page depuis votre ordinateur :"
+      "orVisit": "Ou visitez cette page depuis votre ordinateur :",
+      "copyButton": "Copier le lien de téléchargement",
+      "copiedButton": "Lien copié !",
+      "shareButton": "Partager vers mon ordinateur",
+      "tryOnlineTool": "Ou essayez le testeur de nommage Plex/Jellyfin en ligne",
+      "showDesktopDownloads": "Afficher quand même les installateurs bureau",
+      "hideDesktopDownloads": "Masquer les installateurs bureau"
     },
     "advancedSection": {
       "title": "NAS, Docker et fichiers avancés",
@@ -435,7 +443,7 @@
   },
   "pricing": {
     "title": "Essayez gratuitement, passez Pro quand vous êtes prêt",
-    "subtitle": "CineRename propose une version gratuite limitée. Vous pouvez renommer jusqu'à 2 fichiers par jour et lancer jusqu'à 2 recherches de sous-titres par jour. Les fonctions complètes et illimitées sont dans la licence Pro.",
+    "subtitle": "CineRename propose une version gratuite avec 20 renommages offerts le 1er jour, puis 2 renommages et 2 recherches de sous-titres par jour, ainsi que l'aperçu illimité. Les fonctions complètes et illimitées sont dans la licence Pro.",
     "plans": {
       "free": {
         "title": "Gratuit",
@@ -443,7 +451,7 @@
         "period": "pour toujours",
         "billing": "Aucun paiement requis",
         "features": [
-          "Renommage (2 fichiers/jour)",
+          "Renommage (20 le 1er jour, puis 2/jour)",
           "Recherches sous-titres (2/jour)",
           "Aperçu avant/après"
         ],
@@ -886,7 +894,7 @@
         },
         "pricing": {
           "label": "Tarification",
-          "cineRename": "Essai gratuit complet, puis licence abordable avec option à vie pour une application moderne en plein essor.",
+          "cineRename": "Version gratuite (20 le 1er jour, puis 2/jour), puis licence Pro abordable avec option à vie.",
           "filebot": "Tarif élevé (abonnement ou licence coûteuse) pour un logiciel vieillissant qui n'évolue que très peu graphiquement."
         }
       }
@@ -2328,7 +2336,7 @@
         },
         {
           "q": "Y a-t-il une limite de fichiers dans la version gratuite ?",
-          "a": "La version gratuite vous permet de tester pleinement le flux, l'aperçu et le renommage pour constater la fluidité de l'outil avant d'acquérir une licence."
+          "a": "La version gratuite inclut un aperçu illimité ainsi que 20 renommages gratuits le 1er jour, puis 2/jour, pour tester pleinement le studio et constater la fluidité de l'outil avant d'acquérir une licence."
         }
       ]
     },
@@ -2542,7 +2550,7 @@
       },
       {
         "label": "Tarifs",
-        "value": "Version gratuite (2 renommages et 2 recherches de sous-titres par jour). Pro : 1 €/mois, 5 €/an ou 30 € à vie. Garantie satisfait ou remboursé 14 jours"
+        "value": "Version gratuite (20 renommages le 1er jour, puis 2/jour, plus 2 recherches de sous-titres/jour). Pro : 1 €/mois, 5 €/an ou 30 € à vie. Garantie satisfait ou remboursé 14 jours"
       },
       {
         "label": "Langues de l'application",
@@ -2773,7 +2781,7 @@
       "items": [
         {
           "q": "Quelle est la meilleure alternative gratuite à FileBot ?",
-          "a": "CineRename propose un essai gratuit complet (2 renommages et 2 recherches de sous-titres par jour) sans limitation de durée ni carte bancaire. C'est l'alternative la plus moderne, fiable et complète pour tester le renommage automatique sur votre collection."
+          "a": "CineRename propose une version gratuite généreuse (20 renommages gratuits le 1er jour, puis 2/jour, plus 2 recherches de sous-titres/jour) sans limitation de durée ni carte bancaire. C'est l'alternative la plus moderne, fiable et complète pour tester le renommage automatique sur votre collection."
         },
         {
           "q": "Pourquoi tant d'utilisateurs cherchent à remplacer FileBot en 2026 ?",
@@ -5043,5 +5051,12 @@
     "thumbnailAlt": "Démonstration vidéo de CineRename renommant des films, séries et animes pour Plex et Jellyfin",
     "watchBadge": "Cliquer pour lancer la démo (YouTube)",
     "youtubeLink": "Voir sur YouTube"
+  },
+  "guideCta": {
+    "badge": "App Bureau Gratuite",
+    "title": "Appliquez ces règles automatiquement en 1 clic",
+    "subtitle": "Déposez votre dossier, prévisualisez chaque renommage et profitez de 20 renommages gratuits le 1er jour (puis 2/jour) — sans compte.",
+    "button": "Télécharger CineRename gratuitement",
+    "secondary": "Essayer le testeur en ligne"
   }
 }

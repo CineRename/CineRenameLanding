@@ -15,20 +15,31 @@ import {
   Copy,
   X,
   Sparkles,
-  HelpCircle
+  HelpCircle,
+  Share2,
+  ChevronDown,
+  ArrowRight,
+  Wrench
 } from "lucide-react";
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
-import { trackDownload } from '@/lib/tracking';
+import { trackDownload, trackEvent } from '@/lib/tracking';
 import { useAttribution } from '@/hooks/useAttribution';
 import { getSiteUrl } from '@/lib/site';
 
 function detectOS() {
   if (typeof window === 'undefined') return "mac";
-  const ua = navigator.userAgent || navigator.vendor || window.opera;
+  const ua = navigator.userAgent || navigator.vendor || window.opera || "";
+  const maxTouchPoints = navigator.maxTouchPoints || 0;
   if (/android/i.test(ua)) return "mobile";
   if (/iPhone|iPad|iPod/i.test(ua)) return "mobile";
   if (/windows phone/i.test(ua)) return "mobile";
+  if (
+    maxTouchPoints > 1 &&
+    (navigator.platform === "MacIntel" || /macintosh/i.test(ua))
+  ) {
+    return "mobile";
+  }
   if (/win/i.test(ua)) return "windows";
   if (/macintosh|mac os x/i.test(ua)) return "mac";
   if (/linux/i.test(ua)) return "linux";
@@ -136,11 +147,17 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
   const [showMacModal, setShowMacModal] = useState(false);
   const [copiedTerminal, setCopiedTerminal] = useState(false);
   const [copiedCliId, setCopiedCliId] = useState(null);
+  const [copiedMobileLink, setCopiedMobileLink] = useState(false);
+  const [canNativeShare, setCanNativeShare] = useState(false);
+  const [showDesktopOnMobile, setShowDesktopOnMobile] = useState(false);
   const [releaseInfo, setReleaseInfo] = useState(() => normalizedInitialReleaseInfo);
   const [releaseInfoLoaded, setReleaseInfoLoaded] = useState(() => Boolean(normalizedInitialReleaseInfo));
 
   useEffect(() => {
     setOs(detectOS());
+    setCanNativeShare(
+      typeof navigator !== "undefined" && typeof navigator.share === "function"
+    );
     detectMacArch().then((arch) => {
       if (arch) setMacArch(arch);
     });
@@ -202,7 +219,7 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
             event.preventDefault();
             return;
           }
-          handleDownloadClick(platformKey, link, opt.downloadKey || opt.label);
+          handleDownloadClick(platformKey, link, opt.format || opt.downloadKey || opt.label);
         }}
         className={`group flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl font-semibold transition-all duration-200 ${
           enabled
@@ -260,7 +277,7 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
       { label: "Debian / Ubuntu (.deb)", downloadKey: "linuxDeb", primary: false, icon: <Package className="w-4 h-4 text-gray-400 group-hover:text-primary-300 transition-colors" /> },
       { label: "Fedora / openSUSE (.rpm)", downloadKey: "linuxRpm", primary: false, icon: <Package className="w-4 h-4 text-gray-400 group-hover:text-primary-300 transition-colors" /> },
       { label: "Portable POSIX (.tar.xz)", downloadKey: "posixPortable", primary: false, icon: <FileArchive className="w-4 h-4 text-gray-400 group-hover:text-primary-300 transition-colors" /> },
-      { label: "Snap Store", link: `https://snapcraft.io/cinerename`, enabledLink: true, primary: false, icon: <Store className="w-4 h-4 text-gray-400 group-hover:text-primary-300 transition-colors" /> },
+      { label: "Snap Store", link: `https://snapcraft.io/cinerename`, format: "snap", enabledLink: true, primary: false, icon: <Store className="w-4 h-4 text-gray-400 group-hover:text-primary-300 transition-colors" /> },
     ]
   };
 
@@ -317,163 +334,256 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
         </p>
 
         {os === "mobile" && (
-          <div className="max-w-md mx-auto mb-12 bg-surface-elevated rounded-2xl shadow-lg border border-primary-500/30 p-6 text-center">
-            <Mail className="h-8 w-8 text-primary-400 mx-auto mb-3" aria-hidden="true" />
-            <p className="text-gray-200 font-medium mb-2">
-              {t('mobile.desktopOnly')}
-            </p>
-            <p className="text-gray-400 text-sm mb-4">
-              {t('mobile.sendReminder')}
-            </p>
-            <a
-              href={`mailto:?subject=${encodeURIComponent(t('mobile.emailSubject'))}&body=${encodeURIComponent(t('mobile.emailBody'))}`}
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-primary-500 to-primary-600 text-primary-foreground font-semibold rounded-xl hover:from-primary-600 hover:to-primary-700 transition-all duration-200 shadow-lg text-sm"
+          <div className="max-w-md mx-auto mb-8">
+            <div className="bg-surface-elevated rounded-2xl shadow-lg border border-primary-500/30 p-6 text-center">
+              <DownloadIcon className="h-8 w-8 text-primary-400 mx-auto mb-3" aria-hidden="true" />
+              <p className="text-gray-200 font-medium mb-2">
+                {t('mobile.desktopOnly')}
+              </p>
+              <p className="text-gray-400 text-sm mb-5">
+                {t('mobile.sendReminder')}
+              </p>
+
+              <div className="space-y-3">
+                <button
+                  type="button"
+                  onClick={async () => {
+                    trackEvent("mobile_handoff_clicked", { method: "copy" });
+                    try {
+                      await navigator.clipboard?.writeText("https://cinerename.app/download");
+                      setCopiedMobileLink(true);
+                      setTimeout(() => setCopiedMobileLink(false), 2500);
+                    } catch {}
+                  }}
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-primary-500 to-primary-600 text-primary-foreground font-semibold rounded-xl hover:from-primary-600 hover:to-primary-700 transition-all duration-200 shadow-lg text-sm cursor-pointer"
+                >
+                  {copiedMobileLink ? (
+                    <>
+                      <Check className="h-4 w-4" aria-hidden="true" />
+                      <span>{t('mobile.copiedButton')}</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-4 w-4" aria-hidden="true" />
+                      <span>{t('mobile.copyButton')}</span>
+                    </>
+                  )}
+                </button>
+
+                {canNativeShare && (
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      trackEvent("mobile_handoff_clicked", { method: "share" });
+                      try {
+                        await navigator.share({
+                          title: "CineRename",
+                          url: "https://cinerename.app/download",
+                        });
+                      } catch {}
+                    }}
+                    className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-surface border border-border text-foreground hover:border-primary-500/60 hover:text-primary-300 font-semibold rounded-xl transition-all duration-200 text-sm cursor-pointer"
+                  >
+                    <Share2 className="h-4 w-4" aria-hidden="true" />
+                    <span>{t('mobile.shareButton')}</span>
+                  </button>
+                )}
+
+                <a
+                  href={`mailto:?subject=${encodeURIComponent(t('mobile.emailSubject'))}&body=${encodeURIComponent(t('mobile.emailBody'))}`}
+                  onClick={() => trackEvent("mobile_handoff_clicked", { method: "email" })}
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-surface border border-border text-gray-300 hover:border-primary-500/60 hover:text-foreground font-medium rounded-xl transition-all duration-200 text-sm"
+                >
+                  <Mail className="h-4 w-4" aria-hidden="true" />
+                  <span>{t('mobile.emailButton')}</span>
+                </a>
+              </div>
+
+              <div className="mt-5 pt-4 border-t border-border/60">
+                <Link
+                  href="/tools/plex-naming-generator"
+                  onClick={() => trackEvent("mobile_handoff_clicked", { method: "online_tool" })}
+                  className="inline-flex items-center justify-center gap-1.5 text-xs font-medium text-primary-400 hover:text-primary-300 transition-colors"
+                >
+                  <Wrench className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  <span className="underline underline-offset-4">{t('mobile.tryOnlineTool')}</span>
+                  <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              aria-expanded={showDesktopOnMobile}
+              onClick={() => setShowDesktopOnMobile((prev) => !prev)}
+              className="mt-4 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl border border-border bg-surface text-xs font-medium text-gray-400 hover:text-foreground hover:border-primary-500/50 transition-colors cursor-pointer"
             >
-              <Mail className="h-4 w-4" />
-              <span>{t('mobile.emailButton')}</span>
-            </a>
+              <span>
+                {showDesktopOnMobile
+                  ? t('mobile.hideDesktopDownloads')
+                  : t('mobile.showDesktopDownloads')}
+              </span>
+              <ChevronDown
+                className={`h-4 w-4 transition-transform duration-200 ${
+                  showDesktopOnMobile ? "rotate-180" : ""
+                }`}
+                aria-hidden="true"
+              />
+            </button>
           </div>
         )}
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto text-left">
-          {Object.entries(platformOptions).map(([platformKey, options]) => (
-            <div
-              key={platformKey}
-              className={`p-6 rounded-2xl border transition-all ${
-                os === platformKey
-                  ? 'border-primary-500 bg-primary-500/5 shadow-lg shadow-primary-500/10'
-                  : 'border-border bg-surface-elevated'
-              }`}
-            >
-              <h2 className="text-xl font-bold text-foreground mb-4 capitalize">
-                {platformKey === "mac" ? "macOS" : platformKey}
-                {os === platformKey && (
-                  <span className="ml-2 text-xs font-semibold px-2 py-0.5 bg-primary-500/20 text-primary-400 rounded-full">
-                    {t('chooseOS').split(' ')[0]} {/* Simple "Your" or indicator */}
-                  </span>
-                )}
+        {(os !== "mobile" || showDesktopOnMobile) && (
+          <>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto text-left">
+              {Object.entries(platformOptions).map(([platformKey, options]) => (
+                <div
+                  key={platformKey}
+                  className={`p-6 rounded-2xl border transition-all ${
+                    os === platformKey
+                      ? 'border-primary-500 bg-primary-500/5 shadow-lg shadow-primary-500/10'
+                      : 'border-border bg-surface-elevated'
+                  }`}
+                >
+                  <h2 className="text-xl font-bold text-foreground mb-4 capitalize flex items-center flex-wrap gap-2">
+                    <span>{platformKey === "mac" ? "macOS" : platformKey}</span>
+                    {os === platformKey && (
+                      <span className="normal-case text-xs font-semibold px-2 py-0.5 bg-primary-500/20 text-primary-400 rounded-full">
+                        {t('recommendedBadge')}
+                      </span>
+                    )}
+                  </h2>
+
+                  <div className="space-y-3">
+                    {options.map((opt, idx) => (
+                      renderDownloadOption(platformKey, opt, idx)
+                    ))}
+                  </div>
+
+                  {platformKey === "mac" && (
+                    <button
+                      type="button"
+                      onClick={() => setShowMacModal(true)}
+                      className="mt-4 pt-3 border-t border-border/40 text-xs flex items-center justify-center gap-1.5 text-primary-400 hover:text-primary-300 transition-colors w-full text-center group cursor-pointer"
+                    >
+                      <HelpCircle className="w-3.5 h-3.5 shrink-0 group-hover:scale-110 transition-transform" />
+                      <span className="group-hover:underline">{t('macFirstLaunchTip')}</span>
+                    </button>
+                  )}
+
+                  {platformKey === "linux" && (
+                    <p className="mt-4 pt-3 border-t border-border/40 text-xs flex items-start gap-1.5 text-gray-400 leading-relaxed">
+                      <Terminal className="w-3.5 h-3.5 shrink-0 text-primary-400 mt-0.5" aria-hidden="true" />
+                      <span>{t('linuxQuickTip')}</span>
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
+
+            <div className="max-w-5xl mx-auto mt-6 text-left border border-border bg-surface-elevated rounded-2xl p-6">
+              <h2 className="text-xl font-bold text-foreground mb-4">
+                {t('advancedSection.title')}
               </h2>
-              
-              <div className="space-y-3">
-                {options.map((opt, idx) => (
-                  renderDownloadOption(platformKey, opt, idx)
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                {advancedOptions.map((opt, idx) => renderDownloadOption("advanced", opt, idx))}
+              </div>
+            </div>
+
+            {/* Indexable Package Manager & Container Install Commands */}
+            <div className="max-w-5xl mx-auto mt-6 text-left border border-border bg-surface-elevated rounded-2xl p-6">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+                <h2 className="text-xl font-bold text-foreground">
+                  {t('cliInstall.title')}
+                </h2>
+                <Link
+                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                  href={"/guides/unraid-docker-media-renamer"}
+                  className="text-xs text-primary-400 hover:text-primary-300 underline underline-offset-4 transition-colors"
+                >
+                  {t('cliInstall.unraidGuideLink')}
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                {[
+                  {
+                    id: "homebrew",
+                    label: t('cliInstall.homebrewLabel'),
+                    cmd: "brew tap CineRename/cinerename && brew install --cask cinerename",
+                  },
+                  {
+                    id: "snap",
+                    label: t('cliInstall.snapLabel'),
+                    cmd: "sudo snap install cinerename && sudo snap connect cinerename:removable-media",
+                  },
+                  {
+                    id: "unraid",
+                    label: t('cliInstall.unraidLabel'),
+                    cmd: "https://github.com/CineRename/unraid-templates",
+                  },
+                ].map((entry) => (
+                  <div
+                    key={entry.id}
+                    className="flex flex-col justify-between rounded-xl border border-border bg-surface p-4"
+                  >
+                    <p className="text-xs font-semibold text-gray-300 mb-2">
+                      {entry.label}
+                    </p>
+                    <div className="flex items-center justify-between gap-2 rounded-lg bg-black/40 border border-border/60 px-3 py-2">
+                      <code className="text-xs font-mono text-primary-300 break-all">
+                        {entry.cmd}
+                      </code>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          navigator.clipboard?.writeText(entry.cmd);
+                          trackEvent("cli_command_copied", { platform: entry.id });
+                          setCopiedCliId(entry.id);
+                          setTimeout(() => setCopiedCliId(null), 2000);
+                        }}
+                        className="shrink-0 p-1.5 rounded-md text-gray-400 hover:text-foreground hover:bg-surface-elevated transition-colors cursor-pointer"
+                        aria-label={t('macModal.copyCmd')}
+                        title={t('macModal.copyCmd')}
+                      >
+                        {copiedCliId === entry.id ? (
+                          <Check className="w-3.5 h-3.5 text-secondary-400" />
+                        ) : (
+                          <Copy className="w-3.5 h-3.5" />
+                        )}
+                      </button>
+                    </div>
+                  </div>
                 ))}
               </div>
-
-              {platformKey === "mac" && (
-                <button
-                  type="button"
-                  onClick={() => setShowMacModal(true)}
-                  className="mt-4 pt-3 border-t border-border/40 text-xs flex items-center justify-center gap-1.5 text-primary-400 hover:text-primary-300 transition-colors w-full text-center group cursor-pointer"
-                >
-                  <HelpCircle className="w-3.5 h-3.5 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span className="group-hover:underline">{t('macFirstLaunchTip')}</span>
-                </button>
-              )}
-            </div>
-          ))}
-        </div>
-
-        <div className="max-w-5xl mx-auto mt-6 text-left border border-border bg-surface-elevated rounded-2xl p-6">
-          <h2 className="text-xl font-bold text-foreground mb-4">
-            {t('advancedSection.title')}
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {advancedOptions.map((opt, idx) => renderDownloadOption("advanced", opt, idx))}
-          </div>
-        </div>
-
-        {/* Indexable Package Manager & Container Install Commands */}
-        <div className="max-w-5xl mx-auto mt-6 text-left border border-border bg-surface-elevated rounded-2xl p-6">
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
-            <h2 className="text-xl font-bold text-foreground">
-              {t('cliInstall.title')}
-            </h2>
-            <Link
-              // eslint-disable-next-line @typescript-eslint/no-explicit-any
-              href={"/guides/unraid-docker-media-renamer"}
-              className="text-xs text-primary-400 hover:text-primary-300 underline underline-offset-4 transition-colors"
-            >
-              {t('cliInstall.unraidGuideLink')}
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {[
-              {
-                id: "homebrew",
-                label: t('cliInstall.homebrewLabel'),
-                cmd: "brew tap CineRename/cinerename && brew install --cask cinerename",
-              },
-              {
-                id: "snap",
-                label: t('cliInstall.snapLabel'),
-                cmd: "sudo snap install cinerename",
-              },
-              {
-                id: "unraid",
-                label: t('cliInstall.unraidLabel'),
-                cmd: "https://github.com/CineRename/unraid-templates",
-              },
-            ].map((entry) => (
-              <div
-                key={entry.id}
-                className="flex flex-col justify-between rounded-xl border border-border bg-surface p-4"
-              >
-                <p className="text-xs font-semibold text-gray-300 mb-2">
-                  {entry.label}
-                </p>
-                <div className="flex items-center justify-between gap-2 rounded-lg bg-black/40 border border-border/60 px-3 py-2">
-                  <code className="text-xs font-mono text-primary-300 break-all">
-                    {entry.cmd}
-                  </code>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      navigator.clipboard?.writeText(entry.cmd);
-                      setCopiedCliId(entry.id);
-                      setTimeout(() => setCopiedCliId(null), 2000);
-                    }}
-                    className="shrink-0 p-1.5 rounded-md text-gray-400 hover:text-foreground hover:bg-surface-elevated transition-colors cursor-pointer"
-                    aria-label={t('macModal.copyCmd')}
-                    title={t('macModal.copyCmd')}
+              <div className="mt-5 pt-4 border-t border-border/60 flex flex-wrap items-center gap-2 text-xs">
+                <span className="text-gray-400 mr-1">
+                  {locale === "fr"
+                    ? "Pages dédiées par OS :"
+                    : locale === "es"
+                      ? "Guías por plataforma:"
+                      : locale === "zh"
+                        ? "各平台专属下载页："
+                        : "Platform guides:"}
+                </span>
+                {[
+                  { href: "/download/macos", label: "macOS" },
+                  { href: "/download/windows", label: "Windows" },
+                  { href: "/download/linux", label: "Linux" },
+                  { href: "/download/docker", label: "Docker & NAS" },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                    href={item.href}
+                    className="px-3 py-1 rounded-lg border border-border bg-surface text-gray-300 hover:border-primary-500/60 hover:text-primary-300 transition-colors"
                   >
-                    {copiedCliId === entry.id ? (
-                      <Check className="w-3.5 h-3.5 text-secondary-400" />
-                    ) : (
-                      <Copy className="w-3.5 h-3.5" />
-                    )}
-                  </button>
-                </div>
+                    {item.label}
+                  </Link>
+                ))}
               </div>
-            ))}
-          </div>
-          <div className="mt-5 pt-4 border-t border-border/60 flex flex-wrap items-center gap-2 text-xs">
-            <span className="text-gray-400 mr-1">
-              {locale === "fr"
-                ? "Pages dédiées par OS :"
-                : locale === "es"
-                  ? "Guías por plataforma:"
-                  : locale === "zh"
-                    ? "各平台专属下载页："
-                    : "Platform guides:"}
-            </span>
-            {[
-              { href: "/download/macos", label: "macOS" },
-              { href: "/download/windows", label: "Windows" },
-              { href: "/download/linux", label: "Linux" },
-              { href: "/download/docker", label: "Docker & NAS" },
-            ].map((item) => (
-              <Link
-                key={item.href}
-                // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                href={item.href}
-                className="px-3 py-1 rounded-lg border border-border bg-surface text-gray-300 hover:border-primary-500/60 hover:text-primary-300 transition-colors"
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
-        </div>
+            </div>
+          </>
+        )}
 
         <p className="text-sm text-gray-500 mt-6">
           {t('githubNote')}

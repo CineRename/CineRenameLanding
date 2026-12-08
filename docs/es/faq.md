@@ -36,7 +36,7 @@ Sí. Consulta la página de la [CLI](/es/cli). Disponible en los tres sistemas o
 
 | Funcionalidad | Gratis | Pro |
 | --- | --- | --- |
-| Studio (renombrado) | ✅ 2 archivos / día | ✅ ilimitado |
+| Studio (renombrado) | ✅ 20 el 1.er día, luego 2 / día | ✅ ilimitado |
 | Vista previa Antes / Después | ✅ | ✅ |
 | Emparejamiento básico de metadatos | ✅ | ✅ |
 | Búsquedas de subtítulos OpenSubtitles | ✅ 2 búsquedas / día | ✅ ilimitado |
@@ -49,7 +49,7 @@ Visita la página de [Precios](/es/pro) para obtener detalles sobre la licencia 
 
 ## ¿Puedo seguir usando CineRename gratis?
 
-Sí. La versión gratuita **no tiene límite de tiempo** e incluye vista previa ilimitada, **2 archivos renombrados al día** y **2 búsquedas manuales de subtítulos al día**. La ejecución ilimitada y el pipeline automático requieren Pro.
+Sí. La versión gratuita **no tiene límite de tiempo** e incluye vista previa ilimitada, **20 renombrados gratis el 1.er día, luego 2/día**, y **2 búsquedas manuales de subtítulos al día**. La ejecución ilimitada y el pipeline automático requieren Pro.
 
 ## ¿Cómo funciona la búsqueda de duplicados?
 

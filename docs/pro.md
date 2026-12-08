@@ -4,7 +4,7 @@ description: "CineRename Pro license: unlimited daily file renames and subtitle 
 
 # Pro & Premium License
 
-CineRename is free to download and can be used **indefinitely without paying**, up to a limit of 2 files renamed per day in the Studio.
+CineRename is free to download and can be used **indefinitely without paying**, with **20 free renames on day 1, then 2/day** in the Studio.
 
 However, for advanced users, NAS server administrators, and those who wish to automate their entire pipeline, we offer a **Pro License**.
 
@@ -12,7 +12,7 @@ However, for advanced users, NAS server administrators, and those who wish to au
 
 | Feature | Free Version | Pro Version |
 | --- | :---: | :---: |
-| Studio (manual renaming) | ✅ 2 files / day | ✅ Unlimited |
+| Studio (manual renaming) | ✅ 20 on day 1, then 2 / day | ✅ Unlimited |
 | Before / After preview | ✅ | ✅ |
 | TheTVDB / TVmaze metadata | ✅ | ✅ |
 | Linear pairing (VOB/BDMV) | ✅ | ✅ |

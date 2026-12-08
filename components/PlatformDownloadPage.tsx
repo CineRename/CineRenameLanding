@@ -1,5 +1,11 @@
+import { getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import {
+  PlatformCommandList,
+  PlatformDownloadGrid,
+  type ResolvedPlatformDownloadOption,
+} from "@/components/PlatformDownloadClient";
 import { Link } from "@/i18n/routing";
 import latestRelease from "@/public/releases/latest.json";
 import {
@@ -18,6 +24,8 @@ export type PlatformDownloadOption = {
   subtitle: string;
   downloadKey?: string;
   href?: string;
+  format?: string;
+  badge?: string;
   primary?: boolean;
 };
 
@@ -53,7 +61,7 @@ const PLATFORM_LINKS: Array<{ slug: PlatformSlug; label: string }> = [
   { slug: "docker", label: "Docker & NAS" },
 ];
 
-export default function PlatformDownloadPage({
+export default async function PlatformDownloadPage({
   locale,
   slug,
   content,
@@ -66,8 +74,29 @@ export default function PlatformDownloadPage({
   options: PlatformDownloadOption[];
   schemas: Array<{ id: string; data: Record<string, unknown> }>;
 }) {
+  const tDownload = await getTranslations({ locale, namespace: "download" });
+  const recommendedBadge = tDownload("recommendedBadge");
+  const copyLabel = tDownload("macModal.copyCmd");
+  const copiedLabel = tDownload("macModal.copiedCmd");
+
   const downloads = (latestRelease.downloads ?? {}) as DownloadMap;
   const version = latestRelease.version ?? "0.5.16";
+  const resolvedOptions: ResolvedPlatformDownloadOption[] = options.map((opt) => {
+    const resolvedUrl = opt.downloadKey ? downloads[opt.downloadKey]?.url : opt.href;
+    const href = resolvedUrl || latestRelease.releaseUrl;
+    const format =
+      opt.format ||
+      opt.downloadKey ||
+      (href.includes("snapcraft.io") ? "snap" : opt.label);
+    return {
+      label: opt.label,
+      subtitle: opt.subtitle,
+      href,
+      format,
+      primary: opt.primary,
+      badge: opt.badge ?? (opt.primary ? recommendedBadge : undefined),
+    };
+  });
   const homeLabel =
     locale === "fr" ? "Accueil" : locale === "es" ? "Inicio" : locale === "zh" ? "首页" : "Home";
   const downloadLabel =
@@ -141,34 +170,7 @@ export default function PlatformDownloadPage({
               </span>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {options.map((opt) => {
-                const resolvedUrl = opt.downloadKey ? downloads[opt.downloadKey]?.url : opt.href;
-                const href = resolvedUrl || latestRelease.releaseUrl;
-                const isExternal = href.startsWith("http");
-                return (
-                  <a
-                    key={opt.label}
-                    href={href}
-                    target={isExternal ? "_blank" : undefined}
-                    rel={isExternal ? "noopener noreferrer" : undefined}
-                    className={`flex items-center justify-between gap-4 rounded-xl p-4 transition-all ${
-                      opt.primary
-                        ? "bg-gradient-to-r from-primary-500 to-primary-600 text-primary-foreground shadow-lg hover:from-primary-600 hover:to-primary-700"
-                        : "bg-surface border border-border text-foreground hover:border-primary-500/60"
-                    }`}
-                  >
-                    <div>
-                      <div className="font-semibold text-base">{opt.label}</div>
-                      <div className={`text-xs mt-0.5 ${opt.primary ? "text-primary-foreground/85" : "text-gray-400"}`}>
-                        {opt.subtitle}
-                      </div>
-                    </div>
-                    <Download className="w-5 h-5 shrink-0" aria-hidden="true" />
-                  </a>
-                );
-              })}
-            </div>
+            <PlatformDownloadGrid slug={slug} options={resolvedOptions} />
 
             <div className="mt-6 pt-5 border-t border-border/60 flex flex-wrap items-center justify-between gap-4 text-xs text-gray-400">
               <div className="flex items-center gap-2">
@@ -193,18 +195,12 @@ export default function PlatformDownloadPage({
             <p className="text-sm text-gray-300 mb-6 leading-relaxed">
               {content.quickInstallNote}
             </p>
-            <div className="space-y-4">
-              {content.commands.map((cmd) => (
-                <div key={cmd.label}>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">
-                    {cmd.label}
-                  </p>
-                  <pre className="rounded-xl bg-black/50 border border-border/70 p-4 overflow-x-auto text-xs sm:text-sm font-mono text-primary-300">
-                    <code>{cmd.code}</code>
-                  </pre>
-                </div>
-              ))}
-            </div>
+            <PlatformCommandList
+              slug={slug}
+              commands={content.commands}
+              copyLabel={copyLabel}
+              copiedLabel={copiedLabel}
+            />
           </section>
 
           {/* Platform Highlights */}

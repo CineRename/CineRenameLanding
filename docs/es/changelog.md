@@ -8,6 +8,17 @@ Esta página enumera las versiones de CineRename de la más reciente a la más a
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.17
+
+Publicado el 2026-12-08.
+
+### Cambios destacados
+
+- Ampliación del plan gratuito con 20 renombrados el primer día para probar CineRename con una temporada completa o una carpeta de películas desde el inicio (y 2 renombrados gratuitos al día después).
+- Eliminación del bloqueo total en lotes grandes con la versión gratuita: cuando la selección supera el cupo gratuito restante, Studio renombra automáticamente los primeros archivos disponibles, deja los restantes listos en la vista previa y muestra un resumen claro tras completar el lote.
+- Escaneo e inspección de duplicados gratuitos: ahora puedes analizar tu biblioteca, comparar calidades y revisar el espacio recuperable antes de pasar a Pro para eliminar los archivos duplicados.
+- Mensajes más claros en la cabecera de Studio para indicar cuántos archivos gratuitos se procesarán en lotes grandes y mejor telemetría de rendimiento durante las primeras importaciones y emparejamientos.
+
 ## CineRename v0.5.16
 
 Publicado el 2026-11-18.

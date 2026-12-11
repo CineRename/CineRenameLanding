@@ -1,0 +1,50 @@
+{
+  "fr": {
+    "processSteps": {
+      "title": "Voyez vos téléchargements en vrac devenir une bibliothèque propre",
+      "subtitle": "Renommez et organisez vos films, séries et animes pour Plex et Jellyfin en quelques secondes. Voici comment fonctionne CineRename."
+    }
+  },
+  "en": {
+    "processSteps": {
+      "title": "See messy downloads turn into a clean media library",
+      "subtitle": "Rename and organize your movies, TV shows, and anime for Plex and Jellyfin in seconds. Here's how CineRename works."
+    }
+  },
+  "de": {
+    "processSteps": {
+      "title": "Sieh zu, wie unordentliche Downloads zu einer sauberen Mediathek werden",
+      "subtitle": "Benenne und ordne Filme, Serien und Anime für Plex und Jellyfin in Sekunden. So arbeitet CineRename."
+    }
+  },
+  "es": {
+    "processSteps": {
+      "title": "Convierte tus descargas desordenadas en una biblioteca limpia",
+      "subtitle": "Renombra y organiza tus películas, series y anime para Plex y Jellyfin en segundos. Así funciona CineRename."
+    }
+  },
+  "it": {
+    "processSteps": {
+      "title": "Guarda i tuoi download disordinati trasformarsi in una libreria pulita",
+      "subtitle": "Rinomina e organizza film, serie TV e anime per Plex e Jellyfin in pochi secondi. Ecco come funziona CineRename."
+    }
+  },
+  "ja": {
+    "processSteps": {
+      "title": "雑多なダウンロードを整理された美しいライブラリへ",
+      "subtitle": "映画・ドラマ・アニメをPlexやJellyfin向けに数秒でリネーム・整理。CineRenameの仕組みをご紹介します。"
+    }
+  },
+  "pt": {
+    "processSteps": {
+      "title": "Veja seus downloads bagunçados virarem uma biblioteca limpa",
+      "subtitle": "Renomeie e organize filmes, séries e animes para Plex e Jellyfin em segundos. Veja como o CineRename funciona."
+    }
+  },
+  "zh": {
+    "processSteps": {
+      "title": "将杂乱的下载文件变为整洁有序的媒体库",
+      "subtitle": "数秒内为 Plex 和 Jellyfin 重命名并整理电影、电视剧与动漫。了解 CineRename 的工作流程。"
+    }
+  }
+}

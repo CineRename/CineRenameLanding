@@ -3,14 +3,13 @@ import { getTranslations } from 'next-intl/server';
 import dynamic from 'next/dynamic';
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import HomeDemo from "@/components/HomeDemo";
+import ProcessSteps from "@/components/ProcessSteps";
 import VideoDemo from "@/components/VideoDemo";
 import Footer from "@/components/Footer";
 import AtAGlance from "@/components/AtAGlance";
 import ScopedMessages from "@/components/ScopedMessages";
 
 const SocialProof = dynamic(() => import("@/components/SocialProof"));
-const ProcessSteps = dynamic(() => import("@/components/ProcessSteps"));
 const PerksGrid = dynamic(() => import("@/components/PerksGrid"));
 const ComparisonFilebot = dynamic(() => import("@/components/ComparisonFilebot"));
 const FAQ = dynamic(() => import("@/components/FAQ"));
@@ -98,7 +97,6 @@ export default async function Home({ params }: Props) {
         <ScopedMessages
           namespaces={[
             "hero",
-            "homeDemo",
             "videoDemo",
             "socialProof",
             "processSteps",
@@ -113,7 +111,6 @@ export default async function Home({ params }: Props) {
           ]}
         >
           <Hero />
-          <HomeDemo />
           <ProcessSteps />
           <VideoDemo className="bg-surface" />
           <SocialProof />

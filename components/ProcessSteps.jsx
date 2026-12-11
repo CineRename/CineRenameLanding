@@ -40,11 +40,11 @@ const ProcessSteps = () => {
       className="pt-10 sm:pt-14 pb-12 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-background to-surface"
     >
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-20">
-          <h2 className="mx-auto text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4">
+        <div className="text-center mb-16">
+          <h2 className="mx-auto max-w-5xl text-balance text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-4">
             {t("processSteps.title")}
           </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto text-balance">
             {t("processSteps.subtitle")}
           </p>
         </div>

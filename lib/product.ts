@@ -69,7 +69,7 @@ export const PRODUCT_OFFERS = [
   {
     id: "monthly",
     name: "Pro Monthly",
-    price: "1",
+    price: "2",
     priceCurrency: "EUR",
     description: "Pro monthly license",
   },
@@ -201,4 +201,3 @@ export function getSoftwareApplicationJsonLd({
     ],
   };
 }
-

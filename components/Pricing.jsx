@@ -91,7 +91,7 @@ const PricingContent = ({ asHeading = "h2" }) => {
       description: t("pricing.plans.annual.billing"),
       features: t.raw("pricing.plans.annual.features") || [],
       popular: false,
-      discountBadge: "-58 %",
+      discountBadge: "-79 %",
       checkoutUrl: CHECKOUT_URLS.annual,
     },
     {

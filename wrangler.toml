@@ -29,7 +29,7 @@ NEXT_PUBLIC_LEMONSQUEEZY_MONTHLY_URL = "https://store.cinerename.app/checkout/bu
 NEXT_PUBLIC_LEMONSQUEEZY_ANNUAL_URL = "https://store.cinerename.app/checkout/buy/1c0c102c-d4f2-4c83-a097-ecffd3c87add"
 NEXT_PUBLIC_LEMONSQUEEZY_LIFETIME_URL = "https://store.cinerename.app/checkout/buy/c8b7ccf1-197c-48ee-9a1a-646a2f843f41"
 NEXT_PUBLIC_POSTHOG_KEY = "phc_sTdZScXnNLGmHnKpFouDBLVWf2R67gsKMHRAzwmcU4Dy"
-NEXT_PUBLIC_POSTHOG_HOST = "https://eu.i.posthog.com"
+NEXT_PUBLIC_POSTHOG_HOST = "/cr-stats"
 
 [build]
 command = "npm ci && npm run cf:build"

@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/admin/', '/downloads/'],
+        disallow: ['/api/', '/admin/', '/downloads/', '/cr-stats/'],
       },
       {
         // A crawler matching a specific group ignores the `*` group, so the Disallow
@@ -28,7 +28,7 @@ export default function robots(): MetadataRoute.Robots {
           'Bingbot',
         ],
         allow: '/',
-        disallow: ['/api/', '/admin/', '/downloads/'],
+        disallow: ['/api/', '/admin/', '/downloads/', '/cr-stats/'],
       },
     ],
     sitemap: [

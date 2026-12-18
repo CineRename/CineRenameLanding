@@ -32,6 +32,7 @@ const nextConfig: NextConfig = {
   // streams metadata at the end of <body> in static HTML, which non-JS crawlers and link-preview
   // scrapers (Slack, Discord, LinkedIn...) may ignore.
   htmlLimitedBots: /.*/,
+  skipTrailingSlashRedirect: true,
   compress: true,
   poweredByHeader: false,
   reactStrictMode: true,
@@ -72,7 +73,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/((?!api).*)',
+        source: '/((?!api|cr-stats).*)',
         headers: [
           {
             key: 'Cache-Control',

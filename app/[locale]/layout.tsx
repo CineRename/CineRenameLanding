@@ -123,13 +123,11 @@ export default async function LocaleLayout({
   const siteUrl = getSiteUrl();
   const t = await getTranslations({ locale, namespace: 'seo' });
   const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY ?? "";
-  const posthogHost = process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "https://eu.i.posthog.com";
+  const posthogHost = process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "/cr-stats";
 
   return (
     <html lang={locale} className="scroll-smooth" suppressHydrationWarning>
       <head>
-        <link rel="dns-prefetch" href="https://eu.i.posthog.com" />
-        <link rel="preconnect" href="https://eu.i.posthog.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://store.cinerename.app" />
         <link rel="alternate" type="application/rss+xml" title="CineRename Releases" href="/feed.xml" />
       </head>

@@ -32,7 +32,8 @@ declare global {
   }
 }
 
-const DEFAULT_POSTHOG_HOST = "https://eu.i.posthog.com";
+const DEFAULT_POSTHOG_HOST = "/cr-stats";
+const POSTHOG_UI_HOST = "https://eu.posthog.com";
 
 let pendingPageviews: PendingPageview[] = [];
 let lastTrackedPageviewUrl: string | null = null;
@@ -89,16 +90,17 @@ export const loadPostHog = async (): Promise<PostHogClient | null> => {
       if (!config.initialized && !client.__loaded && client.init) {
         client.init(config.key as string, {
           api_host: config.host || DEFAULT_POSTHOG_HOST,
+          ui_host: POSTHOG_UI_HOST,
           person_profiles: "identified_only",
           capture_pageview: false,
-          capture_pageleave: false,
+          capture_pageleave: true,
           autocapture: false,
           rageclick: false,
           disable_session_recording: true,
           disable_surveys: true,
           disable_surveys_automatic_display: true,
           disable_product_tours: true,
-          capture_performance: false,
+          capture_performance: true,
           advanced_disable_flags: true,
           persistence: "localStorage",
         });

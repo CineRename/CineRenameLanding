@@ -127,7 +127,7 @@ const DEDICATED_CARDS = [
 
   // Media Server Landing Pages
   { slug: "plex-renamer", badge: "PLEX MEDIA SERVER", title: "Plex File Renamer", subtitle: "Official {edition-...}, {tvdb-...}, 4K HDR tags & 1-click Undo" },
-  { slug: "jellyfin-renamer", badge: "JELLYFIN MEDIA SERVER", title: "Jellyfin Media Renamer", subtitle: "[tvdbid-...], multi-version grouping, .default/.forced/.sdh & Docker Watch Folders" },
+  { slug: "jellyfin-renamer", badge: "JELLYFIN MEDIA SERVER", title: "Jellyfin Media Renamer", subtitle: "[tvdbid-...], multi-version grouping, .forced/.sdh & Docker Watch Folders" },
 
   // OS Download Pages
   { slug: "download-macos", badge: "MACOS · APPLE SILICON & INTEL", title: "CineRename for macOS", subtitle: "Native Rust arm64 & Intel · Homebrew Cask · Zero Java" },

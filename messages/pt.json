@@ -459,7 +459,7 @@
       },
       "monthly": {
         "title": "Mensal",
-        "price": "€1",
+        "price": "€2",
         "period": "/mês",
         "billing": "Cobrança mensal",
         "features": [
@@ -770,7 +770,7 @@
     },
     "vsZush": {
       "title": "CineRename vs Zush — Renomeador para Plex e Jellyfin",
-      "description": "Compare CineRename vs Zush: bancos de mídia dedicados, suporte Linux/Docker NAS, legendas, limpeza de duplicatas e €1/mês ou €30 vitalício."
+      "description": "Compare CineRename vs Zush: bancos de mídia dedicados, suporte Linux/Docker NAS, legendas, limpeza de duplicatas e €2/mês ou €30 vitalício."
     },
     "plexRenamer": {
       "title": "Renomeador para Plex — Organize filmes e séries",
@@ -2522,7 +2522,7 @@
   },
   "atAGlance": {
     "title": "CineRename em resumo",
-    "summary": "O CineRename é o renomeador de mídia moderno que renomeia e organiza automaticamente filmes, séries de TV, animes e legendas para bibliotecas Plex, Jellyfin, Emby e Kodi. Construído em Rust como uma alternativa rápida ao FileBot e tinyMediaManager, ele processa seus arquivos totalmente de forma local sem nenhum upload, pré-visualiza cada alteração antes de tocar no arquivo e mantém um histórico de desfazer em um clique. Roda em Windows, macOS, Linux, NAS e Docker. Plano gratuito incluído, com licenças Pro por €1 ao mês (1 EUR), €5 ao ano ou €30 pela licença vitalícia.",
+    "summary": "O CineRename é o renomeador de mídia moderno que renomeia e organiza automaticamente filmes, séries de TV, animes e legendas para bibliotecas Plex, Jellyfin, Emby e Kodi. Construído em Rust como uma alternativa rápida ao FileBot e tinyMediaManager, ele processa seus arquivos totalmente de forma local sem nenhum upload, pré-visualiza cada alteração antes de tocar no arquivo e mantém um histórico de desfazer em um clique. Roda em Windows, macOS, Linux, NAS e Docker. Plano gratuito incluído, com licenças Pro por €2 ao mês (2 EUR), €5 ao ano ou €30 pela licença vitalícia.",
     "facts": [
       {
         "label": "Categoria",
@@ -2550,7 +2550,7 @@
       },
       {
         "label": "Preços",
-        "value": "Plano gratuito (20 renomeações no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia). Pro: €1/mês, €5/ano ou €30 vitalício. Garantia de reembolso de 14 dias"
+        "value": "Plano gratuito (20 renomeações no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia). Pro: €2/mês, €5/ano ou €30 vitalício. Garantia de reembolso de 14 dias"
       },
       {
         "label": "Idiomas do aplicativo",
@@ -2589,7 +2589,7 @@
       {
         "key": "price",
         "label": "Preço e licenciamento",
-        "cinerename": "Teste gratuito completo, depois €1/mês, €5/ano ou €30 vitalício (até 20 dispositivos)",
+        "cinerename": "Teste gratuito completo, depois €2/mês, €5/ano ou €30 vitalício (até 20 dispositivos)",
         "filebot": "$8 USD/ano ou $80 USD vitalício ($79,99 na Windows/Mac Store)",
         "tinymediamanager": "Grátis (apenas TMDB) ou Pro €12/ano (somente assinatura, sem opção vitalícia)",
         "renameflow": "Grátis (15 arquivos/dia, 3 legendas/mês), Pro €2,99/mês, €9,99/ano ou €69 vitalício",
@@ -2689,7 +2689,7 @@
           "Pré-visualização visual direta com pôsteres e metadados antes de gravar no disco",
           "Pastas monitoradas em segundo plano e reversão instantânea em 1 clique",
           "Convenções de nomenclatura prontas para Plex, Jellyfin, Kodi e Emby",
-          "Teste gratuito completo, depois €1/mês, €5/ano ou apenas €30 vitalício (até 20 dispositivos)"
+          "Teste gratuito completo, depois €2/mês, €5/ano ou apenas €30 vitalício (até 20 dispositivos)"
         ]
       },
       "filebot": {
@@ -2807,7 +2807,7 @@
       "previewTitle": "Pré-visualização segura e desfazer instantâneo",
       "previewText": "Nunca corra o risco de bagunçar milhares de arquivos. Pré-visualize pôsteres e correspondências de metadados antes de tocar no disco, com reversão de transação em 1 clique.",
       "pricingTitle": "Preço justo e licença vitalícia",
-      "pricingText": "O FileBot cobra $80 USD vitalício e o RenameFlow pede €69. O CineRename oferece teste gratuito completo, €1/mês, €5/ano ou acesso vitalício por €30 para até 20 dispositivos.",
+      "pricingText": "O FileBot cobra $80 USD vitalício e o RenameFlow pede €69. O CineRename oferece teste gratuito completo, €2/mês, €5/ano ou acesso vitalício por €30 para até 20 dispositivos.",
       "tableIntro": "Comparação lado a lado das 5 melhores ferramentas para filmes, séries de TV e animes.",
       "topPick": "Melhor escolha 2026",
       "detailTitle": "Análise detalhada das 5 alternativas",
@@ -3489,7 +3489,7 @@
         },
         {
           "title": "Preço justo (€30 vs €69 vitalício)",
-          "description": "Teste o CineRename grátis e depois escolha €1/mês, €5/ano ou €30 vitalício para até 20 dispositivos — menos da metade dos €69 do RenameFlow."
+          "description": "Teste o CineRename grátis e depois escolha €2/mês, €5/ano ou €30 vitalício para até 20 dispositivos — menos da metade dos €69 do RenameFlow."
         }
       ]
     },
@@ -3538,7 +3538,7 @@
         },
         {
           "label": "Preços",
-          "cineRename": "Plano gratuito + €1/mês, €5/ano ou €30 vitalício (até 20 dispositivos).",
+          "cineRename": "Plano gratuito + €2/mês, €5/ano ou €30 vitalício (até 20 dispositivos).",
           "competitor": "Plano gratuito + licença vitalícia de €69.",
           "tone": "warning",
           "highlight": true
@@ -3553,7 +3553,7 @@
             "Funciona independentemente de qualquer navegador — sem exigir Chrome/Edge nem bloqueios de sandbox no Safari/Firefox no Mac.",
             "Automatize a organização da biblioteca em segundo plano com pastas monitoradas, agendador CLI, Unraid e Docker.",
             "Detector de vídeos duplicados integrado, sincronização de legendas OpenSubtitles e verificação de checksum contra bit-rot.",
-            "Preços mais flexíveis e acessíveis (€1/mês, €5/ano ou €30 vitalício para até 20 dispositivos contra €69)."
+            "Preços mais flexíveis e acessíveis (€2/mês, €5/ano ou €30 vitalício para até 20 dispositivos contra €69)."
           ]
         },
         {
@@ -3584,7 +3584,7 @@
         },
         {
           "q": "Como se compara o licenciamento do CineRename?",
-          "a": "Você pode testar o CineRename gratuitamente ou fazer upgrade para o Pro por €1/mês, €5/ano ou €30 vitalício cobrindo até 20 dispositivos."
+          "a": "Você pode testar o CineRename gratuitamente ou fazer upgrade para o Pro por €2/mês, €5/ano ou €30 vitalício cobrindo até 20 dispositivos."
         }
       ]
     },
@@ -3806,7 +3806,7 @@
   "comparisonGrandMediaStation": {
     "eyebrow": "Comparativo",
     "title": "CineRename vs Grand Media Station",
-    "subtitle": "O Grand Media Station é uma suíte de mídia para Windows e Linux que custa $7,99/mês ou $149,99 vitalício sem versão para macOS ou Docker. O CineRename entrega velocidade nativa em Rust no Windows, macOS, Linux, Unraid e Docker a partir de €1/mês ou €30 vitalício.",
+    "subtitle": "O Grand Media Station é uma suíte de mídia para Windows e Linux que custa $7,99/mês ou $149,99 vitalício sem versão para macOS ou Docker. O CineRename entrega velocidade nativa em Rust no Windows, macOS, Linux, Unraid e Docker a partir de €2/mês ou €30 vitalício.",
     "summary": {
       "cards": [
         {
@@ -3815,7 +3815,7 @@
         },
         {
           "title": "Vitalício 5x mais barato (€30 vs $149,99)",
-          "description": "O CineRename Pro custa €1/mês, €5/ano ou €30 vitalício para até 20 dispositivos com garantia de reembolso de 14 dias, contra $7,99/mês ou $149,99 vitalício sem reembolsos."
+          "description": "O CineRename Pro custa €2/mês, €5/ano ou €30 vitalício para até 20 dispositivos com garantia de reembolso de 14 dias, contra $7,99/mês ou $149,99 vitalício sem reembolsos."
         },
         {
           "title": "Animes dedicados e modelos programáveis",
@@ -3840,7 +3840,7 @@
         },
         {
           "label": "Preços e política de reembolso",
-          "cineRename": "Plano gratuito + Pro por €1/mês, €5/ano ou €30 vitalício (até 20 dispositivos) com garantia de reembolso de 14 dias.",
+          "cineRename": "Plano gratuito + Pro por €2/mês, €5/ano ou €30 vitalício (até 20 dispositivos) com garantia de reembolso de 14 dias.",
           "competitor": "Teste gratuito com cota limitada + $7,99/mês (3 dispositivos) ou $149,99 vitalício sem reembolso após a compra.",
           "tone": "bad",
           "highlight": true
@@ -3881,7 +3881,7 @@
           "title": "Por que escolher o CineRename:",
           "items": [
             "Você usa macOS (Apple Silicon ou Intel), Unraid, NAS Synology/QNAP ou contêineres Docker.",
-            "Você quer preços justos e acessíveis (€1/mês, €5/ano ou €30 vitalício para 20 dispositivos) garantidos por uma política de reembolso de 14 dias.",
+            "Você quer preços justos e acessíveis (€2/mês, €5/ano ou €30 vitalício para 20 dispositivos) garantidos por uma política de reembolso de 14 dias.",
             "Você organiza bibliotecas de anime que precisam de correspondência no AniList/Kitsu e suporte à ordem absoluta de episódios.",
             "Você prefere um renomeador rápido e focado em Rust nativo sem pagar $150 por ferramentas de transcodificação que já usa em outro lugar."
           ]
@@ -3909,7 +3909,7 @@
         },
         {
           "q": "Quanto o CineRename é mais barato que o Grand Media Station?",
-          "a": "O CineRename Pro custa €1/mês, €5/ano ou €30 vitalício para até 20 dispositivos com garantia de reembolso de 14 dias — contra $7,99/mês ou $149,99 vitalício sem reembolsos no Grand Media Station."
+          "a": "O CineRename Pro custa €2/mês, €5/ano ou €30 vitalício para até 20 dispositivos com garantia de reembolso de 14 dias — contra $7,99/mês ou $149,99 vitalício sem reembolsos no Grand Media Station."
         },
         {
           "q": "O CineRename inclui limpeza de duplicatas e segurança para desfazer?",
@@ -4313,14 +4313,14 @@
         },
         {
           "q": "O CineRename é uma boa alternativa ao FileBot no macOS?",
-          "a": "Sim. O CineRename não exige runtime Java, custa €1/mês, €5/ano ou €30 vitalício (com garantia de reembolso de 14 dias) e inclui visualizador de legendas, detecção de duplicatas e pastas monitoradas."
+          "a": "Sim. O CineRename não exige runtime Java, custa €2/mês, €5/ano ou €30 vitalício (com garantia de reembolso de 14 dias) e inclui visualizador de legendas, detecção de duplicatas e pastas monitoradas."
         }
       ],
       "otherPlatformsTitle": "Outras plataformas e guias",
       "relatedGuideHref": "/guides/batch-rename-movies-tv-shows-mac-windows-linux",
       "relatedGuideLabel": "Guia de renomeação em lote multiplataforma",
       "ctaTitle": "Organize toda a sua biblioteca de mídia no Mac em minutos",
-      "ctaBody": "Comece com o teste gratuito ou desbloqueie renomeação em lote ilimitada, pastas monitoradas e ferramentas de legendas a partir de €1/mês.",
+      "ctaBody": "Comece com o teste gratuito ou desbloqueie renomeação em lote ilimitada, pastas monitoradas e ferramentas de legendas a partir de €2/mês.",
       "ctaButton": "Ver preços e teste gratuito"
     },
     "windows": {
@@ -4394,7 +4394,7 @@
       "relatedGuideHref": "/guides/plex-jellyfin-naming-conventions",
       "relatedGuideLabel": "Guia de nomenclatura Plex e Jellyfin",
       "ctaTitle": "Organize sua biblioteca de vídeos no Windows sem esforço",
-      "ctaBody": "Teste o CineRename grátis hoje ou faça upgrade para o Pro por €1/mês, €5/ano ou €30 vitalício.",
+      "ctaBody": "Teste o CineRename grátis hoje ou faça upgrade para o Pro por €2/mês, €5/ano ou €30 vitalício.",
       "ctaButton": "Ver preços e teste gratuito"
     },
     "linux": {
@@ -4472,7 +4472,7 @@
       "relatedGuideHref": "/guides/unraid-docker-media-renamer",
       "relatedGuideLabel": "Guia de automação no Docker e Unraid",
       "ctaTitle": "Organização de mídia rápida e nativa no Linux",
-      "ctaBody": "Teste o CineRename grátis no seu desktop ou servidor Linux e desbloqueie o Pro por €1/mês ou €30 vitalício.",
+      "ctaBody": "Teste o CineRename grátis no seu desktop ou servidor Linux e desbloqueie o Pro por €2/mês ou €30 vitalício.",
       "ctaButton": "Ver preços e teste gratuito"
     },
     "docker": {
@@ -4546,14 +4546,14 @@
       "relatedGuideHref": "/guides/synology-qnap-nas-media-organization",
       "relatedGuideLabel": "Guia de organização em NAS Synology e QNAP",
       "ctaTitle": "Automatize sua biblioteca de mídia no homelab 24/7",
-      "ctaBody": "Comece grátis e desbloqueie pastas monitoradas ilimitadas e automação headless no NAS a partir de €1/mês ou €30 vitalício.",
+      "ctaBody": "Comece grátis e desbloqueie pastas monitoradas ilimitadas e automação headless no NAS a partir de €2/mês ou €30 vitalício.",
       "ctaButton": "Ver preços e teste gratuito"
     }
   },
   "comparisonZush": {
     "eyebrow": "Comparativo",
     "title": "CineRename vs Zush",
-    "subtitle": "O Zush é um renomeador de arquivos por IA de uso geral para Mac e Windows ($10/mês ou $36–$48) que depende de prompts de LLM para renomear documentos e arquivos. O CineRename foi feito sob medida em Rust nativo para bibliotecas de mídia Plex, Jellyfin, Kodi, Emby e Infuse no Windows, macOS, Linux, Unraid e Docker a partir de €1/mês ou €30 vitalício.",
+    "subtitle": "O Zush é um renomeador de arquivos por IA de uso geral para Mac e Windows ($10/mês ou $36–$48) que depende de prompts de LLM para renomear documentos e arquivos. O CineRename foi feito sob medida em Rust nativo para bibliotecas de mídia Plex, Jellyfin, Kodi, Emby e Infuse no Windows, macOS, Linux, Unraid e Docker a partir de €2/mês ou €30 vitalício.",
     "summary": {
       "cards": [
         {
@@ -4561,8 +4561,8 @@
           "description": "Em vez de gastar tokens de IA tentando adivinhar títulos de episódios, o CineRename associa temporadas, especiais, edições e ordem de animes exatamente pelo TheTVDB, TVmaze, AniList, Kitsu e Jikan."
         },
         {
-          "title": "Até 10x mais barato (€1/mês ou €30 vitalício)",
-          "description": "O Zush cobra $10/mês pelos planos de IA na nuvem (ou $36–$48 nas versões desktop). O CineRename começa com plano gratuito e Pro por €1/mês, €5/ano ou €30 vitalício para até 20 dispositivos."
+          "title": "Até 5x mais barato (€2/mês ou €30 vitalício)",
+          "description": "O Zush cobra $10/mês pelos planos de IA na nuvem (ou $36–$48 nas versões desktop). O CineRename começa com plano gratuito e Pro por €2/mês, €5/ano ou €30 vitalício para até 20 dispositivos."
         },
         {
           "title": "Linux, Docker e pastas monitoradas no NAS incluídos",
@@ -4594,7 +4594,7 @@
         },
         {
           "label": "Preços",
-          "cineRename": "Plano gratuito + €1/mês, €5/ano ou €30 vitalício (até 20 dispositivos) com reembolso em 14 dias.",
+          "cineRename": "Plano gratuito + €2/mês, €5/ano ou €30 vitalício (até 20 dispositivos) com reembolso em 14 dias.",
           "competitor": "Teste de 50 renomeações, depois assinatura de IA de $10/mês ou planos desktop de $36–$48.",
           "tone": "bad",
           "highlight": true
@@ -4640,7 +4640,7 @@
             "Você organiza filmes, séries ou animes para Plex, Jellyfin, Kodi, Emby ou Infuse e quer IDs exatos de bancos de dados em vez de palpites de IA.",
             "Você precisa de tags MediaInfo (4K, HDR10, Dolby Vision, Atmos), sincronização do OpenSubtitles e limpeza de duplicatas em um app rápido em Rust.",
             "Você usa Linux, Unraid, NAS Synology/QNAP ou pastas monitoradas no Docker junto com Mac ou Windows.",
-            "Você prefere preços transparentes (€1/mês, €5/ano ou €30 vitalício) sem limites de créditos de IA."
+            "Você prefere preços transparentes (€2/mês, €5/ano ou €30 vitalício) sem limites de créditos de IA."
           ]
         },
         {
@@ -4654,7 +4654,7 @@
     },
     "verdict": {
       "title": "O veredito",
-      "description": "O Zush é prático se você quer um renomeador geral com IA para PDFs e capturas de tela no Mac ou Windows. Para filmes, séries, animes e bibliotecas Plex/Jellyfin/Kodi, o CineRename oferece metadados exatos do TheTVDB/TVmaze/AniList, tags reais do MediaInfo, sincronização de legendas, detecção de duplicatas e pastas monitoradas no Linux/Docker por uma fração do preço (€1/mês ou €30 vitalício)."
+      "description": "O Zush é prático se você quer um renomeador geral com IA para PDFs e capturas de tela no Mac ou Windows. Para filmes, séries, animes e bibliotecas Plex/Jellyfin/Kodi, o CineRename oferece metadados exatos do TheTVDB/TVmaze/AniList, tags reais do MediaInfo, sincronização de legendas, detecção de duplicatas e pastas monitoradas no Linux/Docker por uma fração do preço (€2/mês ou €30 vitalício)."
     },
     "faq": {
       "title": "Perguntas frequentes",
@@ -4684,7 +4684,7 @@
       "directAnswerTitle": "Resposta rápida: qual é a melhor forma de renomear arquivos para o Plex?",
       "directAnswerBody": "O Plex espera filmes em Movie Name (Year)/Movie Name (Year).mkv e séries em Show Name (Year)/Season 01/Show Name - S01E01 - Episode Title.mkv. O CineRename aplica essas regras oficiais do Plex localmente em lote, adiciona tags {edition-...} e {tvdb-...}, sincroniza legendas .forced/.sdh e mantém histórico de desfazer em 1 clique.",
       "primaryCta": "Baixar o CineRename grátis",
-      "secondaryCta": "Ver preços (€1/mês ou €30 vitalício)",
+      "secondaryCta": "Ver preços (€2/mês ou €30 vitalício)",
       "examplesTitle": "Formatos oficiais do Plex automatizados pelo CineRename",
       "examplesSubtitle": "Cada predefinição segue as convenções oficiais do scanner do Plex para que pôsteres, elenco e status de assistido correspondam já na primeira varredura.",
       "colType": "Tipo de mídia",
@@ -4763,7 +4763,7 @@
         },
         {
           "q": "O CineRename é uma boa alternativa ao FileBot para o Plex?",
-          "a": "Sim. O CineRename roda em Rust nativo sem Java, inclui visualizador de legendas, detecção de duplicatas e pastas monitoradas, e custa €1/mês, €5/ano ou €30 vitalício com garantia de reembolso de 14 dias."
+          "a": "Sim. O CineRename roda em Rust nativo sem Java, inclui visualizador de legendas, detecção de duplicatas e pastas monitoradas, e custa €2/mês, €5/ano ou €30 vitalício com garantia de reembolso de 14 dias."
         }
       ],
       "relatedTitle": "Guias e plataformas relacionados ao Plex",
@@ -4790,7 +4790,7 @@
         }
       ],
       "ctaTitle": "Coloque sua biblioteca Plex em ordem de uma vez por todas",
-      "ctaBody": "Comece grátis no Windows, macOS, Linux ou Docker e faça upgrade para o Pro a partir de €1/mês ou €30 vitalício.",
+      "ctaBody": "Comece grátis no Windows, macOS, Linux ou Docker e faça upgrade para o Pro a partir de €2/mês ou €30 vitalício.",
       "ctaButton": "Baixar o CineRename grátis"
     },
     "jellyfin": {
@@ -4801,7 +4801,7 @@
       "directAnswerTitle": "Resposta rápida: como os arquivos devem ser nomeados para o Jellyfin?",
       "directAnswerBody": "O Jellyfin recomenda Movies/Title (Year)/Title (Year) [tvdbid-12345].mkv para filmes e Shows/Series Name (Year)/Season 01/Series Name S01E01 Episode Title.mkv para séries. O CineRename aplica essas estruturas do Jellyfin localmente em milhares de arquivos, sincroniza sinalizadores de legenda (.fr.default.srt, .sdh.srt) e suporta desfazer em 1 clique.",
       "primaryCta": "Baixar o CineRename grátis",
-      "secondaryCta": "Ver preços (€1/mês ou €30 vitalício)",
+      "secondaryCta": "Ver preços (€2/mês ou €30 vitalício)",
       "examplesTitle": "Formatos oficiais do Jellyfin automatizados pelo CineRename",
       "examplesSubtitle": "Feito sob medida para a sintaxe de ID entre colchetes do Jellyfin, agrupamento de múltiplas versões e sinalizadores locais de legendas.",
       "colType": "Tipo de mídia",
@@ -4907,7 +4907,7 @@
         }
       ],
       "ctaTitle": "Mantenha sua biblioteca Jellyfin impecável automaticamente",
-      "ctaBody": "Teste o CineRename grátis no Linux, Docker, macOS ou Windows — o Pro começa em €1/mês ou €30 vitalício.",
+      "ctaBody": "Teste o CineRename grátis no Linux, Docker, macOS ou Windows — o Pro começa em €2/mês ou €30 vitalício.",
       "ctaButton": "Baixar o CineRename grátis"
     }
   },

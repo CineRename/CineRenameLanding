@@ -459,7 +459,7 @@
       },
       "monthly": {
         "title": "月額プラン",
-        "price": "€1",
+        "price": "€2",
         "period": "/月",
         "billing": "毎月請求",
         "features": [
@@ -770,7 +770,7 @@
     },
     "vsZush": {
       "title": "CineRename vs Zush — Plex・Jellyfin専用リネーマー",
-      "description": "CineRenameとZushを比較：専用の映画・TV・アニメDB照合、Linux/Docker NAS対応、字幕同期、重複削除、月額€1または買い切り€30の料金体系を検証。"
+      "description": "CineRenameとZushを比較：専用の映画・TV・アニメDB照合、Linux/Docker NAS対応、字幕同期、重複削除、月額€2または買い切り€30の料金体系を検証。"
     },
     "plexRenamer": {
       "title": "Plexファイルリネーマー — 映画＆TV番組を自動整理",
@@ -2522,7 +2522,7 @@
   },
   "atAGlance": {
     "title": "CineRenameの概要",
-    "summary": "CineRenameはPlex、Jellyfin、Emby、Kodiライブラリ向けに映画、TVシリーズ、アニメ、字幕を自動でリネーム・整理する最新メディアリネーマーです。FileBotやtinyMediaManagerの高速な代替としてRustで構築されており、アップロードなしの100%ローカル処理、変更前プレビュー、ワンクリック元に戻す履歴を備えています。Windows、macOS、Linux、NAS、Dockerで動作します。無料プランのほか、Proライセンスは月額€1（1 EUR）、年額€5、または買い切り€30です。",
+    "summary": "CineRenameはPlex、Jellyfin、Emby、Kodiライブラリ向けに映画、TVシリーズ、アニメ、字幕を自動でリネーム・整理する最新メディアリネーマーです。FileBotやtinyMediaManagerの高速な代替としてRustで構築されており、アップロードなしの100%ローカル処理、変更前プレビュー、ワンクリック元に戻す履歴を備えています。Windows、macOS、Linux、NAS、Dockerで動作します。無料プランのほか、Proライセンスは月額€2（2 EUR）、年額€5、または買い切り€30です。",
     "facts": [
       {
         "label": "カテゴリ",
@@ -2550,7 +2550,7 @@
       },
       {
         "label": "料金",
-        "value": "無料プラン（初日20件のリネーム、その後1日2件、加えて字幕検索1日2回）。Pro：月額€1、年額€5、または買い切り€30。14日間返金保証付き"
+        "value": "無料プラン（初日20件のリネーム、その後1日2件、加えて字幕検索1日2回）。Pro：月額€2、年額€5、または買い切り€30。14日間返金保証付き"
       },
       {
         "label": "アプリ対応言語",
@@ -2589,7 +2589,7 @@
       {
         "key": "price",
         "label": "価格とライセンス",
-        "cinerename": "全機能試せる無料版あり。以降 月額€1、年額€5、または買い切り€30（最大20台）",
+        "cinerename": "全機能試せる無料版あり。以降 月額€2、年額€5、または買い切り€30（最大20台）",
         "filebot": "年額$8 USDまたは買い切り$80 USD（Windows/Mac Storeでは$79.99）",
         "tinymediamanager": "無料版（TMDBのみ）またはPro年額€12（サブスク限定、買い切りなし）",
         "renameflow": "無料版（1日15ファイル、月3字幕）、Pro 月額€2.99、年額€9.99、または買い切り€69",
@@ -2689,7 +2689,7 @@
           "ディスク適用前のダイレクトなポスター＆メタデータ視覚プレビュー",
           "バックグラウンド監視フォルダとワンクリック即時ロールバック",
           "Plex、Jellyfin、Kodi、Emby向けの即戦力命名規則を内蔵",
-          "充実の無料体験に加え、月額€1、年額€5、または最大20台対応の買い切り€30"
+          "充実の無料体験に加え、月額€2、年額€5、または最大20台対応の買い切り€30"
         ]
       },
       "filebot": {
@@ -2807,7 +2807,7 @@
       "previewTitle": "安全なプレビュー＆即時元に戻す",
       "previewText": "何千ものファイルを壊すリスクはありません。ディスクに触れる前にポスターとメタデータの一致を確認でき、ワンクリックのトランザクションロールバックでいつでも戻せます。",
       "pricingTitle": "良心的な価格＆買い切りライセンス",
-      "pricingText": "FileBotは買い切り$80 USD、RenameFlowは€69を請求します。CineRenameは充実の無料体験に加え、月額€1、年額€5、または最大20台対応の買い切り€30を提供しています。",
+      "pricingText": "FileBotは買い切り$80 USD、RenameFlowは€69を請求します。CineRenameは充実の無料体験に加え、月額€2、年額€5、または最大20台対応の買い切り€30を提供しています。",
       "tableIntro": "映画、TVシリーズ、アニメ向け主要5ツールの横並び比較。",
       "topPick": "2026年 ベストピック",
       "detailTitle": "5つの代替ツールの詳細分析",
@@ -3489,7 +3489,7 @@
         },
         {
           "title": "納得の価格（€30 vs €69買い切り）",
-          "description": "無料体験のあと、月額€1、年額€5、または最大20台対応の買い切り€30を選択可能 — RenameFlowの€69買い切りの半額以下です。"
+          "description": "無料体験のあと、月額€2、年額€5、または最大20台対応の買い切り€30を選択可能 — RenameFlowの€69買い切りの半額以下です。"
         }
       ]
     },
@@ -3538,7 +3538,7 @@
         },
         {
           "label": "料金体系",
-          "cineRename": "無料プラン + 月額€1、年額€5、または買い切り€30（最大20台）。",
+          "cineRename": "無料プラン + 月額€2、年額€5、または買い切り€30（最大20台）。",
           "competitor": "無料プラン + 買い切り€69ライセンス。",
           "tone": "warning",
           "highlight": true
@@ -3553,7 +3553,7 @@
             "ブラウザに依存せず動作 — Chrome/Edgeの縛りやSafari/Firefoxでの権限プロンプト問題がありません。",
             "監視フォルダ、CLIスケジューラ、Unraid、Dockerでバックグラウンド整理を自動化。",
             "重複動画検出、OpenSubtitles字幕同期、ビット腐敗チェックサム検証を標準搭載。",
-            "柔軟で手頃な価格（月額€1、年額€5、または最大20台対応の買い切り€30 vs €69）。"
+            "柔軟で手頃な価格（月額€2、年額€5、または最大20台対応の買い切り€30 vs €69）。"
           ]
         },
         {
@@ -3584,7 +3584,7 @@
         },
         {
           "q": "CineRenameのライセンス体系はどのように違いますか？",
-          "a": "CineRenameは無料で試せるほか、月額€1、年額€5、または最大20台まで使える買い切り€30でProへアップグレードできます。"
+          "a": "CineRenameは無料で試せるほか、月額€2、年額€5、または最大20台まで使える買い切り€30でProへアップグレードできます。"
         }
       ]
     },
@@ -3806,7 +3806,7 @@
   "comparisonGrandMediaStation": {
     "eyebrow": "比較",
     "title": "CineRename vs Grand Media Station",
-    "subtitle": "Grand Media StationはWindowsとLinux向けのメディアスイートで、月額$7.99または買い切り$149.99ですがmacOSやDockerビルドがありません。CineRenameはWindows、macOS、Linux、Unraid、DockerでネイティブRustの高速性を発揮し、月額€1または買い切り€30から利用できます。",
+    "subtitle": "Grand Media StationはWindowsとLinux向けのメディアスイートで、月額$7.99または買い切り$149.99ですがmacOSやDockerビルドがありません。CineRenameはWindows、macOS、Linux、Unraid、DockerでネイティブRustの高速性を発揮し、月額€2または買い切り€30から利用できます。",
     "summary": {
       "cards": [
         {
@@ -3815,7 +3815,7 @@
         },
         {
           "title": "買い切り価格が約5分の1（€30 vs $149.99）",
-          "description": "CineRename Proは14日間返金保証付きで最大20台まで月額€1、年額€5、または買い切り€30。対するGrand Media Stationは返金不可で月額$7.99または買い切り$149.99です。"
+          "description": "CineRename Proは14日間返金保証付きで最大20台まで月額€2、年額€5、または買い切り€30。対するGrand Media Stationは返金不可で月額$7.99または買い切り$149.99です。"
         },
         {
           "title": "専用アニメ対応＆スクリプト可能テンプレート",
@@ -3840,7 +3840,7 @@
         },
         {
           "label": "価格と返金ポリシー",
-          "cineRename": "無料プラン + Pro 月額€1、年額€5、または買い切り€30（最大20台、14日間返金保証付き）。",
+          "cineRename": "無料プラン + Pro 月額€2、年額€5、または買い切り€30（最大20台、14日間返金保証付き）。",
           "competitor": "回数制限付き無料試用 + 月額$7.99（3台まで）または買い切り$149.99（購入後返金不可）。",
           "tone": "bad",
           "highlight": true
@@ -3881,7 +3881,7 @@
           "title": "CineRenameを選ぶ理由：",
           "items": [
             "macOS（Apple SiliconまたはIntel）、Unraid、Synology/QNAP NAS、Dockerコンテナを利用している。",
-            "14日間返金ポリシーに裏打ちされた公正で手頃な価格（20台まで月額€1、年額€5、または買い切り€30）を求めている。",
+            "14日間返金ポリシーに裏打ちされた公正で手頃な価格（20台まで月額€2、年額€5、または買い切り€30）を求めている。",
             "AniList/Kitsu照合と絶対話数順対応を必要とするアニメライブラリを整理している。",
             "他で済ませているトランスコード機能のために$150を払うより、高速でリネームに特化したネイティブRustツールを好む。"
           ]
@@ -3909,7 +3909,7 @@
         },
         {
           "q": "CineRenameはGrand Media Stationよりどれくらい安いですか？",
-          "a": "CineRename Proは14日間返金保証付き・最大20台対応で月額€1、年額€5、または買い切り€30です。Grand Media Stationの月額$7.99または買い切り$149.99（返金不可）と比べ大幅に手頃です。"
+          "a": "CineRename Proは14日間返金保証付き・最大20台対応で月額€2、年額€5、または買い切り€30です。Grand Media Stationの月額$7.99または買い切り$149.99（返金不可）と比べ大幅に手頃です。"
         },
         {
           "q": "CineRenameにも重複整理と元に戻す安全機能はありますか？",
@@ -4313,14 +4313,14 @@
         },
         {
           "q": "macOSでのFileBot代替としてCineRenameは優れていますか？",
-          "a": "はい。CineRenameはJavaランタイム不要で、月額€1、年額€5、または買い切り€30（14日間返金保証付き）で利用でき、字幕ビジュアライザ、重複検出、監視フォルダも備えています。"
+          "a": "はい。CineRenameはJavaランタイム不要で、月額€2、年額€5、または買い切り€30（14日間返金保証付き）で利用でき、字幕ビジュアライザ、重複検出、監視フォルダも備えています。"
         }
       ],
       "otherPlatformsTitle": "その他のプラットフォームとガイド",
       "relatedGuideHref": "/guides/batch-rename-movies-tv-shows-mac-windows-linux",
       "relatedGuideLabel": "クロスプラットフォーム一括リネームガイド",
       "ctaTitle": "Mac上のメディアライブラリを数分で整理",
-      "ctaBody": "無料体験から始めるか、月額€1から無制限の一括リネーム、監視フォルダ、字幕ツールをアンロックしましょう。",
+      "ctaBody": "無料体験から始めるか、月額€2から無制限の一括リネーム、監視フォルダ、字幕ツールをアンロックしましょう。",
       "ctaButton": "料金プラン＆無料体験を見る"
     },
     "windows": {
@@ -4394,7 +4394,7 @@
       "relatedGuideHref": "/guides/plex-jellyfin-naming-conventions",
       "relatedGuideLabel": "Plex・Jellyfin命名規則ガイド",
       "ctaTitle": "Windows上の動画ライブラリを手間なく整理",
-      "ctaBody": "今すぐ無料で試すか、月額€1、年額€5、または買い切り€30でProへアップグレードしてください。",
+      "ctaBody": "今すぐ無料で試すか、月額€2、年額€5、または買い切り€30でProへアップグレードしてください。",
       "ctaButton": "料金プラン＆無料体験を見る"
     },
     "linux": {
@@ -4472,7 +4472,7 @@
       "relatedGuideHref": "/guides/unraid-docker-media-renamer",
       "relatedGuideLabel": "Docker＆Unraid自動化ガイド",
       "ctaTitle": "高速でネイティブなLinuxメディア整理体験",
-      "ctaBody": "Linuxデスクトップまたはサーバーで無料テストしたあと、月額€1または買い切り€30でProをアンロックできます。",
+      "ctaBody": "Linuxデスクトップまたはサーバーで無料テストしたあと、月額€2または買い切り€30でProをアンロックできます。",
       "ctaButton": "料金プラン＆無料体験を見る"
     },
     "docker": {
@@ -4546,14 +4546,14 @@
       "relatedGuideHref": "/guides/synology-qnap-nas-media-organization",
       "relatedGuideLabel": "Synology・QNAP NAS整理ガイド",
       "ctaTitle": "ホームラボのメディアライブラリを24時間自動化",
-      "ctaBody": "無料から始めて、月額€1または買い切り€30で無制限の監視フォルダとヘッドレスNAS自動化をアンロックしましょう。",
+      "ctaBody": "無料から始めて、月額€2または買い切り€30で無制限の監視フォルダとヘッドレスNAS自動化をアンロックしましょう。",
       "ctaButton": "料金プラン＆無料体験を見る"
     }
   },
   "comparisonZush": {
     "eyebrow": "比較",
     "title": "CineRename vs Zush",
-    "subtitle": "ZushはLLMプロンプトで書類やファイルをリネームするMac・Windows向けの汎用AIファイルリネーマーです（月額$10または$36〜$48）。CineRenameはWindows、macOS、Linux、Unraid、Docker上のPlex、Jellyfin、Kodi、Emby、Infuseライブラリ向けにネイティブRustで専用設計され、月額€1または買い切り€30から利用できます。",
+    "subtitle": "ZushはLLMプロンプトで書類やファイルをリネームするMac・Windows向けの汎用AIファイルリネーマーです（月額$10または$36〜$48）。CineRenameはWindows、macOS、Linux、Unraid、Docker上のPlex、Jellyfin、Kodi、Emby、Infuseライブラリ向けにネイティブRustで専用設計され、月額€2または買い切り€30から利用できます。",
     "summary": {
       "cards": [
         {
@@ -4561,8 +4561,8 @@
           "description": "AIトークンを消費してエピソード名を推測する代わりに、CineRenameはTheTVDB、TVmaze、AniList、Kitsu、Jikanと照合して正確なシーズン、スペシャル、エディション、アニメ話数順を特定します。"
         },
         {
-          "title": "最大10分の1の価格（月額€1 / 買い切り€30）",
-          "description": "ZushはクラウドAIプランに月額$10（またはデスクトップ版$36〜$48）がかかります。CineRenameは無料枠から始められ、Proも最大20台対応で月額€1、年額€5、買い切り€30です。"
+          "title": "最大10分の1の価格（月額€2 / 買い切り€30）",
+          "description": "ZushはクラウドAIプランに月額$10（またはデスクトップ版$36〜$48）がかかります。CineRenameは無料枠から始められ、Proも最大20台対応で月額€2、年額€5、買い切り€30です。"
         },
         {
           "title": "Linux・Docker＆NAS監視フォルダ込み",
@@ -4594,7 +4594,7 @@
         },
         {
           "label": "料金体系",
-          "cineRename": "無料枠 + 月額€1、年額€5、または買い切り€30（最大20台、14日間返金保証付き）。",
+          "cineRename": "無料枠 + 月額€2、年額€5、または買い切り€30（最大20台、14日間返金保証付き）。",
           "competitor": "50件リネーム試用のあと、月額$10のAIサブスクまたは$36〜$48のデスクトッププラン。",
           "tone": "bad",
           "highlight": true
@@ -4640,7 +4640,7 @@
             "Plex、Jellyfin、Kodi、Emby、Infuse向けに映画・TV番組・アニメを整理し、AIの推測ではなく正確なDBのIDを使いたい。",
             "MediaInfoタグ（4K、HDR10、Dolby Vision、Atmos）、OpenSubtitles同期、重複整理を1つの高速Rustアプリにまとめたい。",
             "MacやWindowsに加えてLinux、Unraid、Synology/QNAP NAS、Docker監視フォルダを運用している。",
-            "AIクレジット上限のない透明性の高い価格（月額€1、年額€5、または買い切り€30）を好む。"
+            "AIクレジット上限のない透明性の高い価格（月額€2、年額€5、または買い切り€30）を好む。"
           ]
         },
         {
@@ -4654,7 +4654,7 @@
     },
     "verdict": {
       "title": "総評",
-      "description": "ZushはMacやWindowsでPDFやスクリーンショットを整理する汎用AIリネーマーとしては便利です。しかし映画、TV番組、アニメ、Plex/Jellyfin/Kodiライブラリには、正確なTheTVDB/TVmaze/AniListメタデータ、本物のMediaInfoタグ、字幕同期、重複検出、Linux/Docker監視フォルダをずっと低価格（月額€1または買い切り€30）で提供するCineRenameが圧倒的に適しています。"
+      "description": "ZushはMacやWindowsでPDFやスクリーンショットを整理する汎用AIリネーマーとしては便利です。しかし映画、TV番組、アニメ、Plex/Jellyfin/Kodiライブラリには、正確なTheTVDB/TVmaze/AniListメタデータ、本物のMediaInfoタグ、字幕同期、重複検出、Linux/Docker監視フォルダをずっと低価格（月額€2または買い切り€30）で提供するCineRenameが圧倒的に適しています。"
     },
     "faq": {
       "title": "よくある質問",
@@ -4684,7 +4684,7 @@
       "directAnswerTitle": "クイック回答：Plex向けにファイルをリネームする最適な方法は？",
       "directAnswerBody": "Plexは映画に Movie Name (Year)/Movie Name (Year).mkv、TV番組に Show Name (Year)/Season 01/Show Name - S01E01 - Episode Title.mkv の形式を推奨しています。CineRenameはこれらの公式Plexルールをローカルで一括適用し、{edition-...} や {tvdb-...} タグの付与、.forced/.sdh字幕の同期、ワンクリック元に戻す履歴の保持まで行います。",
       "primaryCta": "CineRenameを無料ダウンロード",
-      "secondaryCta": "料金プランを見る（月額€1 / 買い切り€30）",
+      "secondaryCta": "料金プランを見る（月額€2 / 買い切り€30）",
       "examplesTitle": "CineRenameが自動化する公式Plex命名フォーマット",
       "examplesSubtitle": "すべてのプリセットがPlex公式スキャナの規約に準拠しているため、初回スキャンからポスター、キャスト、視聴状況が正確に一致します。",
       "colType": "メディア種別",
@@ -4763,7 +4763,7 @@
         },
         {
           "q": "CineRenameはPlex用のFileBot代替として優れていますか？",
-          "a": "はい。CineRenameはJava不要のネイティブRust製で、字幕ビジュアライザ、重複検出、監視フォルダを備え、月額€1、年額€5、または買い切り€30（14日間返金保証付き）で利用できます。"
+          "a": "はい。CineRenameはJava不要のネイティブRust製で、字幕ビジュアライザ、重複検出、監視フォルダを備え、月額€2、年額€5、または買い切り€30（14日間返金保証付き）で利用できます。"
         }
       ],
       "relatedTitle": "関連するPlexガイド＆プラットフォーム",
@@ -4790,7 +4790,7 @@
         }
       ],
       "ctaTitle": "Plexライブラリの悩みを今すぐ完全に解消",
-      "ctaBody": "Windows、macOS、Linux、Dockerで無料から始められ、月額€1または買い切り€30でProへアップグレードできます。",
+      "ctaBody": "Windows、macOS、Linux、Dockerで無料から始められ、月額€2または買い切り€30でProへアップグレードできます。",
       "ctaButton": "CineRenameを無料ダウンロード"
     },
     "jellyfin": {
@@ -4801,7 +4801,7 @@
       "directAnswerTitle": "クイック回答：Jellyfin向けにファイルをどう命名すべきですか？",
       "directAnswerBody": "Jellyfinは映画に Movies/Title (Year)/Title (Year) [tvdbid-12345].mkv、シリーズに Shows/Series Name (Year)/Season 01/Series Name S01E01 Episode Title.mkv を推奨しています。CineRenameは何千ものファイルへこれらJellyfin構成をローカルで適用し、字幕フラグ（.fr.default.srt、.sdh.srt）を同期し、ワンクリック元に戻すにも対応します。",
       "primaryCta": "CineRenameを無料ダウンロード",
-      "secondaryCta": "料金プランを見る（月額€1 / 買い切り€30）",
+      "secondaryCta": "料金プランを見る（月額€2 / 買い切り€30）",
       "examplesTitle": "CineRenameが自動化する公式Jellyfin命名フォーマット",
       "examplesSubtitle": "Jellyfinの角括弧ID構文、マルチバージョングループ化、ローカル字幕フラグに特化して構築されています。",
       "colType": "メディア種別",
@@ -4907,7 +4907,7 @@
         }
       ],
       "ctaTitle": "Jellyfinライブラリを常に自動で美しく維持",
-      "ctaBody": "Linux、Docker、macOS、Windowsで無料体験可能 — Proは月額€1または買い切り€30から利用できます。",
+      "ctaBody": "Linux、Docker、macOS、Windowsで無料体験可能 — Proは月額€2または買い切り€30から利用できます。",
       "ctaButton": "CineRenameを無料ダウンロード"
     }
   },

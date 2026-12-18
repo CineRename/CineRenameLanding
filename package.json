@@ -43,7 +43,7 @@
     "lucide-react": "^0.539.0",
     "next": "15.5.18",
     "next-intl": "^4.3.4",
-    "posthog-js": "^1.155.0",
+    "posthog-js": "^1.467.1",
     "react": "19.1.4",
     "react-dom": "19.1.4",
     "react-intersection-observer": "^9.16.0",

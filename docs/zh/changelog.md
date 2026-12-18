@@ -8,6 +8,17 @@ description: "CineRename 官方更新日志与版本历史记录：汇总 Window
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.18
+
+发布日期 2026-12-18.
+
+### 主要变化
+
+- 修复了在当前预设与全局设置均未指定元数据提供商时，新导入文件无法自动匹配元数据的问题（自动回退到已配置的兼容源，如 TheTVDB 或 TVmaze，同时保留用户显式设置）。
+- 改进了包含年份的电影标题解析（例如 `Blade Runner 2049`、`1917`、`2001`），修复了 TheTVDB 搜索中的撇号处理，并修正了内置索引中的年份（`The Dark Knight`、`The Dark Knight Rises`）。
+- 串行化后台海报加载并使用有界异步命令队列，避免大批量导入时出现失败。
+- 修复了设置页开关对齐问题以及模板预设中删除按钮的对比度。
+
 ## CineRename v0.5.17
 
 发布日期 2026-12-08.

@@ -1,114 +1,131 @@
 {
   "schemaVersion": 1,
   "productName": "CineRename",
-  "version": "0.5.17",
-  "tag": "v0.5.17",
-  "generatedAt": "2026-12-08T13:03:45.095Z",
-  "publishedAt": "2026-12-08T13:03:45.092Z",
-  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
+  "version": "0.5.18",
+  "tag": "v0.5.18",
+  "generatedAt": "2026-12-18T23:39:01.480Z",
+  "publishedAt": "2026-12-18T23:39:01.477Z",
+  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
   "downloads": {
     "windowsExe": {
-      "file": "CineRename_0.5.17_x64-setup.exe",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_x64-setup.exe",
-      "size": 9667112
+      "file": "CineRename_0.5.18_x64-setup.exe",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_x64-setup.exe",
+      "size": 9699962
     },
     "windowsMsi": {
-      "file": "CineRename_0.5.17_x64_en-US.msi",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_x64_en-US.msi",
-      "size": 13262848
+      "file": "CineRename_0.5.18_x64_en-US.msi",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_x64_en-US.msi",
+      "size": 13307904
     },
     "windowsPortable": {
-      "file": "CineRename_0.5.17_portable_windows_x64.zip",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_portable_windows_x64.zip",
-      "size": 12913834
+      "file": "CineRename_0.5.18_portable_windows_x64.zip",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_portable_windows_x64.zip",
+      "size": 12960774
     },
     "macArmDmg": {
-      "file": "CineRename_0.5.17_aarch64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_aarch64.dmg",
-      "size": 14337688
+      "file": "CineRename_0.5.18_aarch64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_aarch64.dmg",
+      "size": 14565662
     },
     "macX64Dmg": {
-      "file": "CineRename_0.5.17_x64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_x64.dmg",
-      "size": 15706072
+      "file": "CineRename_0.5.18_x64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_x64.dmg",
+      "size": 15938220
     },
     "macArmPkg": {
-      "file": "CineRename_0.5.17_macos_arm64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_macos_arm64.pkg",
-      "size": 12426932
+      "file": "CineRename_0.5.18_macos_arm64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_macos_arm64.pkg",
+      "size": 12656365
     },
     "macX64Pkg": {
-      "file": "CineRename_0.5.17_macos_x64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_macos_x64.pkg",
-      "size": 13564095
+      "file": "CineRename_0.5.18_macos_x64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_macos_x64.pkg",
+      "size": 13788024
     },
     "macArmAppArchive": {
-      "file": "CineRename_0.5.17_macos_arm64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_macos_arm64.app.tar.gz",
-      "size": 12739547
+      "file": "CineRename_0.5.18_macos_arm64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_macos_arm64.app.tar.gz",
+      "size": 12968389
     },
     "macX64AppArchive": {
-      "file": "CineRename_0.5.17_macos_x64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_macos_x64.app.tar.gz",
-      "size": 13774294
+      "file": "CineRename_0.5.18_macos_x64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_macos_x64.app.tar.gz",
+      "size": 13999780
     },
     "linuxAppImage": {
-      "file": "CineRename_0.5.17_amd64.AppImage",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_amd64.AppImage",
-      "size": 88832504
+      "file": "CineRename_0.5.18_amd64.AppImage",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_amd64.AppImage",
+      "size": 88848888
     },
     "linuxDeb": {
-      "file": "CineRename_0.5.17_amd64.deb",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_amd64.deb",
-      "size": 13982078
+      "file": "CineRename_0.5.18_amd64.deb",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_amd64.deb",
+      "size": 14021956
     },
     "linuxRpm": {
-      "file": "CineRename-0.5.17-1.x86_64.rpm",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename-0.5.17-1.x86_64.rpm",
-      "size": 13981946
+      "file": "CineRename-0.5.18-1.x86_64.rpm",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename-0.5.18-1.x86_64.rpm",
+      "size": 14024916
     },
     "posixPortable": {
-      "file": "CineRename_0.5.17_portable_posix_x64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_portable_posix_x64.tar.xz",
-      "size": 10046908
+      "file": "CineRename_0.5.18_portable_posix_x64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_portable_posix_x64.tar.xz",
+      "size": 10071788
     },
     "nasX64": {
-      "file": "CineRename_0.5.17_nas_linux_x86_64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_nas_linux_x86_64.tar.xz",
-      "size": 7417804
+      "file": "CineRename_0.5.18_nas_linux_x86_64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_nas_linux_x86_64.tar.xz",
+      "size": 7422388
     },
     "nasArm64": {
-      "file": "CineRename_0.5.17_nas_linux_aarch64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_nas_linux_aarch64.tar.xz",
-      "size": 6729332
+      "file": "CineRename_0.5.18_nas_linux_aarch64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_nas_linux_aarch64.tar.xz",
+      "size": 6734028
     },
     "dockerX64": {
-      "file": "CineRename_0.5.17_docker_linux_amd64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_docker_linux_amd64.tar.gz",
-      "size": 72365334
+      "file": "CineRename_0.5.18_docker_linux_amd64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_docker_linux_amd64.tar.gz",
+      "size": 72392535
     },
     "dockerArm64": {
-      "file": "CineRename_0.5.17_docker_linux_arm64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.17/CineRename_0.5.17_docker_linux_arm64.tar.gz",
-      "size": 69658878
+      "file": "CineRename_0.5.18_docker_linux_arm64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.18/CineRename_0.5.18_docker_linux_arm64.tar.gz",
+      "size": 69687552
     }
   },
   "changelog": {
-    "version": "v0.5.17",
-    "tag": "v0.5.17",
+    "version": "v0.5.18",
+    "tag": "v0.5.18",
     "badge": "Latest release",
-    "title": "CineRename 0.5.17",
-    "publishedAt": "2026-12-08T13:03:45.092Z",
-    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
+    "title": "CineRename 0.5.18",
+    "publishedAt": "2026-12-18T23:39:01.477Z",
+    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
     "items": [
-      "Updated features for the Free plan."
+      "Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).",
+      "Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).",
+      "Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.",
+      "Fixed Settings toggle alignment and delete button contrast in template presets."
     ]
   },
   "history": [
     {
+      "version": "v0.5.18",
+      "tag": "v0.5.18",
+      "badge": "Latest release",
+      "title": "CineRename 0.5.18",
+      "publishedAt": "2026-12-18T23:39:01.477Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
+      "items": [
+        "Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).",
+        "Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).",
+        "Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.",
+        "Fixed Settings toggle alignment and delete button contrast in template presets."
+      ]
+    },
+    {
       "version": "v0.5.17",
       "tag": "v0.5.17",
-      "badge": "Latest release",
+      "badge": "Release",
       "title": "CineRename 0.5.17",
       "publishedAt": "2026-12-08T13:03:45.092Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
@@ -366,56 +383,82 @@
   ],
   "localizedChangelog": {
     "en": {
-      "version": "v0.5.17",
-      "tag": "v0.5.17",
+      "version": "v0.5.18",
+      "tag": "v0.5.18",
       "badge": "Latest release",
-      "title": "CineRename 0.5.17",
-      "publishedAt": "2026-12-08T13:03:45.092Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
+      "title": "CineRename 0.5.18",
+      "publishedAt": "2026-12-18T23:39:01.477Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
       "items": [
-        "Updated features for the Free plan."
+        "Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).",
+        "Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).",
+        "Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.",
+        "Fixed Settings toggle alignment and delete button contrast in template presets."
       ]
     },
     "fr": {
-      "version": "v0.5.17",
-      "tag": "v0.5.17",
+      "version": "v0.5.18",
+      "tag": "v0.5.18",
       "badge": "Derniere version",
-      "title": "CineRename 0.5.17",
-      "publishedAt": "2026-12-08T13:03:45.092Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
+      "title": "CineRename 0.5.18",
+      "publishedAt": "2026-12-18T23:39:01.477Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
       "items": [
-        "Changement des fonctionnalités pour le plan gratuit."
+        "Correction de la correspondance automatique des métadonnées à l'import lorsqu'aucun fournisseur n'est défini dans le preset actif ni dans les paramètres globaux (repli automatique vers une source compatible configurée comme TheTVDB ou TVmaze, tout en respectant les choix explicites).",
+        "Amélioration de l'analyse des années pour les titres contenant une année (ex. `Blade Runner 2049`, `1917`, `2001`), gestion des apostrophes dans la recherche TheTVDB et correction des années dans l'index intégré (`The Dark Knight`, `The Dark Knight Rises`).",
+        "Sérialisation de l'hydratation des affiches en arrière-plan avec des files d'attente asynchrones bornées pour éviter les échecs sur les gros lots.",
+        "Correction de l'alignement des interrupteurs dans les paramètres et du contraste du bouton Supprimer dans les presets."
       ]
     },
     "es": {
-      "version": "v0.5.17",
-      "tag": "v0.5.17",
+      "version": "v0.5.18",
+      "tag": "v0.5.18",
       "badge": "Ultima version",
-      "title": "CineRename 0.5.17",
-      "publishedAt": "2026-12-08T13:03:45.092Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
+      "title": "CineRename 0.5.18",
+      "publishedAt": "2026-12-18T23:39:01.477Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
       "items": [
-        "Cambios en las funciones del plan gratuito."
+        "Se corrigió la búsqueda automática de metadatos al importar archivos cuando ni el preset activo ni los ajustes globales especifican un proveedor (usa automáticamente una fuente compatible configurada como TheTVDB o TVmaze respetando las elecciones explícitas).",
+        "Se mejoró el análisis de años en títulos de películas que contienen un año (por ejemplo `Blade Runner 2049`, `1917`, `2001`), el manejo de apóstrofos en TheTVDB y se corrigieron años en el índice integrado (`The Dark Knight`, `The Dark Knight Rises`).",
+        "Se serializó la carga de pósteres en segundo plano con colas asíncronas acotadas para evitar errores en lotes grandes.",
+        "Se corrigió la alineación de los interruptores en Ajustes y el contraste del botón Eliminar en los presets."
       ]
     },
     "zh": {
-      "version": "v0.5.17",
-      "tag": "v0.5.17",
+      "version": "v0.5.18",
+      "tag": "v0.5.18",
       "badge": "最新版本",
-      "title": "CineRename 0.5.17",
-      "publishedAt": "2026-12-08T13:03:45.092Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
+      "title": "CineRename 0.5.18",
+      "publishedAt": "2026-12-18T23:39:01.477Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
       "items": [
-        "免费版功能调整。"
+        "修复了在当前预设与全局设置均未指定元数据提供商时，新导入文件无法自动匹配元数据的问题（自动回退到已配置的兼容源，如 TheTVDB 或 TVmaze，同时保留用户显式设置）。",
+        "改进了包含年份的电影标题解析（例如 `Blade Runner 2049`、`1917`、`2001`），修复了 TheTVDB 搜索中的撇号处理，并修正了内置索引中的年份（`The Dark Knight`、`The Dark Knight Rises`）。",
+        "串行化后台海报加载并使用有界异步命令队列，避免大批量导入时出现失败。",
+        "修复了设置页开关对齐问题以及模板预设中删除按钮的对比度。"
       ]
     }
   },
   "localizedHistory": {
     "en": [
       {
+        "version": "v0.5.18",
+        "tag": "v0.5.18",
+        "badge": "Latest release",
+        "title": "CineRename 0.5.18",
+        "publishedAt": "2026-12-18T23:39:01.477Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
+        "items": [
+          "Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).",
+          "Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).",
+          "Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.",
+          "Fixed Settings toggle alignment and delete button contrast in template presets."
+        ]
+      },
+      {
         "version": "v0.5.17",
         "tag": "v0.5.17",
-        "badge": "Latest release",
+        "badge": "Release",
         "title": "CineRename 0.5.17",
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
@@ -673,9 +716,23 @@
     ],
     "fr": [
       {
+        "version": "v0.5.18",
+        "tag": "v0.5.18",
+        "badge": "Derniere version",
+        "title": "CineRename 0.5.18",
+        "publishedAt": "2026-12-18T23:39:01.477Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
+        "items": [
+          "Correction de la correspondance automatique des métadonnées à l'import lorsqu'aucun fournisseur n'est défini dans le preset actif ni dans les paramètres globaux (repli automatique vers une source compatible configurée comme TheTVDB ou TVmaze, tout en respectant les choix explicites).",
+          "Amélioration de l'analyse des années pour les titres contenant une année (ex. `Blade Runner 2049`, `1917`, `2001`), gestion des apostrophes dans la recherche TheTVDB et correction des années dans l'index intégré (`The Dark Knight`, `The Dark Knight Rises`).",
+          "Sérialisation de l'hydratation des affiches en arrière-plan avec des files d'attente asynchrones bornées pour éviter les échecs sur les gros lots.",
+          "Correction de l'alignement des interrupteurs dans les paramètres et du contraste du bouton Supprimer dans les presets."
+        ]
+      },
+      {
         "version": "v0.5.17",
         "tag": "v0.5.17",
-        "badge": "Derniere version",
+        "badge": "Version",
         "title": "CineRename 0.5.17",
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
@@ -933,9 +990,23 @@
     ],
     "es": [
       {
+        "version": "v0.5.18",
+        "tag": "v0.5.18",
+        "badge": "Ultima version",
+        "title": "CineRename 0.5.18",
+        "publishedAt": "2026-12-18T23:39:01.477Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
+        "items": [
+          "Se corrigió la búsqueda automática de metadatos al importar archivos cuando ni el preset activo ni los ajustes globales especifican un proveedor (usa automáticamente una fuente compatible configurada como TheTVDB o TVmaze respetando las elecciones explícitas).",
+          "Se mejoró el análisis de años en títulos de películas que contienen un año (por ejemplo `Blade Runner 2049`, `1917`, `2001`), el manejo de apóstrofos en TheTVDB y se corrigieron años en el índice integrado (`The Dark Knight`, `The Dark Knight Rises`).",
+          "Se serializó la carga de pósteres en segundo plano con colas asíncronas acotadas para evitar errores en lotes grandes.",
+          "Se corrigió la alineación de los interruptores en Ajustes y el contraste del botón Eliminar en los presets."
+        ]
+      },
+      {
         "version": "v0.5.17",
         "tag": "v0.5.17",
-        "badge": "Ultima version",
+        "badge": "Version",
         "title": "CineRename 0.5.17",
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
@@ -1193,9 +1264,23 @@
     ],
     "zh": [
       {
+        "version": "v0.5.18",
+        "tag": "v0.5.18",
+        "badge": "最新版本",
+        "title": "CineRename 0.5.18",
+        "publishedAt": "2026-12-18T23:39:01.477Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
+        "items": [
+          "修复了在当前预设与全局设置均未指定元数据提供商时，新导入文件无法自动匹配元数据的问题（自动回退到已配置的兼容源，如 TheTVDB 或 TVmaze，同时保留用户显式设置）。",
+          "改进了包含年份的电影标题解析（例如 `Blade Runner 2049`、`1917`、`2001`），修复了 TheTVDB 搜索中的撇号处理，并修正了内置索引中的年份（`The Dark Knight`、`The Dark Knight Rises`）。",
+          "串行化后台海报加载并使用有界异步命令队列，避免大批量导入时出现失败。",
+          "修复了设置页开关对齐问题以及模板预设中删除按钮的对比度。"
+        ]
+      },
+      {
         "version": "v0.5.17",
         "tag": "v0.5.17",
-        "badge": "最新版本",
+        "badge": "版本",
         "title": "CineRename 0.5.17",
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",

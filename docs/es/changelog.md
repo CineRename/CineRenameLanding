@@ -8,6 +8,17 @@ Esta página enumera las versiones de CineRename de la más reciente a la más a
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.18
+
+Publicado el 2026-12-18.
+
+### Cambios destacados
+
+- Se corrigió la búsqueda automática de metadatos al importar archivos cuando ni el preset activo ni los ajustes globales especifican un proveedor (usa automáticamente una fuente compatible configurada como TheTVDB o TVmaze respetando las elecciones explícitas).
+- Se mejoró el análisis de años en títulos de películas que contienen un año (por ejemplo `Blade Runner 2049`, `1917`, `2001`), el manejo de apóstrofos en TheTVDB y se corrigieron años en el índice integrado (`The Dark Knight`, `The Dark Knight Rises`).
+- Se serializó la carga de pósteres en segundo plano con colas asíncronas acotadas para evitar errores en lotes grandes.
+- Se corrigió la alineación de los interruptores en Ajustes y el contraste del botón Eliminar en los presets.
+
 ## CineRename v0.5.17
 
 Publicado el 2026-12-08.

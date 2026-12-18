@@ -8,6 +8,17 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.18
+
+Released on 2026-12-18.
+
+### Highlights
+
+- Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).
+- Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).
+- Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.
+- Fixed Settings toggle alignment and delete button contrast in template presets.
+
 ## CineRename v0.5.17
 
 Released on 2026-12-08.

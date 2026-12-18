@@ -6,6 +6,10 @@ import {
   PlatformDownloadGrid,
   type ResolvedPlatformDownloadOption,
 } from "@/components/PlatformDownloadClient";
+import type {
+  MacInstallModalCopy,
+  WinInstallModalCopy,
+} from "@/components/InstallHelpModal";
 import { Link } from "@/i18n/routing";
 import latestRelease from "@/public/releases/latest.json";
 import {
@@ -78,6 +82,14 @@ export default async function PlatformDownloadPage({
   const recommendedBadge = tDownload("recommendedBadge");
   const copyLabel = tDownload("macModal.copyCmd");
   const copiedLabel = tDownload("macModal.copiedCmd");
+  const macModalCopy =
+    slug === "macos"
+      ? (tDownload.raw("macModal") as MacInstallModalCopy)
+      : undefined;
+  const winModalCopy =
+    slug === "windows"
+      ? (tDownload.raw("winModal") as WinInstallModalCopy)
+      : undefined;
 
   const downloads = (latestRelease.downloads ?? {}) as DownloadMap;
   const version = latestRelease.version ?? "0.5.16";
@@ -170,7 +182,12 @@ export default async function PlatformDownloadPage({
               </span>
             </div>
 
-            <PlatformDownloadGrid slug={slug} options={resolvedOptions} />
+            <PlatformDownloadGrid
+              slug={slug}
+              options={resolvedOptions}
+              macModalCopy={macModalCopy}
+              winModalCopy={winModalCopy}
+            />
 
             <div className="mt-6 pt-5 border-t border-border/60 flex flex-wrap items-center justify-between gap-4 text-xs text-gray-400">
               <div className="flex items-center gap-2">

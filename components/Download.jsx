@@ -26,6 +26,7 @@ import { Link } from '@/i18n/routing';
 import { trackDownload, trackEvent } from '@/lib/tracking';
 import { useAttribution } from '@/hooks/useAttribution';
 import { getSiteUrl } from '@/lib/site';
+import { InstallHelpModal } from '@/components/InstallHelpModal';
 
 function detectOS() {
   if (typeof window === 'undefined') return "mac";
@@ -144,8 +145,7 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
 
   const [os, setOs] = useState("mac");
   const [macArch, setMacArch] = useState("arm64");
-  const [showMacModal, setShowMacModal] = useState(false);
-  const [copiedTerminal, setCopiedTerminal] = useState(false);
+  const [installModal, setInstallModal] = useState(null);
   const [copiedCliId, setCopiedCliId] = useState(null);
   const [copiedMobileLink, setCopiedMobileLink] = useState(false);
   const [canNativeShare, setCanNativeShare] = useState(false);
@@ -186,8 +186,8 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
     };
   }, [normalizedInitialReleaseInfo]);
 
-  const handleDownloadClick = async (platform, downloadLink, format) => {
-    await copyAttributionToClipboard();
+  const handleDownloadClick = (platform, downloadLink, format) => {
+    void copyAttributionToClipboard();
     trackDownload({
       platform,
       downloadLink: downloadLink || "",
@@ -195,8 +195,13 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
       location: 'download_page'
     });
 
-    if (platform === "mac") {
-      setShowMacModal(true);
+    if (platform === "mac" && !downloadLink?.includes("homebrew")) {
+      setInstallModal("mac");
+    } else if (
+      platform === "windows" &&
+      !downloadLink?.includes("apps.microsoft.com")
+    ) {
+      setInstallModal("windows");
     }
   };
 
@@ -635,113 +640,19 @@ const DownloadContent = ({ initialReleaseInfo = null }) => {
 
       </div>
 
-      {showMacModal && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm animate-in fade-in duration-200"
-          role="dialog"
-          aria-modal="true"
-        >
-          <div className="relative w-full max-w-lg bg-surface border border-border rounded-2xl shadow-2xl overflow-hidden p-6 sm:p-7 text-left max-h-[90vh] overflow-y-auto">
-            <button
-              type="button"
-              onClick={() => setShowMacModal(false)}
-              className="absolute top-4 right-4 text-gray-400 hover:text-foreground transition-colors p-1.5 rounded-lg hover:bg-surface-elevated cursor-pointer"
-              aria-label="Fermer"
-            >
-              <X className="w-5 h-5" />
-            </button>
-
-            <div className="flex items-center gap-2 mb-3">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-primary-500/10 text-primary-400 border border-primary-500/20">
-                <Sparkles className="w-3.5 h-3.5" />
-                {t('macModal.badge')}
-              </span>
-            </div>
-
-            <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-2">
-              {t('macModal.title')}
-            </h3>
-
-            <p className="text-sm text-gray-300 mb-5 leading-relaxed">
-              {t('macModal.subtitle')}
-            </p>
-
-            <div className="space-y-4">
-              {/* Étape 1: Gatekeeper */}
-              <div className="p-4 rounded-xl bg-surface-elevated border border-border space-y-2.5">
-                <div className="flex items-center gap-2 text-primary-400 font-semibold text-sm">
-                  <ShieldAlert className="w-4 h-4 shrink-0" />
-                  <h4>{t('macModal.step1Title')}</h4>
-                </div>
-                <p className="text-xs text-gray-300 leading-relaxed">
-                  {t('macModal.step1Text')}
-                </p>
-                <ol className="text-xs text-gray-400 space-y-1.5 list-decimal list-inside pl-1 leading-relaxed">
-                  <li>{t('macModal.step1Sub1')}</li>
-                  <li>{t('macModal.step1Sub2')}</li>
-                  <li>{t('macModal.step1Sub3')}</li>
-                </ol>
-
-                <div className="pt-2 border-t border-border/50">
-                  <p className="text-[11px] text-gray-400 mb-1.5 font-medium">
-                    {t('macModal.step1Terminal')}
-                  </p>
-                  <div className="flex items-center justify-between gap-2 bg-black/40 border border-border/60 rounded-lg px-3 py-2 font-mono text-[11px] text-primary-300">
-                    <span className="select-all break-all">xattr -cr /Applications/CineRename.app</span>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        navigator.clipboard.writeText("xattr -cr /Applications/CineRename.app");
-                        setCopiedTerminal(true);
-                        setTimeout(() => setCopiedTerminal(false), 2000);
-                      }}
-                      className="text-xs font-sans text-gray-300 hover:text-white flex items-center gap-1 shrink-0 px-2.5 py-1 rounded bg-surface hover:bg-surface-elevated transition-colors border border-border/60 cursor-pointer"
-                    >
-                      {copiedTerminal ? (
-                        <>
-                          <Check className="w-3.5 h-3.5 text-emerald-400" />
-                          <span className="text-emerald-400 font-medium">{t('macModal.copiedCmd')}</span>
-                        </>
-                      ) : (
-                        <>
-                          <Copy className="w-3.5 h-3.5" />
-                          <span>{t('macModal.copyCmd')}</span>
-                        </>
-                      )}
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-              {/* Étape 2: Trousseau / Keychain */}
-              <div className="p-4 rounded-xl bg-surface-elevated border border-border space-y-2">
-                <div className="flex items-center gap-2 text-primary-400 font-semibold text-sm">
-                  <KeyRound className="w-4 h-4 shrink-0" />
-                  <h4>{t('macModal.step2Title')}</h4>
-                </div>
-                <p className="text-xs text-gray-300 leading-relaxed">
-                  {t('macModal.step2Text')}
-                </p>
-                <ul className="text-xs text-gray-400 space-y-1.5 list-disc list-inside pl-1 leading-relaxed">
-                  <li>{t('macModal.step2Sub1')}</li>
-                  <li>
-                    <strong className="text-foreground">{t('macModal.step2Sub2')}</strong>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div className="mt-6 flex justify-end">
-              <button
-                type="button"
-                onClick={() => setShowMacModal(false)}
-                className="w-full sm:w-auto px-6 py-2.5 rounded-xl font-semibold bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-primary-foreground shadow-md transition-all text-sm cursor-pointer"
-              >
-                {t('macModal.close')}
-              </button>
-            </div>
-          </div>
-        </div>
+      {installModal === "mac" && (
+        <InstallHelpModal
+          mode="mac"
+          copy={t.raw('macModal')}
+          onClose={() => setInstallModal(null)}
+        />
+      )}
+      {installModal === "windows" && (
+        <InstallHelpModal
+          mode="windows"
+          copy={t.raw('winModal')}
+          onClose={() => setInstallModal(null)}
+        />
       )}
     </section>
   );

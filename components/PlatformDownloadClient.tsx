@@ -4,6 +4,11 @@ import { Suspense, useState } from "react";
 import { Check, Copy, Download } from "lucide-react";
 import { useAttribution } from "@/hooks/useAttribution";
 import { trackDownload, trackEvent } from "@/lib/tracking";
+import {
+  InstallHelpModal,
+  type MacInstallModalCopy,
+  type WinInstallModalCopy,
+} from "@/components/InstallHelpModal";
 
 export type PlatformClientSlug = "macos" | "windows" | "linux" | "docker";
 
@@ -73,11 +78,16 @@ function PlatformDownloadLinks({ options, onOptionClick }: DownloadLinksProps) {
 function TrackedPlatformDownloadLinks({
   slug,
   options,
+  macModalCopy,
+  winModalCopy,
 }: {
   slug: PlatformClientSlug;
   options: ResolvedPlatformDownloadOption[];
+  macModalCopy?: MacInstallModalCopy;
+  winModalCopy?: WinInstallModalCopy;
 }) {
   const { copyAttributionToClipboard } = useAttribution();
+  const [installModal, setInstallModal] = useState<"mac" | "windows" | null>(null);
   const trackingPlatform = slug === "macos" ? "mac" : slug;
 
   const handleClick = (opt: ResolvedPlatformDownloadOption) => {
@@ -88,21 +98,62 @@ function TrackedPlatformDownloadLinks({
       location: "platform_page",
       format: opt.format,
     });
+
+    if (
+      slug === "macos" &&
+      macModalCopy &&
+      !opt.href.includes("homebrew")
+    ) {
+      setInstallModal("mac");
+    } else if (
+      slug === "windows" &&
+      winModalCopy &&
+      !opt.href.includes("apps.microsoft.com")
+    ) {
+      setInstallModal("windows");
+    }
   };
 
-  return <PlatformDownloadLinks options={options} onOptionClick={handleClick} />;
+  return (
+    <>
+      <PlatformDownloadLinks options={options} onOptionClick={handleClick} />
+      {installModal === "mac" && macModalCopy && (
+        <InstallHelpModal
+          mode="mac"
+          copy={macModalCopy}
+          onClose={() => setInstallModal(null)}
+        />
+      )}
+      {installModal === "windows" && winModalCopy && (
+        <InstallHelpModal
+          mode="windows"
+          copy={winModalCopy}
+          onClose={() => setInstallModal(null)}
+        />
+      )}
+    </>
+  );
 }
 
 export function PlatformDownloadGrid({
   slug,
   options,
+  macModalCopy,
+  winModalCopy,
 }: {
   slug: PlatformClientSlug;
   options: ResolvedPlatformDownloadOption[];
+  macModalCopy?: MacInstallModalCopy;
+  winModalCopy?: WinInstallModalCopy;
 }) {
   return (
     <Suspense fallback={<PlatformDownloadLinks options={options} />}>
-      <TrackedPlatformDownloadLinks slug={slug} options={options} />
+      <TrackedPlatformDownloadLinks
+        slug={slug}
+        options={options}
+        macModalCopy={macModalCopy}
+        winModalCopy={winModalCopy}
+      />
     </Suspense>
   );
 }

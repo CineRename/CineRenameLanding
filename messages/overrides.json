@@ -10,6 +10,20 @@
     "processSteps": {
       "title": "Voyez vos téléchargements en vrac devenir une bibliothèque propre",
       "subtitle": "Renommez et organisez vos films, séries et animes pour Plex et Jellyfin en quelques secondes. Voici comment fonctionne CineRename."
+    },
+    "download": {
+      "winModal": {
+        "badge": "Guide d'installation Windows",
+        "title": "Premier lancement sur Windows",
+        "subtitle": "Les installateurs Windows directs (.exe / .msi) ne sont pas encore signés ; Windows SmartScreen peut donc afficher un avertissement :",
+        "step1Title": "1. Passer Windows SmartScreen",
+        "step1Sub1": "Sur l'écran bleu « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires ».",
+        "step1Sub2": "Cliquez sur « Exécuter quand même » pour lancer l'installation.",
+        "step2Title": "2. Sans avertissement : Microsoft Store",
+        "step2Text": "CineRename est aussi disponible sur le Microsoft Store officiel avec mises à jour automatiques et sans avertissement SmartScreen.",
+        "storeLink": "Ouvrir sur le Microsoft Store",
+        "close": "J'ai compris"
+      }
     }
   },
   "en": {
@@ -41,6 +55,20 @@
         "title": "Rename Anime: Absolute vs Season Guide (2026)",
         "description": "Rename anime cleanly for Plex & Jellyfin: fix absolute vs TVDB season order, AniDB/AniList IDs, OVAs, movies, and subtitle files with CineRename."
       }
+    },
+    "download": {
+      "winModal": {
+        "badge": "Windows Setup Guide",
+        "title": "First launch on Windows",
+        "subtitle": "Direct Windows installers (.exe / .msi) are currently unsigned, so Windows SmartScreen may show a warning on first run:",
+        "step1Title": "1. Allow SmartScreen",
+        "step1Sub1": "When the blue 'Windows protected your PC' window appears, click 'More info'.",
+        "step1Sub2": "Click 'Run anyway' to start the CineRename installer.",
+        "step2Title": "2. Want zero warning? Use Microsoft Store",
+        "step2Text": "CineRename is also distributed on the official Microsoft Store with automatic updates and no SmartScreen prompt.",
+        "storeLink": "Open on Microsoft Store",
+        "close": "Got it"
+      }
     }
   },
   "de": {
@@ -54,6 +82,20 @@
     "processSteps": {
       "title": "Sieh zu, wie unordentliche Downloads zu einer sauberen Mediathek werden",
       "subtitle": "Benenne und ordne Filme, Serien und Anime für Plex und Jellyfin in Sekunden. So arbeitet CineRename."
+    },
+    "download": {
+      "winModal": {
+        "badge": "Windows-Installationshilfe",
+        "title": "Erster Start unter Windows",
+        "subtitle": "Die direkten Windows-Installer (.exe / .msi) sind derzeit unsigniert. Windows SmartScreen kann daher eine Warnung anzeigen:",
+        "step1Title": "1. SmartScreen bestätigen",
+        "step1Sub1": "Klicke im blauen Fenster „Der Computer wurde durch Windows geschützt“ auf „Weitere Informationen“.",
+        "step1Sub2": "Klicke auf „Trotzdem ausführen“, um die CineRename-Installation zu starten.",
+        "step2Title": "2. Ohne Warnung: Microsoft Store",
+        "step2Text": "CineRename ist auch im offiziellen Microsoft Store mit automatischen Updates und ohne SmartScreen-Hinweis verfügbar.",
+        "storeLink": "Im Microsoft Store öffnen",
+        "close": "Verstanden"
+      }
     }
   },
   "es": {
@@ -67,6 +109,20 @@
     "processSteps": {
       "title": "Convierte tus descargas desordenadas en una biblioteca limpia",
       "subtitle": "Renombra y organiza tus películas, series y anime para Plex y Jellyfin en segundos. Así funciona CineRename."
+    },
+    "download": {
+      "winModal": {
+        "badge": "Guía de instalación Windows",
+        "title": "Primer inicio en Windows",
+        "subtitle": "Los instaladores directos de Windows (.exe / .msi) aún no están firmados, por lo que Windows SmartScreen puede mostrar un aviso:",
+        "step1Title": "1. Permitir SmartScreen",
+        "step1Sub1": "En la ventana azul «Windows protegió su PC», haz clic en «Más información».",
+        "step1Sub2": "Haz clic en «Ejecutar de todas formas» para iniciar el instalador de CineRename.",
+        "step2Title": "2. Sin avisos: Microsoft Store",
+        "step2Text": "CineRename también está disponible en la Microsoft Store oficial con actualizaciones automáticas y sin aviso de SmartScreen.",
+        "storeLink": "Abrir en Microsoft Store",
+        "close": "Entendido"
+      }
     }
   },
   "it": {
@@ -80,6 +136,20 @@
     "processSteps": {
       "title": "Guarda i tuoi download disordinati trasformarsi in una libreria pulita",
       "subtitle": "Rinomina e organizza film, serie TV e anime per Plex e Jellyfin in pochi secondi. Ecco come funziona CineRename."
+    },
+    "download": {
+      "winModal": {
+        "badge": "Guida installazione Windows",
+        "title": "Primo avvio su Windows",
+        "subtitle": "Gli installer diretti per Windows (.exe / .msi) non sono ancora firmati, quindi Windows SmartScreen potrebbe mostrare un avviso:",
+        "step1Title": "1. Consenti SmartScreen",
+        "step1Sub1": "Nella finestra blu «PC protetto da Windows», clicca su «Ulteriori informazioni».",
+        "step1Sub2": "Clicca su «Esegui comunque» per avviare l'installer di CineRename.",
+        "step2Title": "2. Nessun avviso: Microsoft Store",
+        "step2Text": "CineRename è disponibile anche sul Microsoft Store ufficiale con aggiornamenti automatici e senza avviso SmartScreen.",
+        "storeLink": "Apri sul Microsoft Store",
+        "close": "Ho capito"
+      }
     }
   },
   "ja": {
@@ -93,6 +163,20 @@
     "processSteps": {
       "title": "雑多なダウンロードを整理された美しいライブラリへ",
       "subtitle": "映画・ドラマ・アニメをPlexやJellyfin向けに数秒でリネーム・整理。CineRenameの仕組みをご紹介します。"
+    },
+    "download": {
+      "winModal": {
+        "badge": "Windows インストールガイド",
+        "title": "Windows での初回起動",
+        "subtitle": "直接ダウンロード版 (.exe / .msi) は未署名のため、初回起動時に Windows SmartScreen の警告が表示されることがあります。",
+        "step1Title": "1. SmartScreen を許可する",
+        "step1Sub1": "青い「Windows によって PC が保護されました」画面で「詳細情報」をクリックします。",
+        "step1Sub2": "「実行」をクリックすると CineRename のインストーラーが開始されます。",
+        "step2Title": "2. 警告なしで使いたい場合：Microsoft Store",
+        "step2Text": "公式 Microsoft Store 版なら自動更新付きで SmartScreen の警告なしでインストールできます。",
+        "storeLink": "Microsoft Store で開く",
+        "close": "わかりました"
+      }
     }
   },
   "pt": {
@@ -106,6 +190,20 @@
     "processSteps": {
       "title": "Veja seus downloads bagunçados virarem uma biblioteca limpa",
       "subtitle": "Renomeie e organize filmes, séries e animes para Plex e Jellyfin em segundos. Veja como o CineRename funciona."
+    },
+    "download": {
+      "winModal": {
+        "badge": "Guia de instalação Windows",
+        "title": "Primeira execução no Windows",
+        "subtitle": "Os instaladores diretos do Windows (.exe / .msi) ainda não são assinados; o Windows SmartScreen pode exibir um aviso:",
+        "step1Title": "1. Permitir no SmartScreen",
+        "step1Sub1": "Na janela azul «O Windows protegeu o computador», clique em «Mais informações».",
+        "step1Sub2": "Clique em «Executar assim mesmo» para iniciar o instalador do CineRename.",
+        "step2Title": "2. Sem aviso: Microsoft Store",
+        "step2Text": "O CineRename também está disponível na Microsoft Store oficial com atualizações automáticas e sem aviso do SmartScreen.",
+        "storeLink": "Abrir na Microsoft Store",
+        "close": "Entendi"
+      }
     }
   },
   "zh": {
@@ -119,6 +217,20 @@
     "processSteps": {
       "title": "将杂乱的下载文件变为整洁有序的媒体库",
       "subtitle": "数秒内为 Plex 和 Jellyfin 重命名并整理电影、电视剧与动漫。了解 CineRename 的工作流程。"
+    },
+    "download": {
+      "winModal": {
+        "badge": "Windows 安装指南",
+        "title": "Windows 首次启动说明",
+        "subtitle": "直接下载的 Windows 安装包 (.exe / .msi) 暂未代码签名，首次运行时 Windows SmartScreen 可能会弹出提示：",
+        "step1Title": "1. 通过 SmartScreen 提示",
+        "step1Sub1": "在蓝色的“Windows 已保护你的电脑”窗口中，点击“更多信息”。",
+        "step1Sub2": "点击“仍要运行”即可启动 CineRename 安装程序。",
+        "step2Title": "2. 希望零警告？使用 Microsoft Store",
+        "step2Text": "CineRename 也已上架官方 Microsoft Store，支持自动更新且不会弹出 SmartScreen 警告。",
+        "storeLink": "在 Microsoft Store 中打开",
+        "close": "知道了"
+      }
     }
   }
 }

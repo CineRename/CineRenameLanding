@@ -108,7 +108,7 @@ mkdirSync(ogDir, { recursive: true });
 const DEDICATED_CARDS = [
   // Comparisons
   { slug: "alternatives", badge: "2026 COMPARISON HUB", title: "Best FileBot Alternatives", subtitle: "Compare 16 movie, TV & anime renamers for Plex, Jellyfin & Kodi" },
-  { slug: "vs-filebot", badge: "COMPARISON", title: "CineRename vs FileBot", subtitle: "Native Rust · No Java · €1/mo or €30 Lifetime · 100% Local" },
+  { slug: "vs-filebot", badge: "COMPARISON", title: "CineRename vs FileBot", subtitle: "Native Rust · No Java · €2/mo or €30 Lifetime · 100% Local" },
   { slug: "vs-tinymediamanager", badge: "COMPARISON", title: "CineRename vs tinyMediaManager", subtitle: "Faster native renaming, Watch Folders & 1-click Undo" },
   { slug: "vs-sonarr", badge: "COMPARISON", title: "CineRename vs Sonarr", subtitle: "Organize existing TV libraries with zero indexer setup" },
   { slug: "vs-radarr", badge: "COMPARISON", title: "CineRename vs Radarr", subtitle: "Instant bulk movie renaming & duplicate cleanup without *arr complexity" },
@@ -123,11 +123,11 @@ const DEDICATED_CARDS = [
   { slug: "vs-mnamer", badge: "COMPARISON", title: "CineRename vs mnamer", subtitle: "Visual Studio preview + headless CLI, MediaInfo & subtitle sync" },
   { slug: "vs-renameflow", badge: "COMPARISON", title: "CineRename vs RenameFlow", subtitle: "Full Plex/Jellyfin/Kodi templates, subtitles & NAS automation" },
   { slug: "vs-grand-media-station", badge: "COMPARISON", title: "CineRename vs Grand Media Station", subtitle: "macOS + Docker support · €30 Lifetime vs $149.99 · 14-day refund" },
-  { slug: "vs-zush", badge: "COMPARISON", title: "CineRename vs Zush", subtitle: "Official TheTVDB/TVmaze/AniList · Linux & Docker · €1/mo vs $10/mo AI" },
+  { slug: "vs-zush", badge: "COMPARISON", title: "CineRename vs Zush", subtitle: "Official TheTVDB/TVmaze/AniList · Linux & Docker · €2/mo vs $10/mo AI" },
 
   // Media Server Landing Pages
   { slug: "plex-renamer", badge: "PLEX MEDIA SERVER", title: "Plex File Renamer", subtitle: "Official {edition-...}, {tvdb-...}, 4K HDR tags & 1-click Undo" },
-  { slug: "jellyfin-renamer", badge: "JELLYFIN MEDIA SERVER", title: "Jellyfin Media Renamer", subtitle: "[tvdbid-...], multi-version grouping, .forced/.sdh & Docker Watch Folders" },
+  { slug: "jellyfin-renamer", badge: "JELLYFIN MEDIA SERVER", title: "Jellyfin Media Renamer", subtitle: "[tvdbid-...], multi-version grouping, .default/.forced/.sdh & Docker Watch Folders" },
 
   // OS Download Pages
   { slug: "download-macos", badge: "MACOS · APPLE SILICON & INTEL", title: "CineRename for macOS", subtitle: "Native Rust arm64 & Intel · Homebrew Cask · Zero Java" },

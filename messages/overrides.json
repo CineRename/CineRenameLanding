@@ -23,6 +23,24 @@
     "processSteps": {
       "title": "See messy downloads turn into a clean media library",
       "subtitle": "Rename and organize your movies, TV shows, and anime for Plex and Jellyfin in seconds. Here's how CineRename works."
+    },
+    "metadata": {
+      "vsFilebot": {
+        "title": "Best FileBot Alternative (2026): CineRename vs FileBot",
+        "description": "Looking for a free FileBot alternative without Java? CineRename renames movies, TV shows & anime with live preview, subtitles, duplicates & 1-click undo."
+      },
+      "vsRenameMyTvSeries": {
+        "title": "Rename My TV Series 2 Alternative — CineRename vs RMTVS",
+        "description": "Looking for a Rename My TV Series 2 alternative? CineRename renames movies, TV shows & anime with TheTVDB/TVmaze matching, subtitles & undo on Win/Mac/Linux."
+      },
+      "guidePlexJellyfin": {
+        "title": "Plex & Jellyfin Naming Conventions (2026 Guide)",
+        "description": "Copy-paste Jellyfin & Plex naming rules for movies, TV shows, multi-episode files, Season 00 specials, 4K/HDR tags & subtitles — fix wrong matches fast."
+      },
+      "guideAnimeNaming": {
+        "title": "Rename Anime: Absolute vs Season Guide (2026)",
+        "description": "Rename anime cleanly for Plex & Jellyfin: fix absolute vs TVDB season order, AniDB/AniList IDs, OVAs, movies, and subtitle files with CineRename."
+      }
     }
   },
   "de": {

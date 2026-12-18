@@ -10,7 +10,30 @@ import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://cinerename.app";
-const en = JSON.parse(readFileSync(join(root, "messages", "en.json"), "utf8"));
+const enRaw = JSON.parse(readFileSync(join(root, "messages", "en.json"), "utf8"));
+const overrides = JSON.parse(readFileSync(join(root, "messages", "overrides.json"), "utf8"));
+const normalizePrice = (value) => {
+  if (typeof value === "string") {
+    return value
+      .replaceAll("€1 per month (1 EUR)", "€2 per month (2 EUR)")
+      .replaceAll("€1/month", "€2/month")
+      .replaceAll("€1/mo", "€2/mo")
+      .replace(/€1(?![0-9.,])/g, "€2")
+      .replace(/(?<![0-9.,])1 EUR\b/g, "2 EUR");
+  }
+  if (Array.isArray(value)) return value.map(normalizePrice);
+  if (value && typeof value === "object") {
+    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, normalizePrice(v)]));
+  }
+  return value;
+};
+const en = normalizePrice(enRaw);
+if (overrides.en?.pricing?.plans?.monthly?.price) {
+  en.pricing.plans.monthly.price = overrides.en.pricing.plans.monthly.price;
+}
+if (overrides.en?.metadata) {
+  en.metadata = { ...en.metadata, ...overrides.en.metadata };
+}
 const release = JSON.parse(readFileSync(join(root, "public", "releases", "latest.json"), "utf8"));
 
 const lines = [];

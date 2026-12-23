@@ -188,10 +188,25 @@ export default function NamingGeneratorTool({ copy }: { copy: NamingToolCopy }) 
           <p className="text-lg text-muted-foreground max-w-3xl leading-relaxed mb-4">
             {copy.subtitle}
           </p>
-          <p className="inline-flex items-center gap-2 text-xs text-emerald-300 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1.5 rounded-lg">
-            <ShieldCheck className="w-4 h-4 flex-shrink-0" />
-            <span>{copy.privacyNote}</span>
-          </p>
+          <div className="flex flex-wrap items-center gap-3">
+            <p className="inline-flex items-center gap-2 text-xs text-emerald-300 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1.5 rounded-lg">
+              <ShieldCheck className="w-4 h-4 flex-shrink-0" />
+              <span>{copy.privacyNote}</span>
+            </p>
+            <Link
+              href="/download"
+              onClick={() =>
+                trackEvent("clic_bouton_action", {
+                  location: "naming-tool-hero",
+                  type: "download",
+                })
+              }
+              className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-primary-500 to-amber-500 text-white font-semibold text-xs sm:text-sm hover:from-primary-600 hover:to-amber-600 transition-all shadow-md shadow-primary-500/20 whitespace-nowrap"
+            >
+              <Download className="w-4 h-4 shrink-0" />
+              <span>{copy.cta.button}</span>
+            </Link>
+          </div>
         </div>
       </section>
 

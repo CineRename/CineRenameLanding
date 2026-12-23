@@ -187,6 +187,30 @@ export default function GuidePageClient({
             {subtitle}
           </p>
 
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <Link
+              href="/download"
+              onClick={() => trackEvent("guide_hero_cta_clicked", { guide: slug })}
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-primary-foreground font-semibold text-sm transition-all shadow-md whitespace-nowrap"
+            >
+              <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{ctaCopy.button}</span>
+            </Link>
+            <Link
+              href="/tools/plex-naming-generator"
+              onClick={() =>
+                trackEvent("guide_hero_cta_clicked", {
+                  guide: slug,
+                  target: "online_tool",
+                })
+              }
+              className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-surface border border-border hover:border-primary-500/50 text-gray-200 hover:text-primary-300 font-medium text-sm transition-colors whitespace-nowrap"
+            >
+              <Wrench className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <span>{ctaCopy.secondary}</span>
+            </Link>
+          </div>
+
           <div className="mt-8 pt-6 border-t border-border/40 flex items-center justify-between text-xs sm:text-sm text-muted-foreground">
             <div className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-full bg-primary-500/20 flex items-center justify-center text-primary-400 font-bold">

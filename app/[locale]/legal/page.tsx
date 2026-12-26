@@ -13,34 +13,62 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const seo = getSeoMetadata(locale, "/legal");
-  const isFr = locale === "fr";
-  const isEs = locale === "es";
-  const isZh = locale === "zh";
 
-  const title = isFr
-    ? "Mentions Légales"
-    : isEs
-    ? "Aviso Legal"
-    : isZh
-    ? "法律声明与知识产权保护"
-    : "Legal Notice";
-
-  const description = isFr
-    ? "Mentions légales, identification de l'éditeur, hébergement Cloudflare et GitHub, et marques déposées de CineRename."
-    : isEs
-    ? "Aviso legal, información sobre el editor, infraestructura de alojamiento y marcas registradas de CineRename."
-    : isZh
-    ? "CineRename 网站法律声明：包含主办方企业信息、独立开发者资质、全球 Cloudflare 托管网络、软件著作权与知识产权合规保护说明。"
-    : "Legal notice, company publisher identity, hosting infrastructure, and trademarks for CineRename — the privacy-first media organizer.";
+  const meta = {
+    fr: {
+      title: "Mentions Légales",
+      description:
+        "Mentions légales, identification de l'éditeur, hébergement Cloudflare et GitHub, et marques déposées de CineRename.",
+    },
+    es: {
+      title: "Aviso Legal",
+      description:
+        "Aviso legal, información sobre el editor, infraestructura de alojamiento y marcas registradas de CineRename.",
+    },
+    zh: {
+      title: "法律声明与知识产权保护",
+      description:
+        "CineRename 网站法律声明：包含主办方企业信息、独立开发者资质、全球 Cloudflare 托管网络、软件著作权与知识产权合规保护说明。",
+    },
+    de: {
+      title: "Impressum & Rechtliche Hinweise",
+      description:
+        "Impressum, Angaben zum Herausgeber, Hosting-Infrastruktur (Cloudflare und GitHub) sowie Markenhinweise zu CineRename.",
+    },
+    pt: {
+      title: "Aviso Legal",
+      description:
+        "Aviso legal, identificação do editor, infraestrutura de hospedagem (Cloudflare e GitHub) e marcas registradas do CineRename.",
+    },
+    it: {
+      title: "Note Legali",
+      description:
+        "Note legali, identificazione dell'editore, infrastruttura di hosting (Cloudflare e GitHub) e marchi registrati di CineRename.",
+    },
+    ja: {
+      title: "法的表記・特定商取引に関するご案内",
+      description:
+        "CineRename の運営者情報、Cloudflare および GitHub のホスティング基盤、知的財産権および商標に関する法的表記。",
+    },
+    en: {
+      title: "Legal Notice",
+      description:
+        "Legal notice, company publisher identity, hosting infrastructure, and trademarks for CineRename — the privacy-first media organizer.",
+    },
+  }[locale as "fr" | "es" | "zh" | "de" | "pt" | "it" | "ja"] ?? {
+    title: "Legal Notice",
+    description:
+      "Legal notice, company publisher identity, hosting infrastructure, and trademarks for CineRename — the privacy-first media organizer.",
+  };
 
   return {
-    title: formatMetaTitle(title),
-    description,
+    title: formatMetaTitle(meta.title),
+    description: meta.description,
     alternates: seo.alternates,
     ...getSocialMetadata({
       locale,
-      title,
-      description,
+      title: meta.title,
+      description: meta.description,
       url: seo.url,
     }),
   };
@@ -49,6 +77,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function LegalPage({ params }: Props) {
   const { locale } = await params;
   const siteUrl = getSiteUrl();
+
+  const enLabels = {
+    home: "Home",
+    title: "Legal Notice",
+    effectiveDate: "Effective Date: April 2026",
+    editor: "Website Editor",
+    company: "Company:",
+    legalStatus: "Legal status:",
+    legalStatusValue: "Sole proprietorship (Auto-entrepreneur)",
+    address: "Professional Address:",
+    director: "Publication Director",
+    name: "Name:",
+    hosting: "Hosting",
+    hostingIntro: `The website ${siteUrl} is hosted on:`,
+    binariesIntro: "Software binaries are hosted on:",
+    ip: "Intellectual Property",
+    ipText: "All content on this website, including text, images, graphics, and logos, is the exclusive property of the CineRename project unless otherwise stated. Any reproduction, distribution, or use without prior written permission is prohibited.",
+    trademarks: "Trademarks",
+    trademarksText: "Plex, Jellyfin, Emby, TheTVDB, TVmaze and OpenSubtitles are trademarks of their respective owners. CineRename is an independent project and is not endorsed by or affiliated with these companies.",
+    contact: "Contact",
+    contactIntro: "For any inquiries, contact us at ",
+  };
 
   const labels = {
     fr: {
@@ -114,48 +164,92 @@ export default async function LegalPage({ params }: Props) {
       contact: "联络方式",
       contactIntro: "如有任何法律或商务咨询，请发送邮件至 ",
     },
-    en: {
-      home: "Home",
-      title: "Legal Notice",
-      effectiveDate: "Effective Date: April 2026",
-      editor: "Website Editor",
-      company: "Company:",
-      legalStatus: "Legal status:",
-      legalStatusValue: "Sole proprietorship (Auto-entrepreneur)",
-      address: "Professional Address:",
-      director: "Publication Director",
+    de: {
+      home: "Startseite",
+      title: "Impressum",
+      effectiveDate: "Stand: April 2026",
+      editor: "Herausgeber der Website",
+      company: "Unternehmen:",
+      legalStatus: "Rechtsform:",
+      legalStatusValue: "Einzelunternehmen (französischer Auto-entrepreneur)",
+      address: "Geschäftsadresse:",
+      director: "Verantwortlicher für den Inhalt",
       name: "Name:",
       hosting: "Hosting",
-      hostingIntro: `The website ${siteUrl} is hosted on:`,
-      binariesIntro: "Software binaries are hosted on:",
-      ip: "Intellectual Property",
-      ipText: "All content on this website, including text, images, graphics, and logos, is the exclusive property of the CineRename project unless otherwise stated. Any reproduction, distribution, or use without prior written permission is prohibited.",
-      trademarks: "Trademarks",
-      trademarksText: "Plex, Jellyfin, Emby, TheTVDB, TVmaze and OpenSubtitles are trademarks of their respective owners. CineRename is an independent project and is not endorsed by or affiliated with these companies.",
-      contact: "Contact",
-      contactIntro: "For any inquiries, contact us at ",
+      hostingIntro: `Die Website ${siteUrl} wird gehostet auf:`,
+      binariesIntro: "Die Installationspakete der Software werden gehostet auf:",
+      ip: "Urheberrecht & Geistiges Eigentum",
+      ipText: "Alle Inhalte dieser Website, einschließlich Texte, Bilder, Grafiken und Logos, sind – sofern nicht anders angegeben – ausschließliches Eigentum des CineRename-Projekts. Jede Vervielfältigung, Verbreitung oder Nutzung ohne vorherige schriftliche Zustimmung ist untersagt.",
+      trademarks: "Marken",
+      trademarksText: "Plex, Jellyfin, Emby, TheTVDB, TVmaze und OpenSubtitles sind Marken ihrer jeweiligen Eigentümer. CineRename ist ein unabhängiges Projekt und steht in keiner Verbindung zu diesen Unternehmen.",
+      contact: "Kontakt",
+      contactIntro: "Für Anfragen erreichen Sie uns unter ",
     },
-  }[locale as "fr" | "es" | "zh"] || {
-    home: "Home",
-    title: "Legal Notice",
-    effectiveDate: "Effective Date: April 2026",
-    editor: "Website Editor",
-    company: "Company:",
-    legalStatus: "Legal status:",
-    legalStatusValue: "Sole proprietorship (Auto-entrepreneur)",
-    address: "Professional Address:",
-    director: "Publication Director",
-    name: "Name:",
-    hosting: "Hosting",
-    hostingIntro: `The website ${siteUrl} is hosted on:`,
-    binariesIntro: "Software binaries are hosted on:",
-    ip: "Intellectual Property",
-    ipText: "All content on this website, including text, images, graphics, and logos, is the exclusive property of the CineRename project unless otherwise stated. Any reproduction, distribution, or use without prior written permission is prohibited.",
-    trademarks: "Trademarks",
-    trademarksText: "Plex, Jellyfin, Emby, TheTVDB, TVmaze and OpenSubtitles are trademarks of their respective owners. CineRename is an independent project and is not endorsed by or affiliated with these companies.",
-    contact: "Contact",
-    contactIntro: "For any inquiries, contact us at ",
-  };
+    pt: {
+      home: "Início",
+      title: "Aviso Legal",
+      effectiveDate: "Data de vigência: Abril de 2026",
+      editor: "Editor do site",
+      company: "Empresa:",
+      legalStatus: "Natureza jurídica:",
+      legalStatusValue: "Empresário individual (Auto-entrepreneur na França)",
+      address: "Endereço profissional:",
+      director: "Diretor de publicação",
+      name: "Nome:",
+      hosting: "Hospedagem",
+      hostingIntro: `O site ${siteUrl} é hospedado em:`,
+      binariesIntro: "Os instaladores e binários do software são hospedados em:",
+      ip: "Propriedade intelectual",
+      ipText: "Todo o conteúdo deste site, incluindo textos, imagens, gráficos e logotipos, é propriedade exclusiva do projeto CineRename, salvo indicação em contrário. Qualquer reprodução, distribuição ou uso sem autorização prévia por escrito é proibido.",
+      trademarks: "Marcas registradas",
+      trademarksText: "Plex, Jellyfin, Emby, TheTVDB, TVmaze e OpenSubtitles são marcas registradas de seus respectivos proprietários. O CineRename é um projeto independente e não possui afiliação ou patrocínio dessas empresas.",
+      contact: "Contato",
+      contactIntro: "Para qualquer dúvida, entre em contato pelo e-mail ",
+    },
+    it: {
+      home: "Home",
+      title: "Note Legali",
+      effectiveDate: "Data di entrata in vigore: Aprile 2026",
+      editor: "Editore del sito",
+      company: "Impresa:",
+      legalStatus: "Forma giuridica:",
+      legalStatusValue: "Ditta individuale (Auto-entrepreneur in Francia)",
+      address: "Indirizzo professionale:",
+      director: "Direttore della pubblicazione",
+      name: "Nome:",
+      hosting: "Hosting",
+      hostingIntro: `Il sito web ${siteUrl} è ospitato su:`,
+      binariesIntro: "I pacchetti e i file binari del software sono ospitati su:",
+      ip: "Proprietà intellettuale",
+      ipText: "Tutti i contenuti di questo sito web, inclusi testi, immagini, grafica e loghi, sono di proprietà esclusiva del progetto CineRename salvo diversa indicazione. È vietata qualsiasi riproduzione, distribuzione o utilizzo senza previa autorizzazione scritta.",
+      trademarks: "Marchi registrati",
+      trademarksText: "Plex, Jellyfin, Emby, TheTVDB, TVmaze e OpenSubtitles sono marchi dei rispettivi proprietari. CineRename è un progetto indipendente non affiliato né sponsorizzato da tali aziende.",
+      contact: "Contatti",
+      contactIntro: "Per qualsiasi richiesta, scrivici a ",
+    },
+    ja: {
+      home: "ホーム",
+      title: "法的表記",
+      effectiveDate: "発効日：2026年4月",
+      editor: "サイト運営者",
+      company: "事業者：",
+      legalStatus: "事業形態：",
+      legalStatusValue: "個人事業主（フランス Auto-entrepreneur）",
+      address: "所在地：",
+      director: "運営責任者",
+      name: "氏名：",
+      hosting: "ホスティング",
+      hostingIntro: `本ウェブサイト ${siteUrl} は以下の基盤でホストされています：`,
+      binariesIntro: "ソフトウェアの配布バイナリは以下でホストされています：",
+      ip: "知的財産権",
+      ipText: "特段の記載がない限り、本ウェブサイトに掲載されている文章、画像、グラフィック、ロゴなどのすべてのコンテンツは CineRename プロジェクトに帰属します。事前の書面による許可なく複製・転載・配布することを禁じます。",
+      trademarks: "商標について",
+      trademarksText: "Plex、Jellyfin、Emby、TheTVDB、TVmaze および OpenSubtitles は各所有者の商標です。CineRename は独立したプロジェクトであり、これらの企業による提携・推奨を受けたものではありません。",
+      contact: "お問い合わせ",
+      contactIntro: "お問い合わせは以下のメールアドレスまでご連絡ください：",
+    },
+    en: enLabels,
+  }[locale as "fr" | "es" | "zh" | "de" | "pt" | "it" | "ja"] ?? enLabels;
 
   const breadcrumbJsonLd = getSimpleBreadcrumbJsonLd({
     locale,

@@ -13,34 +13,62 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const seo = getSeoMetadata(locale, "/privacy");
-  const isFr = locale === "fr";
-  const isEs = locale === "es";
-  const isZh = locale === "zh";
 
-  const title = isFr
-    ? "Politique de confidentialité"
-    : isEs
-    ? "Política de Privacidad y Protección de Datos"
-    : isZh
-    ? "隐私安全政策与数据保护"
-    : "Privacy Policy";
-
-  const description = isFr
-    ? "Politique de confidentialité de CineRename : traitement 100% local, aucun envoi de vos fichiers vidéo, respect strict de votre vie privée."
-    : isEs
-    ? "Política de privacidad de CineRename: procesamiento 100% local en tu dispositivo, sin subida de archivos ni rastreo de datos personales."
-    : isZh
-    ? "CineRename 官方隐私政策：软件采用 100% 本地处理技术，绝不上传媒体库视频或收集用户个人数据，保护您的数字生活与个人隐私。"
-    : "CineRename Privacy Policy: 100% local video processing, zero media uploads or personal data tracking.";
+  const meta = {
+    fr: {
+      title: "Politique de confidentialité",
+      description:
+        "Politique de confidentialité de CineRename : traitement 100% local, aucun envoi de vos fichiers vidéo, respect strict de votre vie privée.",
+    },
+    es: {
+      title: "Política de Privacidad y Protección de Datos",
+      description:
+        "Política de privacidad de CineRename: procesamiento 100% local en tu dispositivo, sin subida de archivos ni rastreo de datos personales.",
+    },
+    zh: {
+      title: "隐私安全政策与数据保护",
+      description:
+        "CineRename 官方隐私政策：软件采用 100% 本地处理技术，绝不上传媒体库视频或收集用户个人数据，保护您的数字生活与个人隐私。",
+    },
+    de: {
+      title: "Datenschutzerklärung",
+      description:
+        "Datenschutzerklärung von CineRename: 100 % lokale Videoverarbeitung ohne Medien-Uploads und ohne Tracking persönlicher Bibliotheksdaten.",
+    },
+    pt: {
+      title: "Política de Privacidade",
+      description:
+        "Política de Privacidade do CineRename: processamento 100% local no seu dispositivo, sem envio de vídeos ou rastreamento dos seus arquivos.",
+    },
+    it: {
+      title: "Informativa sulla Privacy",
+      description:
+        "Informativa sulla privacy di CineRename: elaborazione 100% locale sul dispositivo, nessun caricamento dei file video e nessun tracciamento della libreria.",
+    },
+    ja: {
+      title: "プライバシーポリシー",
+      description:
+        "CineRenameのプライバシーポリシー：動画ファイルは100%ローカルで処理され、メディアのアップロードや個人ライブラリ情報の追跡は一切行いません。",
+    },
+    en: {
+      title: "Privacy Policy",
+      description:
+        "CineRename Privacy Policy: 100% local video processing, zero media uploads or personal data tracking.",
+    },
+  }[locale as "fr" | "es" | "zh" | "de" | "pt" | "it" | "ja"] ?? {
+    title: "Privacy Policy",
+    description:
+      "CineRename Privacy Policy: 100% local video processing, zero media uploads or personal data tracking.",
+  };
 
   return {
-    title: formatMetaTitle(title),
-    description,
+    title: formatMetaTitle(meta.title),
+    description: meta.description,
     alternates: seo.alternates,
     ...getSocialMetadata({
       locale,
-      title,
-      description,
+      title: meta.title,
+      description: meta.description,
       url: seo.url,
     }),
   };
@@ -48,6 +76,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function PrivacyPage({ params }: Props) {
   const { locale } = await params;
+
+  const enLabels = {
+    home: "Home",
+    title: "Privacy Policy",
+    effectiveDate: "Effective Date: April 2026",
+    intro: "We respect your privacy. This Privacy Policy explains how we handle your data when you use the CineRename Website and Software.",
+    s1: "1. Information We Collect",
+    purchaseTitle: "Purchase Information",
+    purchaseText: "When you buy a CineRename license, our payment processor (LemonSqueezy) collects your name, email, and payment details to process the transaction. We do not store your payment data.",
+    analyticsTitle: "Analytics & Telemetry",
+    analyticsText: "We use PostHog (privacy-friendly product analytics) to understand how the website and desktop application are used. The application collects basic, anonymous usage telemetry (such as app launches, feature interactions, and errors) to help us improve the software. We do NOT track, collect, or upload any information about your media files or file paths. No personally identifiable information is sold to third parties.",
+    s2: "2. Information We Do Not Collect (100% Local Processing)",
+    localText: "CineRename processes your video files entirely on your computer. We do not upload, store, or access your media files. Other than the basic anonymous telemetry mentioned above, the application only contacts public metadata APIs (TheTVDB, TVmaze, AniList, Kitsu, OpenSubtitles) to retrieve titles and subtitles for the files you choose to process.",
+    s3: "3. How We Use Your Information",
+    use1: "To deliver your license key and provide support.",
+    use2: "To communicate important updates or product improvements.",
+    s4: "4. Your Choices",
+    choicesText: "You may request deletion of your personal data or unsubscribe from communications by contacting us.",
+    s5: "5. Contact",
+    contactIntro: "If you have questions about your privacy, contact us at ",
+  };
 
   const labels = {
     fr: {
@@ -110,46 +159,88 @@ export default async function PrivacyPage({ params }: Props) {
       s5: "5. 隐私联络",
       contactIntro: "如有任何隐私相关疑问，请随时发送邮件至 ",
     },
-    en: {
-      home: "Home",
-      title: "Privacy Policy",
-      effectiveDate: "Effective Date: April 2026",
-      intro: "We respect your privacy. This Privacy Policy explains how we handle your data when you use the CineRename Website and Software.",
-      s1: "1. Information We Collect",
-      purchaseTitle: "Purchase Information",
-      purchaseText: "When you buy a CineRename license, our payment processor (LemonSqueezy) collects your name, email, and payment details to process the transaction. We do not store your payment data.",
-      analyticsTitle: "Analytics & Telemetry",
-      analyticsText: "We use PostHog (privacy-friendly product analytics) to understand how the website and desktop application are used. The application collects basic, anonymous usage telemetry (such as app launches, feature interactions, and errors) to help us improve the software. We do NOT track, collect, or upload any information about your media files or file paths. No personally identifiable information is sold to third parties.",
-      s2: "2. Information We Do Not Collect (100% Local Processing)",
-      localText: "CineRename processes your video files entirely on your computer. We do not upload, store, or access your media files. Other than the basic anonymous telemetry mentioned above, the application only contacts public metadata APIs (TheTVDB, TVmaze, AniList, Kitsu, OpenSubtitles) to retrieve titles and subtitles for the files you choose to process.",
-      s3: "3. How We Use Your Information",
-      use1: "To deliver your license key and provide support.",
-      use2: "To communicate important updates or product improvements.",
-      s4: "4. Your Choices",
-      choicesText: "You may request deletion of your personal data or unsubscribe from communications by contacting us.",
-      s5: "5. Contact",
-      contactIntro: "If you have questions about your privacy, contact us at ",
+    de: {
+      home: "Startseite",
+      title: "Datenschutzerklärung",
+      effectiveDate: "Stand: April 2026",
+      intro: "Wir respektieren Ihre Privatsphäre. Diese Datenschutzerklärung erläutert, wie Ihre Daten bei der Nutzung der CineRename-Website und der CineRename-Software verarbeitet werden.",
+      s1: "1. Welche Daten wir erheben",
+      purchaseTitle: "Kaufinformationen",
+      purchaseText: "Wenn Sie eine CineRename-Lizenz erwerben, verarbeitet unser Zahlungsdienstleister (LemonSqueezy) Ihren Namen, Ihre E-Mail-Adresse und Ihre Zahlungsdaten zur Abwicklung der Transaktion. Wir speichern niemals Ihre Zahlungs- oder Bankdaten.",
+      analyticsTitle: "Anonyme Analysen & Telemetrie",
+      analyticsText: "Wir nutzen PostHog (datenschutzfreundliche Produktanalyse), um die Nutzung der Website und der Desktop-Anwendung besser zu verstehen. Die App erfasst grundlegende, anonyme Nutzungsdaten (z. B. App-Starts, genutzte Funktionen und Fehlerberichte), um die Software zu verbessern. Wir erfassen, verfolgen oder übertragen NIEMALS Informationen über Ihre Mediendateien, Titel oder Dateipfade. Es werden keine personenbezogenen Daten an Dritte verkauft.",
+      s2: "2. Daten, die wir NICHT erheben (100 % lokale Verarbeitung)",
+      localText: "CineRename verarbeitet Ihre Videodateien vollständig lokal auf Ihrem Computer. Es werden keine Mediendateien hochgeladen, gespeichert oder eingesehen. Abgesehen von der oben genannten anonymen Telemetrie kontaktiert die Anwendung ausschließlich öffentliche Metadaten-APIs (TheTVDB, TVmaze, AniList, Kitsu, OpenSubtitles), um Titel und Untertitel für die von Ihnen ausgewählten Dateien abzurufen.",
+      s3: "3. Verwendung Ihrer Informationen",
+      use1: "Zur Bereitstellung Ihres Lizenzschlüssels und für technischen Support.",
+      use2: "Zur Information über wichtige Updates und Produktverbesserungen.",
+      s4: "4. Ihre Rechte",
+      choicesText: "Sie können jederzeit die Löschung Ihrer personenbezogenen Daten verlangen oder sich von Mitteilungen abmelden, indem Sie uns kontaktieren.",
+      s5: "5. Kontakt",
+      contactIntro: "Bei Fragen zum Datenschutz erreichen Sie uns unter ",
     },
-  }[locale as "fr" | "es" | "zh"] || {
-    home: "Home",
-    title: "Privacy Policy",
-    effectiveDate: "Effective Date: April 2026",
-    intro: "We respect your privacy. This Privacy Policy explains how we handle your data when you use the CineRename Website and Software.",
-    s1: "1. Information We Collect",
-    purchaseTitle: "Purchase Information",
-    purchaseText: "When you buy a CineRename license, our payment processor (LemonSqueezy) collects your name, email, and payment details to process the transaction. We do not store your payment data.",
-    analyticsTitle: "Analytics & Telemetry",
-    analyticsText: "We use PostHog (privacy-friendly product analytics) to understand how the website and desktop application are used. The application collects basic, anonymous usage telemetry (such as app launches, feature interactions, and errors) to help us improve the software. We do NOT track, collect, or upload any information about your media files or file paths. No personally identifiable information is sold to third parties.",
-    s2: "2. Information We Do Not Collect (100% Local Processing)",
-    localText: "CineRename processes your video files entirely on your computer. We do not upload, store, or access your media files. Other than the basic anonymous telemetry mentioned above, the application only contacts public metadata APIs (TheTVDB, TVmaze, AniList, Kitsu, OpenSubtitles) to retrieve titles and subtitles for the files you choose to process.",
-    s3: "3. How We Use Your Information",
-    use1: "To deliver your license key and provide support.",
-    use2: "To communicate important updates or product improvements.",
-    s4: "4. Your Choices",
-    choicesText: "You may request deletion of your personal data or unsubscribe from communications by contacting us.",
-    s5: "5. Contact",
-    contactIntro: "If you have questions about your privacy, contact us at ",
-  };
+    pt: {
+      home: "Início",
+      title: "Política de Privacidade",
+      effectiveDate: "Data de vigência: Abril de 2026",
+      intro: "Respeitamos a sua privacidade. Esta Política de Privacidade explica como os seus dados são tratados quando você utiliza o site e o software CineRename.",
+      s1: "1. Informações que coletamos",
+      purchaseTitle: "Informações de compra",
+      purchaseText: "Ao adquirir uma licença do CineRename, nosso processador de pagamentos (LemonSqueezy) coleta seu nome, e-mail e dados de pagamento para concluir a transação. Nós nunca armazenamos seus dados bancários ou de cartão.",
+      analyticsTitle: "Análises e telemetria anônima",
+      analyticsText: "Usamos o PostHog (análise de produto focada em privacidade) para entender como o site e o aplicativo desktop são utilizados. O aplicativo coleta telemetria básica e anônima de uso (como inicializações, recursos usados e relatórios de erro) para melhorar o software. NUNCA rastreamos, coletamos ou enviamos qualquer informação sobre seus arquivos de mídia ou caminhos de pastas. Nenhum dado pessoal é vendido a terceiros.",
+      s2: "2. Informações que NÃO coletamos (Processamento 100% local)",
+      localText: "O CineRename processa seus arquivos de vídeo inteiramente no seu computador. Nenhum arquivo multimídia é enviado para a nuvem ou acessado por nós. Além da telemetria anônima mencionada acima, o aplicativo consulta apenas APIs públicas de metadados (TheTVDB, TVmaze, AniList, Kitsu, OpenSubtitles) para buscar títulos e legendas dos arquivos que você escolher processar.",
+      s3: "3. Como usamos suas informações",
+      use1: "Para entregar sua chave de licença Pro e oferecer suporte técnico.",
+      use2: "Para comunicar atualizações importantes e melhorias no produto.",
+      s4: "4. Seus direitos",
+      choicesText: "Você pode solicitar a exclusão dos seus dados pessoais ou cancelar o recebimento de comunicações a qualquer momento entrando em contato conosco.",
+      s5: "5. Contato",
+      contactIntro: "Se tiver dúvidas sobre sua privacidade, entre em contato pelo e-mail ",
+    },
+    it: {
+      home: "Home",
+      title: "Informativa sulla Privacy",
+      effectiveDate: "Data di entrata in vigore: Aprile 2026",
+      intro: "Rispettiamo la tua privacy. Questa Informativa sulla Privacy spiega come vengono trattati i tuoi dati quando utilizzi il sito web e il software CineRename.",
+      s1: "1. Informazioni che raccogliamo",
+      purchaseTitle: "Informazioni di acquisto",
+      purchaseText: "Quando acquisti una licenza CineRename, il nostro gestore di pagamenti (LemonSqueezy) raccoglie nome, email e dati di pagamento per elaborare la transazione. Non memorizziamo mai i tuoi dati di pagamento o bancari.",
+      analyticsTitle: "Analisi e telemetria anonima",
+      analyticsText: "Utilizziamo PostHog (analisi di prodotto rispettosa della privacy) per comprendere come vengono usati il sito web e l'applicazione desktop. L'app raccoglie telemetria di utilizzo di base e anonima (come avvii dell'app, funzionalità utilizzate e segnalazioni di errore) per migliorare il software. Non tracciamo, raccogliamo né carichiamo MAI informazioni sui tuoi file multimediali o sui percorsi delle cartelle. Nessun dato personale viene venduto a terzi.",
+      s2: "2. Informazioni che NON raccogliamo (Elaborazione 100% locale)",
+      localText: "CineRename elabora i tuoi file video interamente sul tuo computer. Nessun file multimediale viene caricato, archiviato o esaminato sui nostri server. Oltre alla telemetria anonima sopra indicata, l'applicazione contatta esclusivamente API pubbliche di metadati (TheTVDB, TVmaze, AniList, Kitsu, OpenSubtitles) per recuperare titoli e sottotitoli dei file che scegli di rinominare.",
+      s3: "3. Come utilizziamo le tue informazioni",
+      use1: "Per inviarti la chiave di licenza Pro e fornire assistenza tecnica.",
+      use2: "Per comunicarti aggiornamenti importanti e miglioramenti del prodotto.",
+      s4: "4. I tuoi diritti",
+      choicesText: "Puoi richiedere la cancellazione dei tuoi dati personali o disiscriverti dalle comunicazioni in qualsiasi momento contattandoci.",
+      s5: "5. Contatti",
+      contactIntro: "Per qualsiasi domanda relativa alla privacy, scrivici a ",
+    },
+    ja: {
+      home: "ホーム",
+      title: "プライバシーポリシー",
+      effectiveDate: "発効日：2026年4月",
+      intro: "私たちはお客様のプライバシーを尊重します。本プライバシーポリシーでは、CineRename のウェブサイトおよびソフトウェアをご利用いただく際のデータの取り扱いについて説明します。",
+      s1: "1. 収集する情報",
+      purchaseTitle: "購入に関する情報",
+      purchaseText: "CineRename のライセンスをご購入いただく際、決済代行サービス（LemonSqueezy）が取引処理のためにお名前、メールアドレス、決済情報を収集します。当社がクレジットカードや銀行口座情報を保存することはありません。",
+      analyticsTitle: "匿名テレメトリおよび分析",
+      analyticsText: "ウェブサイトとデスクトップアプリの利用状況を把握し品質を向上させるため、プライバシーに配慮した分析ツール（PostHog）を使用しています。アプリは起動回数、機能の利用状況、エラー報告などの基本的な匿名テレメトリのみを送信します。お客様の動画ファイル、タイトル、フォルダ構成などの情報を収集・追跡・アップロードすることは一切ありません。また、個人情報を第三者へ販売することもありません。",
+      s2: "2. 収集しない情報（100% ローカル処理）",
+      localText: "CineRename はすべての動画ファイルをお使いのコンピューター上でローカル処理します。メディアファイルがクラウドへアップロードされたり保存されたりすることはありません。上記の基本的な匿名テレメトリを除き、アプリが外部通信を行うのは、選択した作品のタイトルや字幕を取得するための公開メタデータ API（TheTVDB、TVmaze、AniList、Kitsu、OpenSubtitles）のみです。",
+      s3: "3. 情報の利用目的",
+      use1: "Pro ライセンスキーの発行および技術サポートの提供のため。",
+      use2: "重要なアップデートや製品改善のお知らせをお届けするため。",
+      s4: "4. お客様の権利",
+      choicesText: "お問い合わせいただくことで、個人データの削除依頼やご案内メールの配信停止をいつでも行うことができます。",
+      s5: "5. お問い合わせ",
+      contactIntro: "プライバシーに関するご質問は、以下のメールアドレスまでご連絡ください：",
+    },
+    en: enLabels,
+  }[locale as "fr" | "es" | "zh" | "de" | "pt" | "it" | "ja"] ?? enLabels;
 
   const siteUrl = getSiteUrl();
   const breadcrumbJsonLd = getSimpleBreadcrumbJsonLd({

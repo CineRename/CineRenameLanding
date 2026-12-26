@@ -50,7 +50,7 @@ export default async function DownloadLinuxPage({ params }: Props) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "CineRename", item: baseUrl },
-      { "@type": "ListItem", position: 2, name: locale === "fr" ? "Télécharger" : locale === "es" ? "Descargar" : locale === "zh" ? "下载" : "Download", item: `${baseUrl}/download` },
+      { "@type": "ListItem", position: 2, name: ({ fr: "Télécharger", es: "Descargar", zh: "下载", de: "Herunterladen", pt: "Baixar", it: "Scarica", ja: "ダウンロード" }[locale] ?? "Download"), item: `${baseUrl}/download` },
       { "@type": "ListItem", position: 3, name: content.breadcrumbLabel, item: seo.url },
     ],
   };

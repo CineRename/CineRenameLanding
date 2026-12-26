@@ -13,34 +13,62 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const seo = getSeoMetadata(locale, "/refund");
-  const isFr = locale === "fr";
-  const isEs = locale === "es";
-  const isZh = locale === "zh";
 
-  const title = isFr
-    ? "Politique de Remboursement"
-    : isEs
-    ? "Política de Reembolso y Garantía de 14 Días"
-    : isZh
-    ? "退款政策与 14 天退款保证"
-    : "Refund Policy and 14-Day Guarantee";
-
-  const description = isFr
-    ? "Garantie satisfait ou remboursé de 14 jours pour CineRename Pro : modalités de demande et conditions."
-    : isEs
-    ? "Garantía de reembolso de 14 días para CineRename Pro: conozca los términos, condiciones y el proceso ágil de solicitud sin complicaciones."
-    : isZh
-    ? "CineRename Pro 购买无后顾之忧：提供 14 天内无条件全额退款保证，详细了解退款申请资格、凭据要求与快速原路返还审核处理流程。"
-    : "14-day money-back guarantee policy for CineRename Pro licenses: learn about refund eligibility, terms, and our fast hassle-free process.";
+  const meta = {
+    fr: {
+      title: "Politique de Remboursement",
+      description:
+        "Garantie satisfait ou remboursé de 14 jours pour CineRename Pro : modalités de demande et conditions.",
+    },
+    es: {
+      title: "Política de Reembolso y Garantía de 14 Días",
+      description:
+        "Garantía de reembolso de 14 días para CineRename Pro: conozca los términos, condiciones y el proceso ágil de solicitud sin complicaciones.",
+    },
+    zh: {
+      title: "退款政策与 14 天退款保证",
+      description:
+        "CineRename Pro 购买无后顾之忧：提供 14 天内无条件全额退款保证，详细了解退款申请资格、凭据要求与快速原路返还审核处理流程。",
+    },
+    de: {
+      title: "Rückerstattungsrichtlinie & 14-Tage-Garantie",
+      description:
+        "14-Tage-Geld-zurück-Garantie für CineRename Pro: Voraussetzungen, Ablauf und unkomplizierte Rückerstattung über LemonSqueezy.",
+    },
+    pt: {
+      title: "Política de Reembolso e Garantia de 14 Dias",
+      description:
+        "Garantia de reembolso de 14 dias para licenças CineRename Pro: conheça as condições e o processo simples de solicitação.",
+    },
+    it: {
+      title: "Politica di Rimborso e Garanzia di 14 Giorni",
+      description:
+        "Garanzia soddisfatti o rimborsati di 14 giorni per le licenze CineRename Pro: requisiti, condizioni e procedura semplice di rimborso.",
+    },
+    ja: {
+      title: "返金ポリシーと14日間返金保証",
+      description:
+        "CineRename Pro ライセンスの14日間返金保証ポリシー：対象条件、LemonSqueezy 経由の申請手順、返金方法をご案内します。",
+    },
+    en: {
+      title: "Refund Policy and 14-Day Guarantee",
+      description:
+        "14-day money-back guarantee policy for CineRename Pro licenses: learn about refund eligibility, terms, and our fast hassle-free process.",
+    },
+  }[locale as "fr" | "es" | "zh" | "de" | "pt" | "it" | "ja"] ?? {
+    title: "Refund Policy and 14-Day Guarantee",
+    description:
+      "14-day money-back guarantee policy for CineRename Pro licenses: learn about refund eligibility, terms, and our fast hassle-free process.",
+  };
 
   return {
-    title: formatMetaTitle(title),
-    description,
+    title: formatMetaTitle(meta.title),
+    description: meta.description,
     alternates: seo.alternates,
     ...getSocialMetadata({
       locale,
-      title,
-      description,
+      title: meta.title,
+      description: meta.description,
       url: seo.url,
     }),
   };
@@ -48,6 +76,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function RefundPage({ params }: Props) {
   const { locale } = await params;
+
+  const enLabels = {
+    home: "Home",
+    title: "Refund Policy",
+    effectiveDate: "Effective Date: April 2026",
+    intro: "We want you to feel confident when purchasing a CineRename Pro license.",
+    guaranteeTitle: "14-Day Money-Back Guarantee",
+    g1: "You may request a full refund within 14 days of purchase if you are not satisfied, no questions asked.",
+    g2: "Refund requests can be submitted directly via the link on your LemonSqueezy receipt.",
+    g3: "Refunds will be issued directly to your original payment method.",
+    g4: "After 14 days, all sales are final.",
+    freeNote: "The free version of CineRename remains fully usable without a purchase, so you can always evaluate the app before considering a Pro license.",
+    contactTitle: "Contact Us",
+    contactIntro: "For any questions about refunds, contact us at ",
+  };
 
   const labels = {
     fr: {
@@ -92,34 +135,64 @@ export default async function RefundPage({ params }: Props) {
       contactTitle: "联系支持",
       contactIntro: "如有关于退款或账单的任何问题，请发送邮件至 ",
     },
-    en: {
-      home: "Home",
-      title: "Refund Policy",
-      effectiveDate: "Effective Date: April 2026",
-      intro: "We want you to feel confident when purchasing a CineRename Pro license.",
-      guaranteeTitle: "14-Day Money-Back Guarantee",
-      g1: "You may request a full refund within 14 days of purchase if you are not satisfied, no questions asked.",
-      g2: "Refund requests can be submitted directly via the link on your LemonSqueezy receipt.",
-      g3: "Refunds will be issued directly to your original payment method.",
-      g4: "After 14 days, all sales are final.",
-      freeNote: "The free version of CineRename remains fully usable without a purchase, so you can always evaluate the app before considering a Pro license.",
-      contactTitle: "Contact Us",
-      contactIntro: "For any questions about refunds, contact us at ",
+    de: {
+      home: "Startseite",
+      title: "Rückerstattungsrichtlinie",
+      effectiveDate: "Stand: April 2026",
+      intro: "Wir möchten, dass Sie Ihre CineRename-Pro-Lizenz mit voller Sicherheit erwerben können.",
+      guaranteeTitle: "14-Tage-Geld-zurück-Garantie",
+      g1: "Sie können innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen eine vollständige Rückerstattung beantragen.",
+      g2: "Rückerstattungsanfragen lassen sich direkt über den Link auf Ihrem LemonSqueezy-Beleg stellen.",
+      g3: "Die Rückerstattung erfolgt direkt auf die ursprünglich verwendete Zahlungsmethode.",
+      g4: "Nach Ablauf von 14 Tagen sind alle Käufe endgültig.",
+      freeNote: "Die kostenlose Version von CineRename bleibt jederzeit ohne Kauf nutzbar, sodass Sie die App vor dem Kauf einer Pro-Lizenz in Ruhe testen können.",
+      contactTitle: "Kontakt",
+      contactIntro: "Bei Fragen zu Rückerstattungen schreiben Sie uns bitte an ",
     },
-  }[locale as "fr" | "es" | "zh"] || {
-    home: "Home",
-    title: "Refund Policy",
-    effectiveDate: "Effective Date: April 2026",
-    intro: "We want you to feel confident when purchasing a CineRename Pro license.",
-    guaranteeTitle: "14-Day Money-Back Guarantee",
-    g1: "You may request a full refund within 14 days of purchase if you are not satisfied, no questions asked.",
-    g2: "Refund requests can be submitted directly via the link on your LemonSqueezy receipt.",
-    g3: "Refunds will be issued directly to your original payment method.",
-    g4: "After 14 days, all sales are final.",
-    freeNote: "The free version of CineRename remains fully usable without a purchase, so you can always evaluate the app before considering a Pro license.",
-    contactTitle: "Contact Us",
-    contactIntro: "For any questions about refunds, contact us at ",
-  };
+    pt: {
+      home: "Início",
+      title: "Política de Reembolso",
+      effectiveDate: "Data de vigência: Abril de 2026",
+      intro: "Queremos que você adquira sua licença do CineRename Pro com total tranquilidade.",
+      guaranteeTitle: "Garantia de reembolso de 14 dias",
+      g1: "Você pode solicitar reembolso integral em até 14 dias após a compra caso não fique satisfeito, sem burocracia.",
+      g2: "A solicitação de reembolso pode ser feita diretamente pelo link presente no seu recibo da LemonSqueezy.",
+      g3: "O valor é estornado diretamente para o seu método de pagamento original.",
+      g4: "Após 14 dias, todas as compras são definitivas.",
+      freeNote: "A versão gratuita do CineRename continua utilizável sem necessidade de compra, permitindo testar o aplicativo antes de optar por uma licença Pro.",
+      contactTitle: "Fale conosco",
+      contactIntro: "Para dúvidas sobre reembolsos ou cobranças, escreva para ",
+    },
+    it: {
+      home: "Home",
+      title: "Politica di Rimborso",
+      effectiveDate: "Data di entrata in vigore: Aprile 2026",
+      intro: "Desideriamo che tu possa acquistare la licenza CineRename Pro in totale serenità.",
+      guaranteeTitle: "Garanzia soddisfatti o rimborsati di 14 giorni",
+      g1: "Puoi richiedere un rimborso completo entro 14 giorni dall'acquisto se non sei soddisfatto, senza alcuna giustificazione.",
+      g2: "Le richieste di rimborso possono essere inviate direttamente tramite il link presente nella ricevuta LemonSqueezy.",
+      g3: "Il rimborso viene riaccreditato direttamente sul metodo di pagamento originale.",
+      g4: "Trascorsi 14 giorni, l'acquisto diventa definitivo.",
+      freeNote: "La versione gratuita di CineRename resta sempre utilizzabile senza acquisto, così puoi valutare l'app prima di passare a una licenza Pro.",
+      contactTitle: "Contattaci",
+      contactIntro: "Per qualsiasi domanda sui rimborsi, contattaci all'indirizzo ",
+    },
+    ja: {
+      home: "ホーム",
+      title: "返金ポリシー",
+      effectiveDate: "発効日：2026年4月",
+      intro: "CineRename Pro ライセンスを安心してご購入いただけるよう、明確な返金保証をご用意しています。",
+      guaranteeTitle: "14日間返金保証",
+      g1: "ご満足いただけない場合、ご購入から14日以内であれば理由を問わず全額返金をご申請いただけます。",
+      g2: "返金申請は、LemonSqueezy の領収書メールに記載されたリンクから直接行えます。",
+      g3: "返金は元の決済方法へ直接払い戻されます。",
+      g4: "14日を経過した後は、すべての購入が確定となります。",
+      freeNote: "CineRename の無料版は購入なしで利用できるため、Pro ライセンスをご検討いただく前にいつでも動作をお試しいただけます。",
+      contactTitle: "お問い合わせ",
+      contactIntro: "返金に関するご質問は、以下のメールアドレスまでご連絡ください：",
+    },
+    en: enLabels,
+  }[locale as "fr" | "es" | "zh" | "de" | "pt" | "it" | "ja"] ?? enLabels;
 
   const siteUrl = getSiteUrl();
   const breadcrumbJsonLd = getSimpleBreadcrumbJsonLd({

@@ -8,6 +8,18 @@ Esta página enumera las versiones de CineRename de la más reciente a la más a
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.19
+
+Publicado el 2026-12-26.
+
+### Cambios destacados
+
+- Se mejoró la identificación en la primera importación para archivos de vídeo con títulos simples sin año ni etiquetas de release (como `Downloads/Inception.mkv` o `Movies/Arrival.mp4`), evitando que se bloqueen de inmediato y manteniendo protegidos los ripeos sin procesar y vídeos de cámara.
+- Se amplió la detección de carpetas internacionales de películas (`Movies`, `Films`, `Filme`, `Películas`, etc.) y temporadas (`S01`, `Staffel`, `Temporada`, `Stagione`, etc.), con uso del nombre de la carpeta padre para episodios simples (`Show/Episode 01.mkv`) y detección de ripeos MakeMKV (`title_t00.mkv`, `B1_t01.mkv`).
+- Se corrigió la comparación de títulos de metadatos para alfabetos no latinos (japonés, coreano, chino, cirílico, griego, árabe, etc.).
+- Se corrigió un bucle de reintento al renombrar en macOS (`rename_preview_source_changed`) actualizando automáticamente las huellas del archivo de origen tras un error de archivo modificado.
+- Se actualizaron las dependencias del frontend (`posthog-js` y `dompurify`) y se mejoró el diagnóstico de errores respetando la privacidad.
+
 ## CineRename v0.5.18
 
 Publicado el 2026-12-18.

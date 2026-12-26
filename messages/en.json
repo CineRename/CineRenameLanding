@@ -490,7 +490,7 @@
       "lifetime": {
         "title": "Pro lifetime",
         "originalPrice": "€40",
-        "price": "€30",
+        "price": "€35",
         "period": "lifetime",
         "badge": "Most popular",
         "earlyBird": "Launch offer",
@@ -714,7 +714,7 @@
     },
     "vsRenameflow": {
       "title": "CineRename vs RenameFlow: Native Desktop vs Browser (2026)",
-      "description": "Compare CineRename vs RenameFlow: native desktop & NAS power, background watched folders, subtitles, duplicate cleanup and €30 lifetime vs €69 browser tool."
+      "description": "Compare CineRename vs RenameFlow: native desktop & NAS power, background watched folders, subtitles, duplicate cleanup and €35 lifetime vs €69 browser tool."
     },
     "namingTool": {
       "title": "Free Plex & Jellyfin Filename Generator",
@@ -730,7 +730,7 @@
     },
     "vsGrandMediaStation": {
       "title": "CineRename vs Grand Media Station (2026)",
-      "description": "Compare CineRename vs Grand Media Station: native macOS and Docker/NAS support, €30 vs $149.99 lifetime pricing, 14-day refund guarantee, and Rust speed."
+      "description": "Compare CineRename vs Grand Media Station: native macOS and Docker/NAS support, €35 vs $149.99 lifetime pricing, 14-day refund guarantee, and Rust speed."
     },
     "guideFixMatches": {
       "title": "Fix Wrong Plex & Jellyfin Matches Guide",
@@ -770,7 +770,7 @@
     },
     "vsZush": {
       "title": "CineRename vs Zush — Dedicated Plex & Jellyfin Renamer",
-      "description": "Compare CineRename vs Zush: dedicated movie, TV & anime databases, Linux/Docker NAS support, subtitles, duplicate cleanup & €2/mo or €30 lifetime vs $10/mo AI."
+      "description": "Compare CineRename vs Zush: dedicated movie, TV & anime databases, Linux/Docker NAS support, subtitles, duplicate cleanup & €2/mo or €35 lifetime vs $10/mo AI."
     },
     "plexRenamer": {
       "title": "Plex File Renamer — Organize Movies & TV Shows",
@@ -2522,7 +2522,7 @@
   },
   "atAGlance": {
     "title": "CineRename at a glance",
-    "summary": "CineRename is the modern media renamer that automatically renames and organizes movies, TV series, anime and subtitles for Plex, Jellyfin, Emby and Kodi libraries. Built in Rust as a fast alternative to FileBot and tinyMediaManager, it processes your files entirely locally with zero upload, previews every change before touching a file, and keeps a one-click undo history. Runs on Windows, macOS, Linux, NAS and Docker. Free tier included, with Pro licenses at €2 per month (2 EUR), €5 per year or €30 for a lifetime license.",
+    "summary": "CineRename is the modern media renamer that automatically renames and organizes movies, TV series, anime and subtitles for Plex, Jellyfin, Emby and Kodi libraries. Built in Rust as a fast alternative to FileBot and tinyMediaManager, it processes your files entirely locally with zero upload, previews every change before touching a file, and keeps a one-click undo history. Runs on Windows, macOS, Linux, NAS and Docker. Free tier included, with Pro licenses at €2 per month (2 EUR), €5 per year or €35 for a lifetime license.",
     "facts": [
       {
         "label": "Category",
@@ -2550,7 +2550,7 @@
       },
       {
         "label": "Pricing",
-        "value": "Free tier (20 renames on day 1, then 2/day, plus 2 subtitle searches/day). Pro: €2/month, €5/year or €30 lifetime. 14-day money-back guarantee"
+        "value": "Free tier (20 renames on day 1, then 2/day, plus 2 subtitle searches/day). Pro: €2/month, €5/year or €35 lifetime. 14-day money-back guarantee"
       },
       {
         "label": "App languages",
@@ -2589,7 +2589,7 @@
       {
         "key": "price",
         "label": "Price & Licensing",
-        "cinerename": "Full free trial, then €2/mo, €5/yr or €30 lifetime (up to 20 devices)",
+        "cinerename": "Full free trial, then €2/mo, €5/yr or €35 lifetime (up to 20 devices)",
         "filebot": "$8 USD/yr or $80 USD lifetime ($79.99 on Windows/Mac Store)",
         "tinymediamanager": "Free (TMDB only) or Pro €12/yr (subscription only, no lifetime option)",
         "renameflow": "Free (15 files/day, 3 subtitles/mo), Pro €2.99/mo, €9.99/yr or €69 lifetime",
@@ -2689,7 +2689,7 @@
           "Direct poster & metadata visual preview before applying to disk",
           "Background watched folders and 1-click instant undo rollback",
           "Ready-to-use naming conventions for Plex, Jellyfin, Kodi & Emby",
-          "Full free trial, then €2/mo, €5/yr or only €30 lifetime (up to 20 devices)"
+          "Full free trial, then €2/mo, €5/yr or only €35 lifetime (up to 20 devices)"
         ]
       },
       "filebot": {
@@ -2773,7 +2773,7 @@
     },
     "verdict": {
       "title": "Our Verdict: Which alternative should you pick in 2026?",
-      "text": "If you need the best modern alternative to FileBot for Plex, Jellyfin, or Kodi, CineRename is the clear winner in 2026. It combines the blazing speed of native Rust, an intuitive visual interface, built-in subtitles and duplicate detection, and fair pricing (€30 lifetime with no recurring lock-in).",
+      "text": "If you need the best modern alternative to FileBot for Plex, Jellyfin, or Kodi, CineRename is the clear winner in 2026. It combines the blazing speed of native Rust, an intuitive visual interface, built-in subtitles and duplicate detection, and fair pricing (€35 lifetime with no recurring lock-in).",
       "cta": "Try CineRename for Free"
     },
     "faq": {
@@ -2807,7 +2807,7 @@
       "previewTitle": "Safe Preview & Instant Undo",
       "previewText": "Never risk corrupting thousands of files. Preview posters and metadata matches before touching disk, backed by 1-click transaction rollback.",
       "pricingTitle": "Fair Pricing & Lifetime License",
-      "pricingText": "FileBot charges $80 USD lifetime and RenameFlow asks €69. CineRename offers a full free trial, €2/mo, €5/yr, or €30 lifetime access for up to 20 devices.",
+      "pricingText": "FileBot charges $80 USD lifetime and RenameFlow asks €69. CineRename offers a full free trial, €2/mo, €5/yr, or €35 lifetime access for up to 20 devices.",
       "tableIntro": "Side-by-side comparison of the top 5 tools for movies, TV series, and anime.",
       "topPick": "Top Pick 2026",
       "detailTitle": "Detailed Analysis of the 5 Alternatives",
@@ -3476,7 +3476,7 @@
   "comparisonRenameflow": {
     "eyebrow": "Comparison",
     "title": "CineRename vs RenameFlow",
-    "subtitle": "RenameFlow runs inside a web browser using the File System Access API for €69 lifetime. CineRename is a fast native desktop and NAS app with background watched folders, subtitles, duplicate cleanup, and a €30 lifetime Pro option.",
+    "subtitle": "RenameFlow runs inside a web browser using the File System Access API for €69 lifetime. CineRename is a fast native desktop and NAS app with background watched folders, subtitles, duplicate cleanup, and a €35 lifetime Pro option.",
     "summary": {
       "cards": [
         {
@@ -3488,8 +3488,8 @@
           "description": "Browser tabs cannot watch folders in the background or run on a headless NAS. CineRename offers Watch Folders, CLI, and WebUI."
         },
         {
-          "title": "Fair Pricing (€30 vs €69 Lifetime)",
-          "description": "Try CineRename free, then pick €2/month, €5/year, or €30 lifetime for up to 20 devices — less than half RenameFlow's €69 lifetime tag."
+          "title": "Fair Pricing (€35 vs €69 Lifetime)",
+          "description": "Try CineRename free, then pick €2/month, €5/year, or €35 lifetime for up to 20 devices — about half RenameFlow's €69 lifetime tag."
         }
       ]
     },
@@ -3538,7 +3538,7 @@
         },
         {
           "label": "Pricing",
-          "cineRename": "Free tier + €2/mo, €5/yr, or €30 lifetime (up to 20 devices).",
+          "cineRename": "Free tier + €2/mo, €5/yr, or €35 lifetime (up to 20 devices).",
           "competitor": "Free tier + €69 lifetime license.",
           "tone": "warning",
           "highlight": true
@@ -3553,7 +3553,7 @@
             "Works independently of any browser — no Chrome/Edge requirement or sandbox permission prompts on Safari/Firefox Macs.",
             "Automate background library sorting with Watch Folders, CLI schedulers, Unraid, and Docker.",
             "Built-in duplicate video detector, OpenSubtitles subtitle syncing, and bit-rot checksum verification.",
-            "More flexible and affordable pricing (€2/mo, €5/yr, or €30 lifetime for up to 20 devices vs €69)."
+            "More flexible and affordable pricing (€2/mo, €5/yr, or €35 lifetime for up to 20 devices vs €69)."
           ]
         },
         {
@@ -3569,7 +3569,7 @@
     },
     "verdict": {
       "title": "The Verdict",
-      "description": "Browser-based renamers like RenameFlow are convenient for quick occasional batches in Chrome without installing an app. Once you manage real media libraries, want Safari/Mac freedom, background automation, NAS/Docker support, or full subtitle & duplicate tools — at less than half the lifetime price — CineRename is the clear upgrade."
+      "description": "Browser-based renamers like RenameFlow are convenient for quick occasional batches in Chrome without installing an app. Once you manage real media libraries, want Safari/Mac freedom, background automation, NAS/Docker support, or full subtitle & duplicate tools — at about half the lifetime price — CineRename is the clear upgrade."
     },
     "faq": {
       "title": "Frequently Asked Questions",
@@ -3584,7 +3584,7 @@
         },
         {
           "q": "How does CineRename licensing compare?",
-          "a": "You can try CineRename for free, or upgrade to Pro for €2/month, €5/year, or €30 lifetime covering up to 20 devices."
+          "a": "You can try CineRename for free, or upgrade to Pro for €2/month, €5/year, or €35 lifetime covering up to 20 devices."
         }
       ]
     },
@@ -3806,7 +3806,7 @@
   "comparisonGrandMediaStation": {
     "eyebrow": "Comparison",
     "title": "CineRename vs Grand Media Station",
-    "subtitle": "Grand Media Station is a Windows and Linux media suite priced at $7.99/month or $149.99 lifetime with no macOS or Docker build. CineRename delivers native Rust speed on Windows, macOS, Linux, Unraid, and Docker starting at €2/month or €30 lifetime.",
+    "subtitle": "Grand Media Station is a Windows and Linux media suite priced at $7.99/month or $149.99 lifetime with no macOS or Docker build. CineRename delivers native Rust speed on Windows, macOS, Linux, Unraid, and Docker starting at €2/month or €35 lifetime.",
     "summary": {
       "cards": [
         {
@@ -3814,8 +3814,8 @@
           "description": "Grand Media Station supports Windows and Linux desktop only. CineRename runs natively on macOS (Apple Silicon & Intel + Homebrew), Windows, Linux, NAS, Unraid, and Docker."
         },
         {
-          "title": "5x Cheaper Lifetime (€30 vs $149.99)",
-          "description": "CineRename Pro costs €2/month, €5/year, or €30 lifetime for up to 20 devices with a 14-day money-back guarantee, compared to $7.99/month or $149.99 lifetime with no refunds."
+          "title": "4x Cheaper Lifetime (€35 vs $149.99)",
+          "description": "CineRename Pro costs €2/month, €5/year, or €35 lifetime for up to 20 devices with a 14-day money-back guarantee, compared to $7.99/month or $149.99 lifetime with no refunds."
         },
         {
           "title": "Dedicated Anime & Scriptable Templates",
@@ -3840,7 +3840,7 @@
         },
         {
           "label": "Pricing & Refund Policy",
-          "cineRename": "Free tier + Pro at €2/mo, €5/yr, or €30 lifetime (up to 20 devices) with a 14-day money-back guarantee.",
+          "cineRename": "Free tier + Pro at €2/mo, €5/yr, or €35 lifetime (up to 20 devices) with a 14-day money-back guarantee.",
           "competitor": "Quota-bounded free trial + $7.99/month (3 devices) or $149.99 lifetime with no refunds after purchase.",
           "tone": "bad",
           "highlight": true
@@ -3881,7 +3881,7 @@
           "title": "Why choose CineRename:",
           "items": [
             "You use macOS (Apple Silicon or Intel), Unraid, Synology/QNAP NAS, or Docker containers.",
-            "You want fair, accessible pricing (€2/mo, €5/yr, or €30 lifetime for 20 devices) backed by a 14-day refund policy.",
+            "You want fair, accessible pricing (€2/mo, €5/yr, or €35 lifetime for 20 devices) backed by a 14-day refund policy.",
             "You organize anime libraries needing AniList/Kitsu matching and absolute episode order support.",
             "You prefer a fast, focused native Rust renamer without paying $150 for transcoding tools you already handle elsewhere."
           ]
@@ -3898,7 +3898,7 @@
     },
     "verdict": {
       "title": "The Verdict",
-      "description": "Grand Media Station bundles extra desktop utilities like GPU Whisper subtitle generation and transcoding, but skips macOS and Docker while charging $7.99/month or $149.99 lifetime without refunds. If you want a fast, cross-platform Rust renamer that runs on Windows, Mac, Linux, Unraid, and NAS with subtitles, duplicate cleanup, and 1-click undo at €30 lifetime, CineRename offers dramatically better value."
+      "description": "Grand Media Station bundles extra desktop utilities like GPU Whisper subtitle generation and transcoding, but skips macOS and Docker while charging $7.99/month or $149.99 lifetime without refunds. If you want a fast, cross-platform Rust renamer that runs on Windows, Mac, Linux, Unraid, and NAS with subtitles, duplicate cleanup, and 1-click undo at €35 lifetime, CineRename offers dramatically better value."
     },
     "faq": {
       "title": "Frequently Asked Questions",
@@ -3909,7 +3909,7 @@
         },
         {
           "q": "How much cheaper is CineRename than Grand Media Station?",
-          "a": "CineRename Pro is €2/month, €5/year, or €30 lifetime for up to 20 devices with a 14-day refund guarantee — compared to $7.99/month or $149.99 lifetime with no refunds on Grand Media Station."
+          "a": "CineRename Pro is €2/month, €5/year, or €35 lifetime for up to 20 devices with a 14-day refund guarantee — compared to $7.99/month or $149.99 lifetime with no refunds on Grand Media Station."
         },
         {
           "q": "Does CineRename include duplicate cleanup and undo safety?",
@@ -4313,7 +4313,7 @@
         },
         {
           "q": "Is CineRename a good FileBot alternative on macOS?",
-          "a": "Yes. CineRename requires no Java runtime, costs €2/mo, €5/yr or €30 lifetime (with a 14-day refund guarantee), and includes subtitle visualizers, duplicate detection and Watch Folders."
+          "a": "Yes. CineRename requires no Java runtime, costs €2/mo, €5/yr or €35 lifetime (with a 14-day refund guarantee), and includes subtitle visualizers, duplicate detection and Watch Folders."
         }
       ],
       "otherPlatformsTitle": "Other platforms & guides",
@@ -4394,7 +4394,7 @@
       "relatedGuideHref": "/guides/plex-jellyfin-naming-conventions",
       "relatedGuideLabel": "Plex & Jellyfin Naming Guide",
       "ctaTitle": "Clean up your Windows video library effortlessly",
-      "ctaBody": "Try CineRename free today or upgrade to Pro from €2/month, €5/year or €30 lifetime.",
+      "ctaBody": "Try CineRename free today or upgrade to Pro from €2/month, €5/year or €35 lifetime.",
       "ctaButton": "View pricing & free trial"
     },
     "linux": {
@@ -4472,7 +4472,7 @@
       "relatedGuideHref": "/guides/unraid-docker-media-renamer",
       "relatedGuideLabel": "Docker & Unraid Automation Guide",
       "ctaTitle": "Fast, native Linux media organization",
-      "ctaBody": "Test CineRename free on your Linux desktop or server, then unlock Pro from €2/month or €30 lifetime.",
+      "ctaBody": "Test CineRename free on your Linux desktop or server, then unlock Pro from €2/month or €35 lifetime.",
       "ctaButton": "View pricing & free trial"
     },
     "docker": {
@@ -4546,14 +4546,14 @@
       "relatedGuideHref": "/guides/synology-qnap-nas-media-organization",
       "relatedGuideLabel": "Synology & QNAP NAS Organization Guide",
       "ctaTitle": "Automate your homelab media library 24/7",
-      "ctaBody": "Start free and unlock unlimited Watch Folders and headless NAS automation from €2/month or €30 lifetime.",
+      "ctaBody": "Start free and unlock unlimited Watch Folders and headless NAS automation from €2/month or €35 lifetime.",
       "ctaButton": "View pricing & free trial"
     }
   },
   "comparisonZush": {
     "eyebrow": "Comparison",
     "title": "CineRename vs Zush",
-    "subtitle": "Zush is a general-purpose AI file renamer for Mac and Windows ($10/month or $36–$48) that relies on LLM prompts to rename documents and files. CineRename is purpose-built in native Rust for Plex, Jellyfin, Kodi, Emby and Infuse media libraries across Windows, macOS, Linux, Unraid and Docker starting at €2/month or €30 lifetime.",
+    "subtitle": "Zush is a general-purpose AI file renamer for Mac and Windows ($10/month or $36–$48) that relies on LLM prompts to rename documents and files. CineRename is purpose-built in native Rust for Plex, Jellyfin, Kodi, Emby and Infuse media libraries across Windows, macOS, Linux, Unraid and Docker starting at €2/month or €35 lifetime.",
     "summary": {
       "cards": [
         {
@@ -4561,8 +4561,8 @@
           "description": "Instead of spending AI tokens guessing episode titles, CineRename matches exact seasons, specials, editions and anime order against TheTVDB, TVmaze, AniList, Kitsu and Jikan."
         },
         {
-          "title": "Up to 5x Cheaper (€2/mo or €30 Lifetime)",
-          "description": "Zush charges $10/month for cloud AI plans (or $36–$48 desktop tiers). CineRename starts with a free tier and Pro at €2/month, €5/year or €30 lifetime for up to 20 devices."
+          "title": "Up to 5x Cheaper (€2/mo or €35 Lifetime)",
+          "description": "Zush charges $10/month for cloud AI plans (or $36–$48 desktop tiers). CineRename starts with a free tier and Pro at €2/month, €5/year or €35 lifetime for up to 20 devices."
         },
         {
           "title": "Linux, Docker & NAS Watch Folders Included",
@@ -4594,7 +4594,7 @@
         },
         {
           "label": "Pricing",
-          "cineRename": "Free tier + €2/mo, €5/yr or €30 lifetime (up to 20 devices) with 14-day refund.",
+          "cineRename": "Free tier + €2/mo, €5/yr or €35 lifetime (up to 20 devices) with 14-day refund.",
           "competitor": "50-rename trial, then $10/month AI subscription or $36–$48 desktop plans.",
           "tone": "bad",
           "highlight": true
@@ -4640,7 +4640,7 @@
             "You organize movies, TV shows or anime for Plex, Jellyfin, Kodi, Emby or Infuse and want exact database IDs rather than AI guesses.",
             "You need MediaInfo tags (4K, HDR10, Dolby Vision, Atmos), OpenSubtitles sync, and duplicate cleanup in one fast Rust app.",
             "You run Linux, Unraid, Synology/QNAP NAS or Docker Watch Folders alongside Mac or Windows.",
-            "You prefer transparent pricing (€2/mo, €5/yr or €30 lifetime) with zero AI credit limits."
+            "You prefer transparent pricing (€2/mo, €5/yr or €35 lifetime) with zero AI credit limits."
           ]
         },
         {
@@ -4654,7 +4654,7 @@
     },
     "verdict": {
       "title": "The Verdict",
-      "description": "Zush is handy if you want a general AI file renamer for PDFs and screenshots on Mac or Windows. For movies, TV shows, anime and Plex/Jellyfin/Kodi libraries, CineRename delivers exact TheTVDB/TVmaze/AniList metadata, real MediaInfo tags, subtitle sync, duplicate detection, and Linux/Docker Watch Folders at a fraction of the price (€2/mo or €30 lifetime)."
+      "description": "Zush is handy if you want a general AI file renamer for PDFs and screenshots on Mac or Windows. For movies, TV shows, anime and Plex/Jellyfin/Kodi libraries, CineRename delivers exact TheTVDB/TVmaze/AniList metadata, real MediaInfo tags, subtitle sync, duplicate detection, and Linux/Docker Watch Folders at a fraction of the price (€2/mo or €35 lifetime)."
     },
     "faq": {
       "title": "Frequently Asked Questions",
@@ -4684,7 +4684,7 @@
       "directAnswerTitle": "Quick Answer: What is the best way to rename files for Plex?",
       "directAnswerBody": "Plex expects Movies in Movie Name (Year)/Movie Name (Year).mkv and TV Shows in Show Name (Year)/Season 01/Show Name - S01E01 - Episode Title.mkv. CineRename applies these official Plex rules locally in bulk, adds {edition-...} and {tvdb-...} tags, syncs .forced/.sdh subtitles, and keeps 1-click Undo history.",
       "primaryCta": "Download CineRename Free",
-      "secondaryCta": "See Pricing (€2/mo or €30 Lifetime)",
+      "secondaryCta": "See Pricing (€2/mo or €35 Lifetime)",
       "examplesTitle": "Official Plex Naming Formats Automated by CineRename",
       "examplesSubtitle": "Every preset follows Plex's official scanner conventions so posters, cast and watch state match on the first scan.",
       "colType": "Media Type",
@@ -4763,7 +4763,7 @@
         },
         {
           "q": "Is CineRename a good FileBot alternative for Plex?",
-          "a": "Yes. CineRename runs in native Rust with zero Java, includes subtitle visualizers, duplicate detection and Watch Folders, and costs €2/month, €5/year or €30 lifetime with a 14-day refund guarantee."
+          "a": "Yes. CineRename runs in native Rust with zero Java, includes subtitle visualizers, duplicate detection and Watch Folders, and costs €2/month, €5/year or €35 lifetime with a 14-day refund guarantee."
         }
       ],
       "relatedTitle": "Related Plex Guides & Platforms",
@@ -4790,7 +4790,7 @@
         }
       ],
       "ctaTitle": "Fix your Plex library once and for all",
-      "ctaBody": "Start free on Windows, macOS, Linux or Docker, and upgrade to Pro from €2/month or €30 lifetime.",
+      "ctaBody": "Start free on Windows, macOS, Linux or Docker, and upgrade to Pro from €2/month or €35 lifetime.",
       "ctaButton": "Download CineRename Free"
     },
     "jellyfin": {
@@ -4801,7 +4801,7 @@
       "directAnswerTitle": "Quick Answer: How should files be named for Jellyfin?",
       "directAnswerBody": "Jellyfin recommends Movies/Title (Year)/Title (Year) [tvdbid-12345].mkv for movies and Shows/Series Name (Year)/Season 01/Series Name S01E01 Episode Title.mkv for series. CineRename applies these Jellyfin structures locally across thousands of files, syncs subtitle flags (.fr.default.srt, .sdh.srt), and supports 1-click Undo.",
       "primaryCta": "Download CineRename Free",
-      "secondaryCta": "See Pricing (€2/mo or €30 Lifetime)",
+      "secondaryCta": "See Pricing (€2/mo or €35 Lifetime)",
       "examplesTitle": "Official Jellyfin Naming Formats Automated by CineRename",
       "examplesSubtitle": "Built specifically for Jellyfin's bracket ID syntax, multi-version grouping and local subtitle flags.",
       "colType": "Media Type",
@@ -4907,7 +4907,7 @@
         }
       ],
       "ctaTitle": "Keep your Jellyfin library spotless automatically",
-      "ctaBody": "Try CineRename free on Linux, Docker, macOS or Windows — Pro starts at €2/month or €30 lifetime.",
+      "ctaBody": "Try CineRename free on Linux, Docker, macOS or Windows — Pro starts at €2/month or €35 lifetime.",
       "ctaButton": "Download CineRename Free"
     }
   },

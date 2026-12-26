@@ -108,7 +108,7 @@ mkdirSync(ogDir, { recursive: true });
 const DEDICATED_CARDS = [
   // Comparisons
   { slug: "alternatives", badge: "2026 COMPARISON HUB", title: "Best FileBot Alternatives", subtitle: "Compare 16 movie, TV & anime renamers for Plex, Jellyfin & Kodi" },
-  { slug: "vs-filebot", badge: "COMPARISON", title: "CineRename vs FileBot", subtitle: "Native Rust · No Java · €2/mo or €30 Lifetime · 100% Local" },
+  { slug: "vs-filebot", badge: "COMPARISON", title: "CineRename vs FileBot", subtitle: "Native Rust · No Java · €2/mo or €35 Lifetime · 100% Local" },
   { slug: "vs-tinymediamanager", badge: "COMPARISON", title: "CineRename vs tinyMediaManager", subtitle: "Faster native renaming, Watch Folders & 1-click Undo" },
   { slug: "vs-sonarr", badge: "COMPARISON", title: "CineRename vs Sonarr", subtitle: "Organize existing TV libraries with zero indexer setup" },
   { slug: "vs-radarr", badge: "COMPARISON", title: "CineRename vs Radarr", subtitle: "Instant bulk movie renaming & duplicate cleanup without *arr complexity" },
@@ -122,7 +122,7 @@ const DEDICATED_CARDS = [
   { slug: "vs-therenamer", badge: "COMPARISON", title: "CineRename vs theRenamer", subtitle: "Modern cross-platform replacement for the discontinued theRenamer" },
   { slug: "vs-mnamer", badge: "COMPARISON", title: "CineRename vs mnamer", subtitle: "Visual Studio preview + headless CLI, MediaInfo & subtitle sync" },
   { slug: "vs-renameflow", badge: "COMPARISON", title: "CineRename vs RenameFlow", subtitle: "Full Plex/Jellyfin/Kodi templates, subtitles & NAS automation" },
-  { slug: "vs-grand-media-station", badge: "COMPARISON", title: "CineRename vs Grand Media Station", subtitle: "macOS + Docker support · €30 Lifetime vs $149.99 · 14-day refund" },
+  { slug: "vs-grand-media-station", badge: "COMPARISON", title: "CineRename vs Grand Media Station", subtitle: "macOS + Docker support · €35 Lifetime vs $149.99 · 14-day refund" },
   { slug: "vs-zush", badge: "COMPARISON", title: "CineRename vs Zush", subtitle: "Official TheTVDB/TVmaze/AniList · Linux & Docker · €2/mo vs $10/mo AI" },
 
   // Media Server Landing Pages

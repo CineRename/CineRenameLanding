@@ -83,7 +83,7 @@ export const PRODUCT_OFFERS = [
   {
     id: "lifetime",
     name: "Pro Lifetime",
-    price: "30",
+    price: "35",
     priceCurrency: "EUR",
     description: "Pro lifetime license",
   },

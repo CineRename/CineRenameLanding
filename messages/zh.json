@@ -490,7 +490,7 @@
       "lifetime": {
         "title": "终身 Pro",
         "originalPrice": "40 €",
-        "price": "30 €",
+        "price": "35 €",
         "period": "终身",
         "badge": "最受欢迎",
         "earlyBird": "首发优惠",
@@ -730,7 +730,7 @@
     },
     "vsGrandMediaStation": {
       "title": "CineRename 对比 Grand Media Station (2026)",
-      "description": "深度对比 CineRename 与 Grand Media Station：原生 macOS 与 Docker/Unraid NAS 支持、€30 与 $149.99 终身授权价格差异、14 天退款保障及多语言体验。"
+      "description": "深度对比 CineRename 与 Grand Media Station：原生 macOS 与 Docker/Unraid NAS 支持、€35 与 $149.99 终身授权价格差异、14 天退款保障及多语言体验。"
     },
     "guideFixMatches": {
       "title": "修复 Plex 与 Jellyfin 影片刮削错配指南 | CineRename",
@@ -770,7 +770,7 @@
     },
     "vsZush": {
       "title": "CineRename 对比 Zush — 专业 Plex 与 Jellyfin 媒体重命名",
-      "description": "全面对比 CineRename 与 Zush：官方影视动漫数据库精准匹配、原生支持 Linux 与 Docker/NAS 监控文件夹、字幕同步与查重清理，低至 €2/月或 €30 终身，远低于 $10/月 AI 订阅。"
+      "description": "全面对比 CineRename 与 Zush：官方影视动漫数据库精准匹配、原生支持 Linux 与 Docker/NAS 监控文件夹、字幕同步与查重清理，低至 €2/月或 €35 终身，远低于 $10/月 AI 订阅。"
     },
     "plexRenamer": {
       "title": "Plex 影视文件重命名工具 — 自动整理电影剧集与字幕",
@@ -3488,8 +3488,8 @@
           "description": "网页关闭后无法监控磁盘文件夹。CineRename 内置监控文件夹、定时 CLI、Pre-Arr 与 Docker 自动化。"
         },
         {
-          "title": "更亲民的定价（30 € vs 69 €）",
-          "description": "提供免费试用，Pro 仅 2 €/月、5 €/年或 30 € 终身授权（最多支持 20 台设备），不到 RenameFlow 终身价格的一半。"
+          "title": "更亲民的定价（35 € vs 69 €）",
+          "description": "提供免费试用，Pro 仅 2 €/月、5 €/年或 35 € 终身授权（最多支持 20 台设备），约为 RenameFlow 终身价格的一半。"
         }
       ]
     },
@@ -3538,7 +3538,7 @@
         },
         {
           "label": "价格方案",
-          "cineRename": "免费版可用 + 2 €/月、5 €/年或 30 € 终身许可（20 台设备）。",
+          "cineRename": "免费版可用 + 2 €/月、5 €/年或 35 € 终身许可（20 台设备）。",
           "competitor": "免费试用 + 69 € 终身授权。",
           "tone": "warning",
           "highlight": true
@@ -3553,7 +3553,7 @@
             "完全摆脱浏览器约束：无论使用 Safari 还是 Firefox，均无需每次重新授予网页文件夹写入权限。",
             "利用监控文件夹、CLI 调度和 Unraid/Docker 镜像实现下载后全自动入库。",
             "集成了视频重复文件清理、外挂字幕同步以及比特腐化校验和工具。",
-            "价格不到对方一半：每月 2 €、每年 5 € 或仅 30 € 终身版即可覆盖 20 台设备。"
+            "价格约为对方一半：每月 2 €、每年 5 € 或仅 35 € 终身版即可覆盖 20 台设备。"
           ]
         },
         {
@@ -3569,7 +3569,7 @@
     },
     "verdict": {
       "title": "最终结论",
-      "description": "对于偶尔在 Chrome 中临时修改少量文件的场景，像 RenameFlow 这样的网页工具无需安装确实方便；但如果您需要长期管理大容量媒体库、在 NAS/Docker 上自动运转，或需要字幕与查重功能——CineRename 以不到一半的终身价格提供了明显更完整强劲的体验。"
+      "description": "对于偶尔在 Chrome 中临时修改少量文件的场景，像 RenameFlow 这样的网页工具无需安装确实方便；但如果您需要长期管理大容量媒体库、在 NAS/Docker 上自动运转，或需要字幕与查重功能——CineRename 以约一半的终身价格提供了明显更完整强劲的体验。"
     },
     "faq": {
       "title": "常见问题",
@@ -3584,7 +3584,7 @@
         },
         {
           "q": "CineRename 终身版为什么更具性价比？",
-          "a": "Pro 终身许可仅售 30 €（支持 20 台设备），同时也提供 2 €/月与 5 €/年灵活订阅方案。"
+          "a": "Pro 终身许可仅售 35 €（支持 20 台设备），同时也提供 2 €/月与 5 €/年灵活订阅方案。"
         }
       ]
     },
@@ -3806,7 +3806,7 @@
   "comparisonGrandMediaStation": {
     "eyebrow": "深度对比",
     "title": "CineRename 对比 Grand Media Station",
-    "subtitle": "Grand Media Station 仅支持 Windows 与 Linux 桌面，售价 $7.99/月或 $149.99 终身且无 macOS 与 Docker 版本。CineRename 提供 Windows、macOS、Linux、Unraid 与 Docker 原生 Rust 支持，仅 €2/月或 €30 终身。",
+    "subtitle": "Grand Media Station 仅支持 Windows 与 Linux 桌面，售价 $7.99/月或 $149.99 终身且无 macOS 与 Docker 版本。CineRename 提供 Windows、macOS、Linux、Unraid 与 Docker 原生 Rust 支持，仅 €2/月或 €35 终身。",
     "summary": {
       "cards": [
         {
@@ -3814,8 +3814,8 @@
           "description": "Grand Media Station 仅提供 Windows 与 Linux 桌面版。CineRename 原生覆盖 macOS（Apple Silicon 与 Intel + Homebrew）、Windows、Linux、NAS、Unraid 与 Docker。"
         },
         {
-          "title": "终身价便宜 5 倍（€30 vs $149.99）",
-          "description": "CineRename Pro 仅需 €2/月、€5/年或 €30 终身（最多 20 台设备）并享 14 天退款保障；Grand Media Station 为 $7.99/月或 $149.99 终身且不支持退款。"
+          "title": "终身价便宜 4 倍（€35 vs $149.99）",
+          "description": "CineRename Pro 仅需 €2/月、€5/年或 €35 终身（最多 20 台设备）并享 14 天退款保障；Grand Media Station 为 $7.99/月或 $149.99 终身且不支持退款。"
         },
         {
           "title": "专注动漫与可编程模板",
@@ -3840,7 +3840,7 @@
         },
         {
           "label": "定价与退款政策",
-          "cineRename": "免费版 + Pro 仅 €2/月、€5/年或 €30 终身（20 台设备），提供 14 天无理由退款保障。",
+          "cineRename": "免费版 + Pro 仅 €2/月、€5/年或 €35 终身（20 台设备），提供 14 天无理由退款保障。",
           "competitor": "配额试用 + $7.99/月（3 台设备）或 $149.99 终身，购买后不支持退款。",
           "tone": "bad",
           "highlight": true
@@ -3881,7 +3881,7 @@
           "title": "选择 CineRename 的理由：",
           "items": [
             "您需要原生 macOS（Apple Silicon 或 Intel）、Unraid、群晖/威联通 NAS 或 Docker 容器支持。",
-            "您希望以更合理的预算（€2/月、€5/年或 €30 终身覆盖 20 台设备）并享有 14 天退款保障。",
+            "您希望以更合理的预算（€2/月、€5/年或 €35 终身覆盖 20 台设备）并享有 14 天退款保障。",
             "您整理动漫库需要 AniList/Kitsu 与绝对集数支持，并偏爱完整的简体中文界面。",
             "您想要一款极速专注的 Rust 原生重命名工具，而不想为转码功能支付近 $150。"
           ]
@@ -3898,7 +3898,7 @@
     },
     "verdict": {
       "title": "总结建议",
-      "description": "Grand Media Station 集成了 GPU Whisper 字幕生成和转码等扩展功能，但缺少 macOS 与 Docker 支持，且售价高达 $7.99/月或 $149.99 终身并无退款政策。如果您需要跨 Windows、Mac、Linux、Unraid 与 NAS 的极速 Rust 重命名工具，兼具字幕匹配、重复清理和一键撤销且仅 €30 终身，CineRename 性价比优势明显。"
+      "description": "Grand Media Station 集成了 GPU Whisper 字幕生成和转码等扩展功能，但缺少 macOS 与 Docker 支持，且售价高达 $7.99/月或 $149.99 终身并无退款政策。如果您需要跨 Windows、Mac、Linux、Unraid 与 NAS 的极速 Rust 重命名工具，兼具字幕匹配、重复清理和一键撤销且仅 €35 终身，CineRename 性价比优势明显。"
     },
     "faq": {
       "title": "常见问题",
@@ -3909,7 +3909,7 @@
         },
         {
           "q": "CineRename 比 Grand Media Station 便宜多少？",
-          "a": "CineRename Pro 仅 €2/月、€5/年或 €30 终身（最多 20 台设备）并提供 14 天退款保障；Grand Media Station 为 $7.99/月或 $149.99 终身且不退款。"
+          "a": "CineRename Pro 仅 €2/月、€5/年或 €35 终身（最多 20 台设备）并提供 14 天退款保障；Grand Media Station 为 $7.99/月或 $149.99 终身且不退款。"
         },
         {
           "q": "CineRename 是否同样支持重复影片清理和一键撤销？",
@@ -4313,7 +4313,7 @@
         },
         {
           "q": "CineRename 适合作为 macOS 上的 FileBot 替代品吗？",
-          "a": "非常适合：无需 Java，价格低至 €2/月、€5/年或 €30 终身（含 14 天退款保证），并内置字幕可视化、查重与监控文件夹。"
+          "a": "非常适合：无需 Java，价格低至 €2/月、€5/年或 €35 终身（含 14 天退款保证），并内置字幕可视化、查重与监控文件夹。"
         }
       ],
       "otherPlatformsTitle": "其他平台与相关指南",
@@ -4394,7 +4394,7 @@
       "relatedGuideHref": "/guides/plex-jellyfin-naming-conventions",
       "relatedGuideLabel": "Plex 与 Jellyfin 命名规范指南",
       "ctaTitle": "轻松整理您的 Windows 影视收藏",
-      "ctaBody": "立即免费体验，Pro 订阅低至 €2/月、€5/年或 €30 终身。",
+      "ctaBody": "立即免费体验，Pro 订阅低至 €2/月、€5/年或 €35 终身。",
       "ctaButton": "查看定价与免费试用"
     },
     "linux": {
@@ -4472,7 +4472,7 @@
       "relatedGuideHref": "/guides/unraid-docker-media-renamer",
       "relatedGuideLabel": "Docker 与 Unraid 自动化指南",
       "ctaTitle": "高速、原生的 Linux 媒体库整理工具",
-      "ctaBody": "免费试用 CineRename，Pro 授权低至 €2/月或 €30 终身。",
+      "ctaBody": "免费试用 CineRename，Pro 授权低至 €2/月或 €35 终身。",
       "ctaButton": "查看定价与免费试用"
     },
     "docker": {
@@ -4546,14 +4546,14 @@
       "relatedGuideHref": "/guides/synology-qnap-nas-media-organization",
       "relatedGuideLabel": "群晖与威联通 NAS 整理指南",
       "ctaTitle": "让您的 NAS 媒体库 24 小时自动保持整洁",
-      "ctaBody": "免费开始体验，Pro 订阅低至 €2/月或 €30 终身，解锁无限监控文件夹。",
+      "ctaBody": "免费开始体验，Pro 订阅低至 €2/月或 €35 终身，解锁无限监控文件夹。",
       "ctaButton": "查看定价与免费试用"
     }
   },
   "comparisonZush": {
     "eyebrow": "深度对比",
     "title": "CineRename 对比 Zush",
-    "subtitle": "Zush 是一款面向 Mac 和 Windows 的通用 AI 文件重命名工具（$10/月或 $36–$48），侧重 PDF、截图和办公文档。CineRename 使用原生 Rust 专为 Plex、Jellyfin、Kodi、Emby 与 Infuse 媒体库打造，支持 Windows、macOS、Linux、Unraid 与 Docker，价格低至 €2/月或 €30 终身。",
+    "subtitle": "Zush 是一款面向 Mac 和 Windows 的通用 AI 文件重命名工具（$10/月或 $36–$48），侧重 PDF、截图和办公文档。CineRename 使用原生 Rust 专为 Plex、Jellyfin、Kodi、Emby 与 Infuse 媒体库打造，支持 Windows、macOS、Linux、Unraid 与 Docker，价格低至 €2/月或 €35 终身。",
     "summary": {
       "cards": [
         {
@@ -4561,8 +4561,8 @@
           "description": "无需消耗 AI 额度猜测剧集名，CineRename 直接接入 TheTVDB、TVmaze、AniList、Kitsu 与 Jikan，精准匹配季集、特别篇、电影版本与动漫番剧。"
         },
         {
-          "title": "最高省 5 倍费用（€2/月或 €30 终身）",
-          "description": "Zush 云端 AI 方案需 $10/月（桌面版 $36–$48）。CineRename 提供免费版，Pro 仅需 €2/月、€5/年或 €30 终身（最多 20 台设备，含 14 天退款保证）。"
+          "title": "最高省 5 倍费用（€2/月或 €35 终身）",
+          "description": "Zush 云端 AI 方案需 $10/月（桌面版 $36–$48）。CineRename 提供免费版，Pro 仅需 €2/月、€5/年或 €35 终身（最多 20 台设备，含 14 天退款保证）。"
         },
         {
           "title": "完整支持 Linux、Docker 与 NAS 监控文件夹",
@@ -4594,7 +4594,7 @@
         },
         {
           "label": "价格与授权",
-          "cineRename": "免费版 + €2/月、€5/年或 €30 终身（支持 20 台设备，14 天退款保证）。",
+          "cineRename": "免费版 + €2/月、€5/年或 €35 终身（支持 20 台设备，14 天退款保证）。",
           "competitor": "50 次试用，之后 $10/月 AI 订阅或 $36–$48 桌面授权。",
           "tone": "bad",
           "highlight": true
@@ -4640,7 +4640,7 @@
             "需要为 Plex、Jellyfin、Kodi、Emby 或 Infuse 精准整理电影、剧集与动漫，拒绝 AI 幻觉。",
             "需要真实 MediaInfo 标签（4K/HDR10/DV/Atmos）、OpenSubtitles 字幕同步与重复文件清理。",
             "同时使用 Linux、Unraid、群晖/威联通 NAS 或 Docker 监控文件夹。",
-            "偏好透明实惠的一次性买断或低价订阅（€2/月或 €30 终身），无 AI 额度焦虑。"
+            "偏好透明实惠的一次性买断或低价订阅（€2/月或 €35 终身），无 AI 额度焦虑。"
           ]
         },
         {
@@ -4654,7 +4654,7 @@
     },
     "verdict": {
       "title": "总结建议",
-      "description": "如果您主要想用 AI 整理 Mac 或 Windows 上的 PDF 与办公文档，Zush 很顺手。但如果是管理 Plex、Jellyfin 或 Kodi 的电影、剧集与动漫媒体库，CineRename 以官方数据库精准度、MediaInfo、字幕同步、查重清理及 Linux/Docker 自动化全面胜出，且价格低至 €2/月或 €30 终身。"
+      "description": "如果您主要想用 AI 整理 Mac 或 Windows 上的 PDF 与办公文档，Zush 很顺手。但如果是管理 Plex、Jellyfin 或 Kodi 的电影、剧集与动漫媒体库，CineRename 以官方数据库精准度、MediaInfo、字幕同步、查重清理及 Linux/Docker 自动化全面胜出，且价格低至 €2/月或 €35 终身。"
     },
     "faq": {
       "title": "常见问题",
@@ -4684,7 +4684,7 @@
       "directAnswerTitle": "快速解答：如何为 Plex 规范命名视频文件？",
       "directAnswerBody": "Plex 要求电影存放为 片名 (年份)/片名 (年份).mkv，剧集存放为 剧名 (年份)/Season 01/剧名 - S01E01 - 集名.mkv。CineRename 可在本地批量套用 Plex 官方规则，自动添加 {edition-...} 与 {tvdb-...} 标签、同步 .forced/.sdh 字幕，并支持一键撤销。",
       "primaryCta": "免费下载 CineRename",
-      "secondaryCta": "查看定价（€2/月或 €30 终身）",
+      "secondaryCta": "查看定价（€2/月或 €35 终身）",
       "examplesTitle": "CineRename 自动生成的 Plex 官方命名格式",
       "examplesSubtitle": "内置预设严格遵循 Plex Media Scanner 规范，一次扫描即可准确匹配海报与分集信息。",
       "colType": "媒体类型",
@@ -4763,7 +4763,7 @@
         },
         {
           "q": "作为 Plex 的 FileBot 替代品表现如何？",
-          "a": "原生 Rust 零 Java 依赖，内置字幕同步、查重清理与监控文件夹，定价仅 €2/月、€5/年或 €30 终身（含 14 天退款保证）。"
+          "a": "原生 Rust 零 Java 依赖，内置字幕同步、查重清理与监控文件夹，定价仅 €2/月、€5/年或 €35 终身（含 14 天退款保证）。"
         }
       ],
       "relatedTitle": "相关 Plex 指南与页面",
@@ -4790,7 +4790,7 @@
         }
       ],
       "ctaTitle": "一次性彻底理顺您的 Plex 媒体库",
-      "ctaBody": "立即在 Windows、macOS、Linux 或 Docker 上免费试用，Pro 低至 €2/月或 €30 终身。",
+      "ctaBody": "立即在 Windows、macOS、Linux 或 Docker 上免费试用，Pro 低至 €2/月或 €35 终身。",
       "ctaButton": "免费下载 CineRename"
     },
     "jellyfin": {
@@ -4801,7 +4801,7 @@
       "directAnswerTitle": "快速解答：Jellyfin 媒体库应该如何命名？",
       "directAnswerBody": "Jellyfin 推荐电影使用 Movies/片名 (年份)/片名 (年份) [tvdbid-12345].mkv，剧集使用 Shows/剧名 (年份)/Season 01/剧名 - S01E01 - 集名.mkv。CineRename 可在本地批量格式化整个片库并同步字幕后缀（.zh.default.srt、.sdh.srt），支持一键撤销。",
       "primaryCta": "免费下载 CineRename",
-      "secondaryCta": "查看定价（€2/月或 €30 终身）",
+      "secondaryCta": "查看定价（€2/月或 €35 终身）",
       "examplesTitle": "CineRename 自动生成的 Jellyfin 官方格式",
       "examplesSubtitle": "专为 Jellyfin 的方括号 ID、多版本分组与字幕标志位设计。",
       "colType": "媒体类型",
@@ -4907,7 +4907,7 @@
         }
       ],
       "ctaTitle": "让您的 Jellyfin 媒体库持续保持整洁",
-      "ctaBody": "在 Linux、Docker、macOS 或 Windows 上免费体验，Pro 仅需 €2/月或 €30 终身。",
+      "ctaBody": "在 Linux、Docker、macOS 或 Windows 上免费体验，Pro 仅需 €2/月或 €35 终身。",
       "ctaButton": "免费下载 CineRename"
     }
   },

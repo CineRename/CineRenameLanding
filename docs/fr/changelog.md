@@ -8,6 +8,15 @@ Cette page liste les versions de CineRename de la plus récente à la plus ancie
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.20
+
+Publié le 2026-12-27.
+
+### Points importants
+
+- Amélioration de la présentation des offres et des informations tarifaires dans l'application.
+- Amélioration de la gestion des erreurs de renommage sur macOS.
+
 ## CineRename v0.5.19
 
 Publié le 2026-12-26.

@@ -1,116 +1,127 @@
 {
   "schemaVersion": 1,
   "productName": "CineRename",
-  "version": "0.5.19",
-  "tag": "v0.5.19",
-  "generatedAt": "2026-12-26T10:18:43.694Z",
-  "publishedAt": "2026-12-26T10:18:43.691Z",
-  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
+  "version": "0.5.20",
+  "tag": "v0.5.20",
+  "generatedAt": "2026-12-27T18:56:50.253Z",
+  "publishedAt": "2026-12-27T18:56:50.250Z",
+  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
   "downloads": {
     "windowsExe": {
-      "file": "CineRename_0.5.19_x64-setup.exe",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_x64-setup.exe",
-      "size": 9729004
+      "file": "CineRename_0.5.20_x64-setup.exe",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_x64-setup.exe",
+      "size": 9732692
     },
     "windowsMsi": {
-      "file": "CineRename_0.5.19_x64_en-US.msi",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_x64_en-US.msi",
-      "size": 13340672
+      "file": "CineRename_0.5.20_x64_en-US.msi",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_x64_en-US.msi",
+      "size": 13344768
     },
     "windowsPortable": {
-      "file": "CineRename_0.5.19_portable_windows_x64.zip",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_portable_windows_x64.zip",
-      "size": 12994554
+      "file": "CineRename_0.5.20_portable_windows_x64.zip",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_portable_windows_x64.zip",
+      "size": 12995106
     },
     "macArmDmg": {
-      "file": "CineRename_0.5.19_aarch64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_aarch64.dmg",
-      "size": 14597144
+      "file": "CineRename_0.5.20_aarch64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_aarch64.dmg",
+      "size": 14594771
     },
     "macX64Dmg": {
-      "file": "CineRename_0.5.19_x64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_x64.dmg",
-      "size": 15969678
+      "file": "CineRename_0.5.20_x64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_x64.dmg",
+      "size": 15960750
     },
     "macArmPkg": {
-      "file": "CineRename_0.5.19_macos_arm64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_macos_arm64.pkg",
-      "size": 12686856
+      "file": "CineRename_0.5.20_macos_arm64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_arm64.pkg",
+      "size": 12684042
     },
     "macX64Pkg": {
-      "file": "CineRename_0.5.19_macos_x64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_macos_x64.pkg",
-      "size": 13820701
+      "file": "CineRename_0.5.20_macos_x64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_x64.pkg",
+      "size": 13810434
     },
     "macArmAppArchive": {
-      "file": "CineRename_0.5.19_macos_arm64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_macos_arm64.app.tar.gz",
-      "size": 13000399
+      "file": "CineRename_0.5.20_macos_arm64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_arm64.app.tar.gz",
+      "size": 12998337
     },
     "macX64AppArchive": {
-      "file": "CineRename_0.5.19_macos_x64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_macos_x64.app.tar.gz",
-      "size": 14031561
+      "file": "CineRename_0.5.20_macos_x64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_x64.app.tar.gz",
+      "size": 14020730
     },
     "linuxAppImage": {
-      "file": "CineRename_0.5.19_amd64.AppImage",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_amd64.AppImage",
+      "file": "CineRename_0.5.20_amd64.AppImage",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_amd64.AppImage",
       "size": 88898040
     },
     "linuxDeb": {
-      "file": "CineRename_0.5.19_amd64.deb",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_amd64.deb",
-      "size": 14059462
+      "file": "CineRename_0.5.20_amd64.deb",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_amd64.deb",
+      "size": 14055612
     },
     "linuxRpm": {
-      "file": "CineRename-0.5.19-1.x86_64.rpm",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename-0.5.19-1.x86_64.rpm",
-      "size": 14061889
+      "file": "CineRename-0.5.20-1.x86_64.rpm",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename-0.5.20-1.x86_64.rpm",
+      "size": 14057404
     },
     "posixPortable": {
-      "file": "CineRename_0.5.19_portable_posix_x64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_portable_posix_x64.tar.xz",
-      "size": 10105012
+      "file": "CineRename_0.5.20_portable_posix_x64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_portable_posix_x64.tar.xz",
+      "size": 10104552
     },
     "nasX64": {
-      "file": "CineRename_0.5.19_nas_linux_x86_64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_nas_linux_x86_64.tar.xz",
-      "size": 7427576
+      "file": "CineRename_0.5.20_nas_linux_x86_64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_nas_linux_x86_64.tar.xz",
+      "size": 7427320
     },
     "nasArm64": {
-      "file": "CineRename_0.5.19_nas_linux_aarch64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_nas_linux_aarch64.tar.xz",
-      "size": 6736040
+      "file": "CineRename_0.5.20_nas_linux_aarch64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_nas_linux_aarch64.tar.xz",
+      "size": 6737072
     },
     "dockerX64": {
-      "file": "CineRename_0.5.19_docker_linux_amd64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_docker_linux_amd64.tar.gz",
-      "size": 72387474
+      "file": "CineRename_0.5.20_docker_linux_amd64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_docker_linux_amd64.tar.gz",
+      "size": 72382896
     },
     "dockerArm64": {
-      "file": "CineRename_0.5.19_docker_linux_arm64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.19/CineRename_0.5.19_docker_linux_arm64.tar.gz",
-      "size": 69690193
+      "file": "CineRename_0.5.20_docker_linux_arm64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_docker_linux_arm64.tar.gz",
+      "size": 69683320
     }
   },
   "changelog": {
-    "version": "v0.5.19",
-    "tag": "v0.5.19",
+    "version": "v0.5.20",
+    "tag": "v0.5.20",
     "badge": "Latest release",
-    "title": "CineRename 0.5.19",
-    "publishedAt": "2026-12-26T10:18:43.691Z",
-    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
+    "title": "CineRename 0.5.20",
+    "publishedAt": "2026-12-27T18:56:50.250Z",
+    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
     "items": [
-      "Improved first-import recognition for simply named movies and TV shows as well as international folders.",
-      "Better support for non-Latin titles and disc rips.",
-      "Improved rename reliability on macOS and general fixes."
+      "Improved plan presentation and pricing details in the app.",
+      "Improved rename error handling on macOS."
     ]
   },
   "history": [
     {
+      "version": "v0.5.20",
+      "tag": "v0.5.20",
+      "badge": "Latest release",
+      "title": "CineRename 0.5.20",
+      "publishedAt": "2026-12-27T18:56:50.250Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+      "items": [
+        "Improved plan presentation and pricing details in the app.",
+        "Improved rename error handling on macOS."
+      ]
+    },
+    {
       "version": "v0.5.19",
       "tag": "v0.5.19",
-      "badge": "Latest release",
+      "badge": "Release",
       "title": "CineRename 0.5.19",
       "publishedAt": "2026-12-26T10:18:43.691Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
@@ -395,64 +406,72 @@
   ],
   "localizedChangelog": {
     "en": {
-      "version": "v0.5.19",
-      "tag": "v0.5.19",
+      "version": "v0.5.20",
+      "tag": "v0.5.20",
       "badge": "Latest release",
-      "title": "CineRename 0.5.19",
-      "publishedAt": "2026-12-26T10:18:43.691Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
+      "title": "CineRename 0.5.20",
+      "publishedAt": "2026-12-27T18:56:50.250Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
       "items": [
-        "Improved first-import recognition for simply named movies and TV shows as well as international folders.",
-        "Better support for non-Latin titles and disc rips.",
-        "Improved rename reliability on macOS and general fixes."
+        "Improved plan presentation and pricing details in the app.",
+        "Improved rename error handling on macOS."
       ]
     },
     "fr": {
-      "version": "v0.5.19",
-      "tag": "v0.5.19",
+      "version": "v0.5.20",
+      "tag": "v0.5.20",
       "badge": "Derniere version",
-      "title": "CineRename 0.5.19",
-      "publishedAt": "2026-12-26T10:18:43.691Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
+      "title": "CineRename 0.5.20",
+      "publishedAt": "2026-12-27T18:56:50.250Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
       "items": [
-        "Meilleure reconnaissance dès l'import pour les films et séries nommés simplement (sans année ni tags) et les dossiers internationaux.",
-        "Prise en charge améliorée des titres en alphabets non latins et des rips de disques.",
-        "Amélioration de la stabilité du renommage sur macOS et correctifs généraux."
+        "Amélioration de la présentation des offres et des informations tarifaires dans l'application.",
+        "Amélioration de la gestion des erreurs de renommage sur macOS."
       ]
     },
     "es": {
-      "version": "v0.5.19",
-      "tag": "v0.5.19",
+      "version": "v0.5.20",
+      "tag": "v0.5.20",
       "badge": "Ultima version",
-      "title": "CineRename 0.5.19",
-      "publishedAt": "2026-12-26T10:18:43.691Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
+      "title": "CineRename 0.5.20",
+      "publishedAt": "2026-12-27T18:56:50.250Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
       "items": [
-        "Mejor reconocimiento al importar películas y series con nombres simples y carpetas internacionales.",
-        "Mejor compatibilidad con títulos en alfabetos no latinos y ripeos de discos.",
-        "Mayor estabilidad al renombrar en macOS y correcciones generales."
+        "Mejora en la presentación de los planes y precios dentro de la aplicación.",
+        "Mejora en la gestión de errores de renombrado en macOS."
       ]
     },
     "zh": {
-      "version": "v0.5.19",
-      "tag": "v0.5.19",
+      "version": "v0.5.20",
+      "tag": "v0.5.20",
       "badge": "最新版本",
-      "title": "CineRename 0.5.19",
-      "publishedAt": "2026-12-26T10:18:43.691Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
+      "title": "CineRename 0.5.20",
+      "publishedAt": "2026-12-27T18:56:50.250Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
       "items": [
-        "改进了简单命名的电影、剧集及多语言文件夹的首次导入识别。",
-        "优化了对非拉丁文字标题与光盘抓取文件的支持。",
-        "提升了 macOS 重命名稳定性并修复了若干问题。"
+        "优化了应用内的方案与价格展示。",
+        "改进了 macOS 上的重命名错误处理。"
       ]
     }
   },
   "localizedHistory": {
     "en": [
       {
+        "version": "v0.5.20",
+        "tag": "v0.5.20",
+        "badge": "Latest release",
+        "title": "CineRename 0.5.20",
+        "publishedAt": "2026-12-27T18:56:50.250Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+        "items": [
+          "Improved plan presentation and pricing details in the app.",
+          "Improved rename error handling on macOS."
+        ]
+      },
+      {
         "version": "v0.5.19",
         "tag": "v0.5.19",
-        "badge": "Latest release",
+        "badge": "Release",
         "title": "CineRename 0.5.19",
         "publishedAt": "2026-12-26T10:18:43.691Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
@@ -737,9 +756,21 @@
     ],
     "fr": [
       {
+        "version": "v0.5.20",
+        "tag": "v0.5.20",
+        "badge": "Derniere version",
+        "title": "CineRename 0.5.20",
+        "publishedAt": "2026-12-27T18:56:50.250Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+        "items": [
+          "Amélioration de la présentation des offres et des informations tarifaires dans l'application.",
+          "Amélioration de la gestion des erreurs de renommage sur macOS."
+        ]
+      },
+      {
         "version": "v0.5.19",
         "tag": "v0.5.19",
-        "badge": "Derniere version",
+        "badge": "Version",
         "title": "CineRename 0.5.19",
         "publishedAt": "2026-12-26T10:18:43.691Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
@@ -1024,9 +1055,21 @@
     ],
     "es": [
       {
+        "version": "v0.5.20",
+        "tag": "v0.5.20",
+        "badge": "Ultima version",
+        "title": "CineRename 0.5.20",
+        "publishedAt": "2026-12-27T18:56:50.250Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+        "items": [
+          "Mejora en la presentación de los planes y precios dentro de la aplicación.",
+          "Mejora en la gestión de errores de renombrado en macOS."
+        ]
+      },
+      {
         "version": "v0.5.19",
         "tag": "v0.5.19",
-        "badge": "Ultima version",
+        "badge": "Version",
         "title": "CineRename 0.5.19",
         "publishedAt": "2026-12-26T10:18:43.691Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",
@@ -1311,9 +1354,21 @@
     ],
     "zh": [
       {
+        "version": "v0.5.20",
+        "tag": "v0.5.20",
+        "badge": "最新版本",
+        "title": "CineRename 0.5.20",
+        "publishedAt": "2026-12-27T18:56:50.250Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+        "items": [
+          "优化了应用内的方案与价格展示。",
+          "改进了 macOS 上的重命名错误处理。"
+        ]
+      },
+      {
         "version": "v0.5.19",
         "tag": "v0.5.19",
-        "badge": "最新版本",
+        "badge": "版本",
         "title": "CineRename 0.5.19",
         "publishedAt": "2026-12-26T10:18:43.691Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.19",

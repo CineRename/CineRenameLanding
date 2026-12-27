@@ -8,6 +8,15 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.20
+
+Released on 2026-12-27.
+
+### Highlights
+
+- Improved plan presentation and pricing details in the app.
+- Improved rename error handling on macOS.
+
 ## CineRename v0.5.19
 
 Released on 2026-12-26.

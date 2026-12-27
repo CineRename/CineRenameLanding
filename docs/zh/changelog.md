@@ -8,6 +8,15 @@ description: "CineRename 官方更新日志与版本历史记录：汇总 Window
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.20
+
+发布日期 2026-12-27.
+
+### 主要变化
+
+- 优化了应用内的方案与价格展示。
+- 改进了 macOS 上的重命名错误处理。
+
 ## CineRename v0.5.19
 
 发布日期 2026-12-26.

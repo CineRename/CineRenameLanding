@@ -14,11 +14,9 @@ description: "CineRename 官方更新日志与版本历史记录：汇总 Window
 
 ### 主要变化
 
-- 改进了不含年份或发布标签的普通视频文件（例如 `Downloads/Inception.mkv` 或 `Movies/Arrival.mp4`）在首次导入时的元数据匹配，避免正常影片被直接拦截，同时继续保护原始光盘抓取文件与相机录像。
-- 扩展了多语言电影文件夹（`Movies`、`Films`、`电影`、`映画` 等）和季文件夹（`S01`、`Staffel`、`Temporada` 等）识别，支持从父文件夹提取简单剧集名称（`Show/Episode 01.mkv`），并新增 MakeMKV 轨道文件检测（`title_t00.mkv`、`B1_t01.mkv`）。
-- 修复了非拉丁文字（日语、韩语、中文、西里尔文、希腊文、阿拉伯文等）的元数据标题匹配问题。
-- 修复了 macOS 上的重命名重试循环（`rename_preview_source_changed`），在检测到源文件变更错误后自动刷新文件指纹。
-- 升级了前端依赖（`posthog-js` 与 `dompurify`）并增强了保护隐私的错误诊断能力。
+- 改进了简单命名的电影、剧集及多语言文件夹的首次导入识别。
+- 优化了对非拉丁文字标题与光盘抓取文件的支持。
+- 提升了 macOS 重命名稳定性并修复了若干问题。
 
 ## CineRename v0.5.18
 

@@ -14,11 +14,9 @@ Publié le 2026-12-26.
 
 ### Points importants
 
-- Amélioration de la reconnaissance dès le premier import pour les fichiers vidéo nommés simplement sans année ni tags de release (ex. `Downloads/Inception.mkv` ou `Movies/Arrival.mp4`), afin d'éviter qu'ils ne soient bloqués d'emblée tout en gardant les rips bruts et vidéos caméra protégés.
-- Extension de la détection des dossiers internationaux de films (`Movies`, `Films`, `Filme`, `Películas`, etc.) et de saisons (`S01`, `Staffel`, `Temporada`, `Stagione`, etc.), avec reprise automatique du nom du dossier parent pour les épisodes simples (`Show/Episode 01.mkv`) et détection des rips MakeMKV (`title_t00.mkv`, `B1_t01.mkv`).
-- Correction de la comparaison des titres de métadonnées pour les alphabets non latins (japonais, coréen, chinois, cyrillique, grec, arabe, etc.).
-- Correction d'une boucle d'erreur au renommage sur macOS (`rename_preview_source_changed`) en actualisant automatiquement l'empreinte du fichier source après une erreur de fichier modifié.
-- Mise à jour des dépendances frontend (`posthog-js` et `dompurify`) et amélioration des diagnostics d'erreur respectueux de la vie privée.
+- Meilleure reconnaissance dès l'import pour les films et séries nommés simplement (sans année ni tags) et les dossiers internationaux.
+- Prise en charge améliorée des titres en alphabets non latins et des rips de disques.
+- Amélioration de la stabilité du renommage sur macOS et correctifs généraux.
 
 ## CineRename v0.5.18
 

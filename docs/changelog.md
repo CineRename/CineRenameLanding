@@ -14,11 +14,9 @@ Released on 2026-12-26.
 
 ### Highlights
 
-- Improved first-import matching for plain titled video files without explicit years or release tags (such as `Downloads/Inception.mkv` or `Movies/Arrival.mp4`), preventing valid movies from being immediately blocked while keeping raw disc rips and camera clips safely gated.
-- Expanded international movie (`Movies`, `Films`, `Filme`, `Películas`, etc.) and season (`S01`, `Staffel`, `Temporada`, `Stagione`, etc.) folder detection, with parent-folder show fallback for bare episode filenames (`Show/Episode 01.mkv`) and MakeMKV disc-rip recognition (`title_t00.mkv`, `B1_t01.mkv`).
-- Fixed metadata title matching for non-Latin scripts (Japanese, Korean, Chinese, Cyrillic, Greek, Arabic, and more) so international titles match accurately.
-- Fixed a macOS rename retry loop (`rename_preview_source_changed`) by automatically refreshing stale source file fingerprints after a source-changed error.
-- Updated frontend dependencies (`posthog-js` and `dompurify`) and enriched privacy-safe error diagnostics.
+- Improved first-import recognition for simply named movies and TV shows as well as international folders.
+- Better support for non-Latin titles and disc rips.
+- Improved rename reliability on macOS and general fixes.
 
 ## CineRename v0.5.18
 

@@ -12,8 +12,7 @@
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
       "items": [
         "Added recovery options in History and Studio to retry or unblock interrupted rename batches.",
-        "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.",
-        "Updated Pro Lifetime pricing details to €40."
+        "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI."
       ]
     },
     {
@@ -325,8 +324,7 @@
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
         "items": [
           "Added recovery options in History and Studio to retry or unblock interrupted rename batches.",
-          "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.",
-          "Updated Pro Lifetime pricing details to €40."
+          "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI."
         ]
       },
       {
@@ -637,8 +635,7 @@
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
         "items": [
           "Ajout d'options de récupération dans l'Historique et le Studio pour réessayer ou débloquer un lot de renommage interrompu.",
-          "Amélioration de la stabilité et des performances sur les gros lots Windows ainsi que dans l'interface Web distante et la CLI.",
-          "Mise à jour du tarif Pro à vie à 40 €."
+          "Amélioration de la stabilité et des performances sur les gros lots Windows ainsi que dans l'interface Web distante et la CLI."
         ]
       },
       {
@@ -949,8 +946,7 @@
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
         "items": [
           "Se añadieron opciones de recuperación en el Historial y en Studio para reintentar o desbloquear lotes interrumpidos.",
-          "Mejoras de estabilidad y rendimiento en lotes grandes de Windows, en la interfaz web remota y en la CLI.",
-          "Actualización del precio Pro de por vida a 40 €."
+          "Mejoras de estabilidad y rendimiento en lotes grandes de Windows, en la interfaz web remota y en la CLI."
         ]
       },
       {
@@ -1261,8 +1257,7 @@
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
         "items": [
           "在历史记录和 Studio 中新增恢复选项，可重试恢复或解锁中断的重命名批次。",
-          "提升了 Windows 大批量处理以及远程 Web 界面和 CLI 的稳定性与性能。",
-          "更新了 Pro 终身版价格信息为 40 €。"
+          "提升了 Windows 大批量处理以及远程 Web 界面和 CLI 的稳定性与性能。"
         ]
       },
       {

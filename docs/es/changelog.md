@@ -16,7 +16,6 @@ Publicado el 2026-12-28.
 
 - Se añadieron opciones de recuperación en el Historial y en Studio para reintentar o desbloquear lotes interrumpidos.
 - Mejoras de estabilidad y rendimiento en lotes grandes de Windows, en la interfaz web remota y en la CLI.
-- Actualización del precio Pro de por vida a 40 €.
 
 ## CineRename v0.5.20
 

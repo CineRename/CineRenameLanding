@@ -16,7 +16,6 @@ Released on 2026-12-28.
 
 - Added recovery options in History and Studio to retry or unblock interrupted rename batches.
 - Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.
-- Updated Pro Lifetime pricing details to €40.
 
 ## CineRename v0.5.20
 

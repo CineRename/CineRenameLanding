@@ -16,7 +16,6 @@ description: "CineRename 官方更新日志与版本历史记录：汇总 Window
 
 - 在历史记录和 Studio 中新增恢复选项，可重试恢复或解锁中断的重命名批次。
 - 提升了 Windows 大批量处理以及远程 Web 界面和 CLI 的稳定性与性能。
-- 更新了 Pro 终身版价格信息为 40 €。
 
 ## CineRename v0.5.20
 

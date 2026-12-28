@@ -285,7 +285,7 @@ const PricingContent = ({ asHeading = "h2" }) => {
                         {plan.price}
                         <span className="text-xl font-medium text-gray-400 align-top ml-1">*</span>
                       </span>
-                      {plan.originalPrice && (
+                      {plan.originalPrice && plan.originalPrice !== plan.price && (
                         <span
                           data-animate="pricing-original"
                           className="text-xl text-gray-500 line-through"

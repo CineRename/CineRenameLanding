@@ -8,6 +8,16 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.21
+
+Released on 2026-12-28.
+
+### Highlights
+
+- Added recovery options in History and Studio to retry or unblock interrupted rename batches.
+- Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.
+- Updated Pro Lifetime pricing details to €40.
+
 ## CineRename v0.5.20
 
 Released on 2026-12-27.

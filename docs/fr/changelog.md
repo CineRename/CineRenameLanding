@@ -8,6 +8,16 @@ Cette page liste les versions de CineRename de la plus récente à la plus ancie
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.21
+
+Publié le 2026-12-28.
+
+### Points importants
+
+- Ajout d'options de récupération dans l'Historique et le Studio pour réessayer ou débloquer un lot de renommage interrompu.
+- Amélioration de la stabilité et des performances sur les gros lots Windows ainsi que dans l'interface Web distante et la CLI.
+- Mise à jour du tarif Pro à vie à 40 €.
+
 ## CineRename v0.5.20
 
 Publié le 2026-12-27.

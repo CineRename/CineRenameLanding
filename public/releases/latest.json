@@ -1,115 +1,129 @@
 {
   "schemaVersion": 1,
   "productName": "CineRename",
-  "version": "0.5.20",
-  "tag": "v0.5.20",
-  "generatedAt": "2026-12-27T18:56:50.253Z",
-  "publishedAt": "2026-12-27T18:56:50.250Z",
-  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+  "version": "0.5.21",
+  "tag": "v0.5.21",
+  "generatedAt": "2026-12-28T15:12:56.108Z",
+  "publishedAt": "2026-12-28T15:12:56.104Z",
+  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
   "downloads": {
     "windowsExe": {
-      "file": "CineRename_0.5.20_x64-setup.exe",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_x64-setup.exe",
-      "size": 9732692
+      "file": "CineRename_0.5.21_x64-setup.exe",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_x64-setup.exe",
+      "size": 9748204
     },
     "windowsMsi": {
-      "file": "CineRename_0.5.20_x64_en-US.msi",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_x64_en-US.msi",
-      "size": 13344768
+      "file": "CineRename_0.5.21_x64_en-US.msi",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_x64_en-US.msi",
+      "size": 13361152
     },
     "windowsPortable": {
-      "file": "CineRename_0.5.20_portable_windows_x64.zip",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_portable_windows_x64.zip",
-      "size": 12995106
+      "file": "CineRename_0.5.21_portable_windows_x64.zip",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_portable_windows_x64.zip",
+      "size": 13017711
     },
     "macArmDmg": {
-      "file": "CineRename_0.5.20_aarch64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_aarch64.dmg",
-      "size": 14594771
+      "file": "CineRename_0.5.21_aarch64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_aarch64.dmg",
+      "size": 14621382
     },
     "macX64Dmg": {
-      "file": "CineRename_0.5.20_x64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_x64.dmg",
-      "size": 15960750
+      "file": "CineRename_0.5.21_x64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_x64.dmg",
+      "size": 16009741
     },
     "macArmPkg": {
-      "file": "CineRename_0.5.20_macos_arm64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_arm64.pkg",
-      "size": 12684042
+      "file": "CineRename_0.5.21_macos_arm64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_macos_arm64.pkg",
+      "size": 12709250
     },
     "macX64Pkg": {
-      "file": "CineRename_0.5.20_macos_x64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_x64.pkg",
-      "size": 13810434
+      "file": "CineRename_0.5.21_macos_x64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_macos_x64.pkg",
+      "size": 13853148
     },
     "macArmAppArchive": {
-      "file": "CineRename_0.5.20_macos_arm64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_arm64.app.tar.gz",
-      "size": 12998337
+      "file": "CineRename_0.5.21_macos_arm64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_macos_arm64.app.tar.gz",
+      "size": 13022948
     },
     "macX64AppArchive": {
-      "file": "CineRename_0.5.20_macos_x64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_macos_x64.app.tar.gz",
-      "size": 14020730
+      "file": "CineRename_0.5.21_macos_x64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_macos_x64.app.tar.gz",
+      "size": 14065511
     },
     "linuxAppImage": {
-      "file": "CineRename_0.5.20_amd64.AppImage",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_amd64.AppImage",
-      "size": 88898040
+      "file": "CineRename_0.5.21_amd64.AppImage",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_amd64.AppImage",
+      "size": 88914424
     },
     "linuxDeb": {
-      "file": "CineRename_0.5.20_amd64.deb",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_amd64.deb",
-      "size": 14055612
+      "file": "CineRename_0.5.21_amd64.deb",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_amd64.deb",
+      "size": 14076750
     },
     "linuxRpm": {
-      "file": "CineRename-0.5.20-1.x86_64.rpm",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename-0.5.20-1.x86_64.rpm",
-      "size": 14057404
+      "file": "CineRename-0.5.21-1.x86_64.rpm",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename-0.5.21-1.x86_64.rpm",
+      "size": 14081210
     },
     "posixPortable": {
-      "file": "CineRename_0.5.20_portable_posix_x64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_portable_posix_x64.tar.xz",
-      "size": 10104552
+      "file": "CineRename_0.5.21_portable_posix_x64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_portable_posix_x64.tar.xz",
+      "size": 10122612
     },
     "nasX64": {
-      "file": "CineRename_0.5.20_nas_linux_x86_64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_nas_linux_x86_64.tar.xz",
-      "size": 7427320
+      "file": "CineRename_0.5.21_nas_linux_x86_64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_nas_linux_x86_64.tar.xz",
+      "size": 7463440
     },
     "nasArm64": {
-      "file": "CineRename_0.5.20_nas_linux_aarch64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_nas_linux_aarch64.tar.xz",
-      "size": 6737072
+      "file": "CineRename_0.5.21_nas_linux_aarch64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_nas_linux_aarch64.tar.xz",
+      "size": 6772848
     },
     "dockerX64": {
-      "file": "CineRename_0.5.20_docker_linux_amd64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_docker_linux_amd64.tar.gz",
-      "size": 72382896
+      "file": "CineRename_0.5.21_docker_linux_amd64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_docker_linux_amd64.tar.gz",
+      "size": 72491369
     },
     "dockerArm64": {
-      "file": "CineRename_0.5.20_docker_linux_arm64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.20/CineRename_0.5.20_docker_linux_arm64.tar.gz",
-      "size": 69683320
+      "file": "CineRename_0.5.21_docker_linux_arm64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.21/CineRename_0.5.21_docker_linux_arm64.tar.gz",
+      "size": 69787961
     }
   },
   "changelog": {
-    "version": "v0.5.20",
-    "tag": "v0.5.20",
+    "version": "v0.5.21",
+    "tag": "v0.5.21",
     "badge": "Latest release",
-    "title": "CineRename 0.5.20",
-    "publishedAt": "2026-12-27T18:56:50.250Z",
-    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+    "title": "CineRename 0.5.21",
+    "publishedAt": "2026-12-28T15:12:56.104Z",
+    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
     "items": [
-      "Improved plan presentation and pricing details in the app.",
-      "Improved rename error handling on macOS."
+      "Added recovery options in History and Studio to retry or unblock interrupted rename batches.",
+      "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.",
+      "Updated Pro Lifetime pricing details to €40."
     ]
   },
   "history": [
     {
+      "version": "v0.5.21",
+      "tag": "v0.5.21",
+      "badge": "Latest release",
+      "title": "CineRename 0.5.21",
+      "publishedAt": "2026-12-28T15:12:56.104Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
+      "items": [
+        "Added recovery options in History and Studio to retry or unblock interrupted rename batches.",
+        "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.",
+        "Updated Pro Lifetime pricing details to €40."
+      ]
+    },
+    {
       "version": "v0.5.20",
       "tag": "v0.5.20",
-      "badge": "Latest release",
+      "badge": "Release",
       "title": "CineRename 0.5.20",
       "publishedAt": "2026-12-27T18:56:50.250Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
@@ -406,60 +420,77 @@
   ],
   "localizedChangelog": {
     "en": {
-      "version": "v0.5.20",
-      "tag": "v0.5.20",
+      "version": "v0.5.21",
+      "tag": "v0.5.21",
       "badge": "Latest release",
-      "title": "CineRename 0.5.20",
-      "publishedAt": "2026-12-27T18:56:50.250Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+      "title": "CineRename 0.5.21",
+      "publishedAt": "2026-12-28T15:12:56.104Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
       "items": [
-        "Improved plan presentation and pricing details in the app.",
-        "Improved rename error handling on macOS."
+        "Added recovery options in History and Studio to retry or unblock interrupted rename batches.",
+        "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.",
+        "Updated Pro Lifetime pricing details to €40."
       ]
     },
     "fr": {
-      "version": "v0.5.20",
-      "tag": "v0.5.20",
+      "version": "v0.5.21",
+      "tag": "v0.5.21",
       "badge": "Derniere version",
-      "title": "CineRename 0.5.20",
-      "publishedAt": "2026-12-27T18:56:50.250Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+      "title": "CineRename 0.5.21",
+      "publishedAt": "2026-12-28T15:12:56.104Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
       "items": [
-        "Amélioration de la présentation des offres et des informations tarifaires dans l'application.",
-        "Amélioration de la gestion des erreurs de renommage sur macOS."
+        "Ajout d'options de récupération dans l'Historique et le Studio pour réessayer ou débloquer un lot de renommage interrompu.",
+        "Amélioration de la stabilité et des performances sur les gros lots Windows ainsi que dans l'interface Web distante et la CLI.",
+        "Mise à jour du tarif Pro à vie à 40 €."
       ]
     },
     "es": {
-      "version": "v0.5.20",
-      "tag": "v0.5.20",
+      "version": "v0.5.21",
+      "tag": "v0.5.21",
       "badge": "Ultima version",
-      "title": "CineRename 0.5.20",
-      "publishedAt": "2026-12-27T18:56:50.250Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+      "title": "CineRename 0.5.21",
+      "publishedAt": "2026-12-28T15:12:56.104Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
       "items": [
-        "Mejora en la presentación de los planes y precios dentro de la aplicación.",
-        "Mejora en la gestión de errores de renombrado en macOS."
+        "Se añadieron opciones de recuperación en el Historial y en Studio para reintentar o desbloquear lotes interrumpidos.",
+        "Mejoras de estabilidad y rendimiento en lotes grandes de Windows, en la interfaz web remota y en la CLI.",
+        "Actualización del precio Pro de por vida a 40 €."
       ]
     },
     "zh": {
-      "version": "v0.5.20",
-      "tag": "v0.5.20",
+      "version": "v0.5.21",
+      "tag": "v0.5.21",
       "badge": "最新版本",
-      "title": "CineRename 0.5.20",
-      "publishedAt": "2026-12-27T18:56:50.250Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
+      "title": "CineRename 0.5.21",
+      "publishedAt": "2026-12-28T15:12:56.104Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
       "items": [
-        "优化了应用内的方案与价格展示。",
-        "改进了 macOS 上的重命名错误处理。"
+        "在历史记录和 Studio 中新增恢复选项，可重试恢复或解锁中断的重命名批次。",
+        "提升了 Windows 大批量处理以及远程 Web 界面和 CLI 的稳定性与性能。",
+        "更新了 Pro 终身版价格信息为 40 €。"
       ]
     }
   },
   "localizedHistory": {
     "en": [
       {
+        "version": "v0.5.21",
+        "tag": "v0.5.21",
+        "badge": "Latest release",
+        "title": "CineRename 0.5.21",
+        "publishedAt": "2026-12-28T15:12:56.104Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
+        "items": [
+          "Added recovery options in History and Studio to retry or unblock interrupted rename batches.",
+          "Improved stability and performance for large batches on Windows and across the remote WebUI and CLI.",
+          "Updated Pro Lifetime pricing details to €40."
+        ]
+      },
+      {
         "version": "v0.5.20",
         "tag": "v0.5.20",
-        "badge": "Latest release",
+        "badge": "Release",
         "title": "CineRename 0.5.20",
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
@@ -756,9 +787,22 @@
     ],
     "fr": [
       {
+        "version": "v0.5.21",
+        "tag": "v0.5.21",
+        "badge": "Derniere version",
+        "title": "CineRename 0.5.21",
+        "publishedAt": "2026-12-28T15:12:56.104Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
+        "items": [
+          "Ajout d'options de récupération dans l'Historique et le Studio pour réessayer ou débloquer un lot de renommage interrompu.",
+          "Amélioration de la stabilité et des performances sur les gros lots Windows ainsi que dans l'interface Web distante et la CLI.",
+          "Mise à jour du tarif Pro à vie à 40 €."
+        ]
+      },
+      {
         "version": "v0.5.20",
         "tag": "v0.5.20",
-        "badge": "Derniere version",
+        "badge": "Version",
         "title": "CineRename 0.5.20",
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
@@ -1055,9 +1099,22 @@
     ],
     "es": [
       {
+        "version": "v0.5.21",
+        "tag": "v0.5.21",
+        "badge": "Ultima version",
+        "title": "CineRename 0.5.21",
+        "publishedAt": "2026-12-28T15:12:56.104Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
+        "items": [
+          "Se añadieron opciones de recuperación en el Historial y en Studio para reintentar o desbloquear lotes interrumpidos.",
+          "Mejoras de estabilidad y rendimiento en lotes grandes de Windows, en la interfaz web remota y en la CLI.",
+          "Actualización del precio Pro de por vida a 40 €."
+        ]
+      },
+      {
         "version": "v0.5.20",
         "tag": "v0.5.20",
-        "badge": "Ultima version",
+        "badge": "Version",
         "title": "CineRename 0.5.20",
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
@@ -1354,9 +1411,22 @@
     ],
     "zh": [
       {
+        "version": "v0.5.21",
+        "tag": "v0.5.21",
+        "badge": "最新版本",
+        "title": "CineRename 0.5.21",
+        "publishedAt": "2026-12-28T15:12:56.104Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
+        "items": [
+          "在历史记录和 Studio 中新增恢复选项，可重试恢复或解锁中断的重命名批次。",
+          "提升了 Windows 大批量处理以及远程 Web 界面和 CLI 的稳定性与性能。",
+          "更新了 Pro 终身版价格信息为 40 €。"
+        ]
+      },
+      {
         "version": "v0.5.20",
         "tag": "v0.5.20",
-        "badge": "最新版本",
+        "badge": "版本",
         "title": "CineRename 0.5.20",
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",

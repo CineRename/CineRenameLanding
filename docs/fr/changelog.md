@@ -8,6 +8,15 @@ Cette page liste les versions de CineRename de la plus récente à la plus ancie
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.22
+
+Publié le 2026-12-29.
+
+### Points importants
+
+- Amélioration de la fiabilité sous Windows (disques externes, partages réseau et mises à jour).
+- Amélioration de l'affichage adaptatif dans les Paramètres et dans l'interface.
+
 ## CineRename v0.5.21
 
 Publié le 2026-12-28.

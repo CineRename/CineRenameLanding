@@ -1,12 +1,24 @@
 {
   "schemaVersion": 1,
   "productName": "CineRename",
-  "generatedAt": "2026-12-28T15:12:56.108Z",
+  "generatedAt": "2026-12-29T11:54:10.951Z",
   "releases": [
+    {
+      "version": "v0.5.22",
+      "tag": "v0.5.22",
+      "badge": "Latest release",
+      "title": "CineRename 0.5.22",
+      "publishedAt": "2026-12-29T11:54:10.948Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.22",
+      "items": [
+        "Improved Windows reliability across external drives, network shares, and app updates.",
+        "Refined layout responsiveness in Settings and across the interface."
+      ]
+    },
     {
       "version": "v0.5.21",
       "tag": "v0.5.21",
-      "badge": "Latest release",
+      "badge": "Release",
       "title": "CineRename 0.5.21",
       "publishedAt": "2026-12-28T15:12:56.104Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
@@ -316,9 +328,21 @@
   "localizedReleases": {
     "en": [
       {
+        "version": "v0.5.22",
+        "tag": "v0.5.22",
+        "badge": "Latest release",
+        "title": "CineRename 0.5.22",
+        "publishedAt": "2026-12-29T11:54:10.948Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.22",
+        "items": [
+          "Improved Windows reliability across external drives, network shares, and app updates.",
+          "Refined layout responsiveness in Settings and across the interface."
+        ]
+      },
+      {
         "version": "v0.5.21",
         "tag": "v0.5.21",
-        "badge": "Latest release",
+        "badge": "Release",
         "title": "CineRename 0.5.21",
         "publishedAt": "2026-12-28T15:12:56.104Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
@@ -627,9 +651,21 @@
     ],
     "fr": [
       {
+        "version": "v0.5.22",
+        "tag": "v0.5.22",
+        "badge": "Derniere version",
+        "title": "CineRename 0.5.22",
+        "publishedAt": "2026-12-29T11:54:10.948Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.22",
+        "items": [
+          "Amélioration de la fiabilité sous Windows (disques externes, partages réseau et mises à jour).",
+          "Amélioration de l'affichage adaptatif dans les Paramètres et dans l'interface."
+        ]
+      },
+      {
         "version": "v0.5.21",
         "tag": "v0.5.21",
-        "badge": "Derniere version",
+        "badge": "Version",
         "title": "CineRename 0.5.21",
         "publishedAt": "2026-12-28T15:12:56.104Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
@@ -938,9 +974,21 @@
     ],
     "es": [
       {
+        "version": "v0.5.22",
+        "tag": "v0.5.22",
+        "badge": "Ultima version",
+        "title": "CineRename 0.5.22",
+        "publishedAt": "2026-12-29T11:54:10.948Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.22",
+        "items": [
+          "Mejoras de estabilidad en Windows para discos externos, carpetas de red y actualizaciones.",
+          "Mejoras de diseño adaptable en Configuración y en toda la interfaz."
+        ]
+      },
+      {
         "version": "v0.5.21",
         "tag": "v0.5.21",
-        "badge": "Ultima version",
+        "badge": "Version",
         "title": "CineRename 0.5.21",
         "publishedAt": "2026-12-28T15:12:56.104Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",
@@ -1249,9 +1297,21 @@
     ],
     "zh": [
       {
+        "version": "v0.5.22",
+        "tag": "v0.5.22",
+        "badge": "最新版本",
+        "title": "CineRename 0.5.22",
+        "publishedAt": "2026-12-29T11:54:10.948Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.22",
+        "items": [
+          "提升了 Windows 下外接硬盘、网络共享和应用更新的稳定性。",
+          "优化了设置页面及整体界面的自适应布局。"
+        ]
+      },
+      {
         "version": "v0.5.21",
         "tag": "v0.5.21",
-        "badge": "最新版本",
+        "badge": "版本",
         "title": "CineRename 0.5.21",
         "publishedAt": "2026-12-28T15:12:56.104Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.21",

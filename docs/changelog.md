@@ -8,6 +8,15 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.22
+
+Released on 2026-12-29.
+
+### Highlights
+
+- Improved Windows reliability across external drives, network shares, and app updates.
+- Refined layout responsiveness in Settings and across the interface.
+
 ## CineRename v0.5.21
 
 Released on 2026-12-28.

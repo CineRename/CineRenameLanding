@@ -8,6 +8,15 @@ description: "CineRename 官方更新日志与版本历史记录：汇总 Window
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.22
+
+发布日期 2026-12-29.
+
+### 主要变化
+
+- 提升了 Windows 下外接硬盘、网络共享和应用更新的稳定性。
+- 优化了设置页面及整体界面的自适应布局。
+
 ## CineRename v0.5.21
 
 发布日期 2026-12-28.

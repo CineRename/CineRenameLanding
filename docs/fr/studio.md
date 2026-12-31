@@ -117,3 +117,26 @@ Sélectionnez une ou plusieurs entrées et cliquez sur **Calculer checksums** po
 | Sélectionner le fichier ciblé | <kbd>Espace</kbd> | Identique |
 | Ouvrir la vérification du fichier ciblé | <kbd>Enter</kbd> | Identique |
 | Ouvrir le menu du fichier ciblé | <kbd>Menu</kbd> ou <kbd>Shift</kbd> + <kbd>F10</kbd> | Identique |
+
+## Édition en ligne, outils par lot et ordre des épisodes
+
+Directement dans la liste du Studio, vous pouvez :
+
+- **Éditer en ligne** — modifiez titre, année, saison, épisode ou titre d'épisode directement sur la ligne sans ouvrir de fenêtre externe.
+- **Utiliser les outils par lot** — rechercher/remplacer, décaler les numéros d'épisodes, forcer une saison ou choisir l'**ordre des épisodes TheTVDB** (**Diffusion**, **DVD**, **Absolu** ou **Alternatif**) sur toute une sélection.
+- **Analyse MediaInfo intégrée** — CineRename lit nativement les en-têtes MP4, MKV et WebM en Rust pur (sans binaire externe) pour alimenter `{resolution}`, `{video_codec}`, `{audio_codec}`, `{dynamic_range}` et `{bit_depth}`.
+
+## Éditeur NFO enrichi & visuels Fanart.tv
+
+Cliquez sur **NFO** sur un film ou un épisode pour ouvrir l'**Éditeur NFO enrichi** :
+
+- Lisez et modifiez titre, titre de tri, accroche, synopsis, note, genres, acteurs, studios, durée et IDs avant d'écrire un XML propre compatible Kodi, Emby et Jellyfin.
+- Avec votre clé **Fanart.tv** (BYOK) dans **Préférences → Sources et sous-titres**, CineRename télécharge aussi les visuels étendus (`clearlogo.png`, `clearart.png`, `banner.jpg`, `discart.png`).
+
+## Reflink CoW, métadonnées xattr et nettoyage automatique
+
+En plus de **Déplacer**, **Copier**, **Hardlink** et **Symlink**, CineRename prend en charge :
+
+- **Reflink (Copy-on-Write)** — clonage instantané sans espace disque supplémentaire sur **APFS** (macOS), **Btrfs** (Linux / Synology) et **XFS** (Linux / Unraid), idéal pour continuer le seed sans dupliquer les octets.
+- **Métadonnées xattr / NTFS ADS** — enregistre optionnellement le nom d'origine et les identifiants dans les attributs étendus du fichier pour faciliter la récupération ou l'audit.
+- **Nettoyage des résidus et dossiers vides** — supprime optionnellement les fichiers parasites autorisés par liste blanche (`.url`, `.txt`, `sample`) et les dossiers source devenus vides après déplacement.

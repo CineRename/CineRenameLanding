@@ -99,3 +99,14 @@ npm run dist
 | **AniList** | CineRename 使用的公开功能无需密钥 |
 | **Kitsu** | CineRename 使用的公开功能无需密钥 |
 | **Jikan** | CineRename 使用的公开只读接口无需密钥或账号；仍须遵守上游数据条款 |
+
+## 更多字幕、艺术图与 AI 提供商
+
+CineRename 还支持以下可选服务（所有密钥均存于系统钥匙串，且不会写入 JSON 导出文件）：
+
+| 提供商 | 用途 | 是否需要密钥 |
+| --- | --- | --- |
+| **Podnapisi** | 扩展字幕搜索与批量下载 | 否 |
+| **SubDL** | 多语言字幕搜索与批量下载 | 免费个人 API 密钥 |
+| **Fanart.tv** | 扩展艺术图（`clearlogo`、`clearart`、`banner`、`discart`） | 个人 API 密钥（BYOK） |
+| **AI 模板助手** | 通过本地 **Ollama** 或兼容 OpenAI 的 HTTPS 编写模板 | 本地 Ollama 无需密钥；HTTPS 端点可选 |

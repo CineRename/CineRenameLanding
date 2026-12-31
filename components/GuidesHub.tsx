@@ -65,13 +65,31 @@ export default function GuidesHub() {
       tags: ["Plex Dance", "TVDB ID", "Season 00", "S01E01-E02"],
     },
     {
+      slug: "dvd-order-vs-aired-order-tv-shows",
+      category: t("cards.dvdOrder.category"),
+      icon: "plex",
+      title: t("cards.dvdOrder.title"),
+      description: t("cards.dvdOrder.description"),
+      readTime: t("cards.dvdOrder.readTime"),
+      tags: ["DVD Order", "Aired Order", "Absolute", "TheTVDB"],
+    },
+    {
+      slug: "nfo-files-fanart-kodi-jellyfin-emby",
+      category: t("cards.nfoFanart.category"),
+      icon: "plex",
+      title: t("cards.nfoFanart.title"),
+      description: t("cards.nfoFanart.description"),
+      readTime: t("cards.nfoFanart.readTime"),
+      tags: ["NFO Editor", "Fanart.tv", "clearlogo", "Kodi", "Emby"],
+    },
+    {
       slug: "subtitle-naming-guide-plex-jellyfin",
       category: t("cards.subtitles.category"),
       icon: "plex",
       title: t("cards.subtitles.title"),
       description: t("cards.subtitles.description"),
       readTime: t("cards.subtitles.readTime"),
-      tags: [".srt", ".forced", ".sdh", "ISO 639", "OpenSubtitles"],
+      tags: [".srt", ".forced", ".sdh", "FPS Sync", "Podnapisi", "SubDL"],
     },
     {
       slug: "kodi-emby-infuse-naming-guide",
@@ -89,7 +107,7 @@ export default function GuidesHub() {
       title: t("cards.duplicates.title"),
       description: t("cards.duplicates.description"),
       readTime: t("cards.duplicates.readTime"),
-      tags: ["1080p vs 4K", "MediaInfo", "Duplicates", "Cleanup"],
+      tags: ["1080p vs 4K", "SHA-256", "OS Trash", "Cleanup"],
     },
     {
       slug: "batch-rename-movies-tv-shows-mac-windows-linux",
@@ -117,6 +135,15 @@ export default function GuidesHub() {
       description: t("cards.unraid.description"),
       readTime: t("cards.unraid.readTime"),
       tags: ["Unraid", "Docker", "Community Apps", "Atomic Moves", "Pre-Arr"],
+    },
+    {
+      slug: "post-download-automation-reflink-nas",
+      category: t("cards.reflinkAutomation.category"),
+      icon: "nas",
+      title: t("cards.reflinkAutomation.title"),
+      description: t("cards.reflinkAutomation.description"),
+      readTime: t("cards.reflinkAutomation.readTime"),
+      tags: ["Reflink CoW", "SABnzbd", "NZBGet", "Deluge", "Telegram", "ntfy"],
     },
     {
       slug: "anime-naming-absolute-vs-season",
@@ -165,15 +192,25 @@ export default function GuidesHub() {
                 {t("toolBanner.subtitle")}
               </p>
             </div>
-            <Link
-              href="/tools/plex-naming-generator"
-              onClick={() => trackEvent("clic_guides_tool_banner", { location: "guides-hub" })}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-primary-500 to-amber-500 text-white font-semibold text-sm hover:from-primary-600 hover:to-amber-600 transition-all shadow-lg shadow-primary-500/20 flex-shrink-0"
-            >
-              <Wand2 className="w-4 h-4" />
-              <span>{t("toolBanner.button")}</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            <div className="flex flex-wrap gap-3 flex-shrink-0">
+              <Link
+                href="/tools/plex-naming-generator"
+                onClick={() => trackEvent("clic_guides_tool_banner", { location: "guides-hub" })}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-primary-500 to-amber-500 text-white font-semibold text-sm hover:from-primary-600 hover:to-amber-600 transition-all shadow-lg shadow-primary-500/20"
+              >
+                <Wand2 className="w-4 h-4" />
+                <span>{t("toolBanner.button")}</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/tools/subtitle-fps-converter"
+                onClick={() => trackEvent("clic_guides_subtitle_tool_banner", { location: "guides-hub" })}
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-primary-500/40 bg-surface/80 text-primary-300 font-semibold text-sm hover:border-primary-400 hover:text-primary-200 transition-all"
+              >
+                <span>{t("toolBanner.subtitleToolButton")}</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

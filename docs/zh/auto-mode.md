@@ -78,3 +78,22 @@ cinerename auto /path/to/downloads --to /media/Plex --subs fr,en
 | Headless / NAS (Linux) | 标准输出 / 命令行重定向 (例如 `>> /var/log/cinerename.log 2>&1`) |
 
 在桌面应用中，您可以通过 **偏好设置 → 支持 → 复制日志** 或 **显示日志文件夹** 快速查看或导出诊断信息。CLI/headless 用法则可通过标准重定向持久化日志。
+
+## 下载客户端（Usenet 与 BitTorrent）
+
+除 **qBittorrent**、**Transmission** 和 **JDownloader** 外，CineRename 还原生集成：
+
+- **SABnzbd**（API 密钥）
+- **NZBGet**（JSON-RPC）
+- **Deluge**（WebUI JSON-RPC）
+- **rTorrent**（XML-RPC）
+
+配合 **Reflink CoW**（APFS/Btrfs/XFS）或 **硬链接** 可零额外空间占用整理已完成任务，并可开启**白名单杂项与空目录自动清理**。
+
+## 重命名后钩子与通知
+
+在**偏好设置 → 自动化 → 钩子**中配置批次完成后的自动动作：
+
+- **媒体服务器刷新** — **Plex**、**Jellyfin**、**Emby** 与 **Kodi**（本地 Kodi 可免密）。
+- **即时推送通知** — **Telegram**、**ntfy** 与 **Gotify**。
+- **本地脚本（`ShellCommand`）** — 严格校验可执行文件路径并传入明确参数；导入共享 JSON 配置时出于安全原因默认禁用。

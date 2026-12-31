@@ -86,6 +86,18 @@ export default async function GuidesHubPage({ params }: Props) {
       },
       {
         "@type": "TechArticle",
+        name: t("cards.dvdOrder.title"),
+        description: t("cards.dvdOrder.description"),
+        url: `${seo.url}/dvd-order-vs-aired-order-tv-shows`,
+      },
+      {
+        "@type": "TechArticle",
+        name: t("cards.nfoFanart.title"),
+        description: t("cards.nfoFanart.description"),
+        url: `${seo.url}/nfo-files-fanart-kodi-jellyfin-emby`,
+      },
+      {
+        "@type": "TechArticle",
         name: t("cards.subtitles.title"),
         description: t("cards.subtitles.description"),
         url: `${seo.url}/subtitle-naming-guide-plex-jellyfin`,
@@ -119,6 +131,12 @@ export default async function GuidesHubPage({ params }: Props) {
         name: t("cards.unraid.title"),
         description: t("cards.unraid.description"),
         url: `${seo.url}/unraid-docker-media-renamer`,
+      },
+      {
+        "@type": "TechArticle",
+        name: t("cards.reflinkAutomation.title"),
+        description: t("cards.reflinkAutomation.description"),
+        url: `${seo.url}/post-download-automation-reflink-nas`,
       },
       {
         "@type": "TechArticle",

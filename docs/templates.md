@@ -135,3 +135,26 @@ For transformations that require global context (sequential numbering over a who
 ::: warning Unexposed symbols
 Some technical media fields (overall bitrate, framerate, audio channels) are not yet exposed to the CineRename JS sandbox. If you need them, contact us by email — they can be added to `RenameTemplateContext`.
 :::
+
+## Folder-path templates
+
+Templates can define both the **filename** and the **folder structure** using `/` path separators (safe path normalization prevents directory traversal):
+
+```text
+Movies/{title} ({year})/{title} ({year}) [{resolution} {dynamic_range}]
+TV Shows/{title} ({year})/Season {season}/{title} - S{season}E{episode} - {episode_title}
+```
+
+Built-in presets include dedicated file and folder layouts for **Plex**, **Jellyfin**, **Emby**, **Kodi**, and **Infuse**.
+
+## Optional AI template assistant (Ollama / HTTPS)
+
+Need help writing a Token or JavaScript template? CineRename includes an optional **AI template assistant** in **Preferences → Naming templates**:
+
+- **Local Ollama** — runs 100% on your own machine (e.g. `http://127.0.0.1:11434`) with zero data leaving localhost.
+- **OpenAI-compatible HTTPS endpoint** — connect your own HTTPS provider with an optional API key stored in your OS keychain (never exported in plain JSON).
+- Describe the format you want in plain language, preview the generated pattern against sample metadata, and validate it safely in the QuickJS sandbox before saving.
+
+::: tip Strictly optional
+The AI assistant is disabled by default and never runs during renaming. Media matching itself always uses deterministic metadata databases (TheTVDB, TVmaze, AniList, Kitsu, Jikan).
+:::

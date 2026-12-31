@@ -92,3 +92,22 @@ Todos los eventos del pipeline y de fondo se registran en los logs estándar de 
 | Headless / NAS (Linux) | Salida estándar / redirección por shell (ej. `>> /var/log/cinerename.log 2>&1`) |
 
 En la aplicación de escritorio, puedes acceder directamente a través de **Preferencias → Soporte → Copiar logs** o **Mostrar carpeta de logs** para inspeccionar la actividad reciente o informar de un problema. En CLI/headless, redirige stdout/stderr a tu archivo de log persistente preferido.
+
+## Clientes de descarga (Usenet y BitTorrent)
+
+Además de **qBittorrent**, **Transmission** y **JDownloader**, CineRename se integra de forma nativa con:
+
+- **SABnzbd** (clave API)
+- **NZBGet** (JSON-RPC)
+- **Deluge** (WebUI JSON-RPC)
+- **rTorrent** (XML-RPC)
+
+Combina la importación con **Reflink CoW** (APFS/Btrfs/XFS) o **Hardlink** para organizar descargas completadas sin ocupar espacio extra y activa la **limpieza automática de residuos y carpetas vacías**.
+
+## Hooks post-renombrado y notificaciones
+
+Configura acciones automáticas tras cada lote en **Preferencias → Automatización → Hooks**:
+
+- **Actualización de servidores** — **Plex**, **Jellyfin**, **Emby** y **Kodi** (credenciales opcionales en Kodi local).
+- **Notificaciones instantáneas** — **Telegram**, **ntfy** y **Gotify**.
+- **Scripts locales (`ShellCommand`)** — ejecuta un binario local verificado con argumentos explícitos (desactivado automáticamente al importar ajustes JSON por seguridad).

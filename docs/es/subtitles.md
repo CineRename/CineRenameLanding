@@ -79,3 +79,23 @@ Cuando la subida tiene éxito, CineRename devuelve la URL pública de la página
 - La **sincronización perfecta no está garantizada**. El hash es la mejor señal, pero algunas releases necesitan otro candidato, un offset o una corrección de drift.
 - Los **animes poco conocidos** a veces tienen pocas o ninguna coincidencia en OpenSubtitles. CineRename puede usar metadatos de anime para mejorar la búsqueda, pero no puede crear subtítulos que no existen.
 - Los **subtítulos integrados** en el `.mkv` no se extraen; CineRename solo añade `.srt` externos.
+
+## Proveedores adicionales: Podnapisi y SubDL
+
+Además de OpenSubtitles, CineRename integra **Podnapisi** y **SubDL** en **Preferencias → Fuentes y subtítulos**:
+
+- Activa varios proveedores por orden de prioridad para mejorar los resultados en lanzamientos europeos, clásicos y anime.
+- Las claves API personales (p. ej. SubDL) se guardan de forma segura en el llavero del sistema.
+
+## Detección de pistas integradas y descarga por lotes
+
+- **Detección de subtítulos internos** — mediante el análisis nativo MKV/MP4/WebM, CineRename detecta qué idiomas ya vienen incrustados en el vídeo para evitar descargas duplicadas.
+- **Descarga por lotes** — selecciona toda una temporada o carpeta en el módulo Subtítulos para buscar y descargar todos los subtítulos en una sola pasada.
+
+## Conversión de FPS y ajuste de tiempo
+
+Si un subtítulo se desincroniza progresivamente (por ejemplo `25 fps` PAL frente a `23.976 fps` Blu-ray), utiliza el **conversor de FPS integrado**:
+
+- Convierte nativamente en Rust entre `23.976`, `24`, `25`, `29.97` y `30 fps`.
+- Combínalo con un desplazamiento constante en milisegundos (`+ms` / `-ms`) y revisa la vista previa antes de guardar.
+- También puedes probarlo al instante en el navegador con el [conversor FPS .srt gratuito](https://cinerename.app/es/tools/subtitle-fps-converter).

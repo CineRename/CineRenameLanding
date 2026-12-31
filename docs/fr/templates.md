@@ -135,3 +135,26 @@ Pour des transformations qui nécessitent du contexte global (numérotation séq
 ::: warning Symboles non exposés
 Certains champs media techniques (bitrate global, framerate, audio channels) ne sont pas encore exposés au sandbox JS de CineRename. Si vous en avez besoin, contactez-nous par email — ils peuvent être ajoutés à `RenameTemplateContext`.
 :::
+
+## Modèles de dossiers (chemins complets)
+
+Vos modèles peuvent définir à la fois le **nom de fichier** et l'**arborescence de dossiers** grâce au séparateur `/` (avec normalisation sécurisée empêchant toute traversée de répertoire) :
+
+```text
+Films/{title} ({year})/{title} ({year}) [{resolution} {dynamic_range}]
+Séries/{title} ({year})/Season {season}/{title} - S{season}E{episode} - {episode_title}
+```
+
+Des profils prêts à l'emploi incluent les modèles de fichiers et dossiers pour **Plex**, **Jellyfin**, **Emby**, **Kodi** et **Infuse**.
+
+## Assistant IA optionnel pour les modèles (Ollama / HTTPS)
+
+Besoin d'aide pour écrire un modèle Tokens ou JavaScript ? CineRename propose un **assistant IA optionnel** dans **Préférences → Modèles de nommage** :
+
+- **Ollama local** — tourne 100 % sur votre machine (ex. `http://127.0.0.1:11434`), aucune donnée ne quitte localhost.
+- **Point de terminaison HTTPS compatible OpenAI** — connectez votre propre fournisseur HTTPS avec clé API stockée dans le trousseau système (jamais incluse dans l'export JSON).
+- Décrivez en langage naturel le format souhaité, testez le modèle proposé sur un exemple et validez-le dans le bac à sable QuickJS avant de l'enregistrer.
+
+::: tip Strictement optionnel
+L'assistant IA est désactivé par défaut et n'intervient jamais pendant le renommage. L'identification des médias reste 100 % déterministe (TheTVDB, TVmaze, AniList, Kitsu, Jikan).
+:::

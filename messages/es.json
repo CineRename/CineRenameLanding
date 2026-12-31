@@ -305,18 +305,18 @@
       },
       "smartPresets": {
         "title": "Plantillas de nombrado inteligentes",
-        "description": "Plex, Jellyfin, Emby, Kodi — un clic aplica una convención lista para tu servidor.",
-        "extendedDescription": "Cada servidor multimedia tiene sus propias convenciones de nomenclatura. Ya uses Plex, Jellyfin, Emby o Kodi, selecciona tu tipo de servidor y CineRename formatea temporadas, episodios, años de películas y carpetas con el estilo esperado por esos servidores."
+        "description": "Plex, Jellyfin, Emby, Kodi e Infuse — un clic aplica plantillas oficiales de archivos y carpetas.",
+        "extendedDescription": "Cada servidor tiene reglas estrictas. Elige Plex, Jellyfin, Emby, Kodi o Infuse para aplicar plantillas de archivos y rutas de carpetas, orden de episodios (Emisión, DVD, Absoluto, Alternativo), archivos NFO enriquecidos y arte Fanart.tv."
       },
       "fineTune": {
         "title": "Ajuste fino",
-        "description": "Formato de nombre, idiomas preferidos, calidades aceptadas — adapta cada detalle a tu flujo.",
-        "extendedDescription": "Tome el control total de la organización de su biblioteca. Defina estructuras de carpetas personalizadas (por ejemplo, 'Películas/Año/Título'), priorice idiomas de audio específicos y filtre archivos de baja calidad. Su biblioteca, sus reglas exactas."
+        "description": "Edición en línea, herramientas por lotes, MediaInfo integrado, Reflink CoW, xattr y asistente IA opcional.",
+        "extendedDescription": "Edita títulos, temporadas o campos NFO en línea en Studio, analiza códecs MP4/MKV/WebM en Rust nativo, clona sin duplicar espacio mediante Reflink CoW, conserva metadatos xattr y redacta plantillas con un asistente IA opcional (Ollama local o HTTPS)."
       },
       "xmlExport": {
         "title": "Pipeline de automatización",
-        "description": "Suelta una carpeta y la app renombra, busca subtítulos y mueve los archivos listos a tu biblioteca final.",
-        "extendedDescription": "Automatiza tu flujo posterior a la descarga. El modo Pipeline permite configurar una cadena de acciones: soltar una carpeta, dejar que CineRename identifique el medio, buscar subtítulos coincidentes, renombrar con la plantilla elegida y mover los archivos listos a tu NAS o biblioteca Plex."
+        "description": "Conecta carpetas o SABnzbd, NZBGet, Deluge, rTorrent y qBittorrent: renombra, baja subtítulos, actualiza Emby/Kodi y notifica.",
+        "extendedDescription": "Automatiza todo el flujo post-descarga: carpetas vigiladas o clientes de descarga, Reflink/hardlink, subtítulos, limpieza de residuos y carpetas vacías, actualización de Plex/Jellyfin/Emby/Kodi y avisos en Telegram, ntfy, Gotify o scripts locales."
       },
       "cli": {
         "title": "CLI, Scheduler y NAS Docker",
@@ -325,13 +325,13 @@
       },
       "dryRunReport": {
         "title": "Informes dry-run exportables",
-        "description": "Prueba tus reglas de renombrado de forma segura y exporta los resultados a CSV/JSON sin modificar ni un solo archivo.",
-        "extendedDescription": "Perfecto para configuraciones multimedia complejas y usuarios cautelosos. Ejecute una simulación 'Dry-Run' para ver qué haría CineRename con sus archivos sin tocarlos. Puede exportar este resumen completo como un informe CSV o JSON para auditar los cambios planificados o revisarlos sin conexión."
+        "description": "Informes dry-run en CSV/JSON y exportación/importación JSON de ajustes sin secretos.",
+        "extendedDescription": "Simula tus reglas con informes CSV/JSON sin tocar el disco y migra todos tus perfiles, plantillas y reglas entre equipos en JSON sin secretos (las claves API permanecen locales y los scripts shell se importan desactivados)."
       },
       "watchFolders": {
         "title": "Carpetas vigiladas (Watch Folders)",
-        "description": "CineRename escucha tus carpetas de descargas e importa automáticamente los nuevos archivos de video en cuanto aparecen.",
-        "extendedDescription": "Deja que CineRename gestione tareas repetitivas con cuidado. Configura carpetas vigiladas o imports desde clientes de descarga, revisa los dry-runs para coincidencias inciertas y deja que los archivos listos pasen a tu biblioteca cuando el pipeline esté activado."
+        "description": "Carpetas vigiladas en tiempo real y clientes (qBittorrent, SABnzbd, NZBGet, Deluge, rTorrent).",
+        "extendedDescription": "Monitoriza carpetas de descargas o consulta qBittorrent, SABnzbd, NZBGet, Deluge y rTorrent con detección de estabilidad, Reflink/hardlink, limpieza automática y webhooks post-renombrado."
       },
       "checksums": {
         "title": "Verificación de Checksums",
@@ -350,13 +350,13 @@
       },
       "audioVideoSync": {
         "title": "Matching de subtítulos",
-        "description": "Módulo OpenSubtitles integrado: huella del archivo primero, fallback de metadatos, previsualización, descarga y nombrado.",
-        "extendedDescription": "¿Cansado de los subtítulos desfasados por 2 segundos? CineRename integra OpenSubtitles, busca primero por huella del archivo y luego recurre al título e IDs de metadatos. Puedes previsualizar el subtítulo antes de descargarlo y ajustar offset o drift cuando una release necesite corrección de timing."
+        "description": "OpenSubtitles, Podnapisi y SubDL: detección de pistas integradas, descarga por lotes, conversión FPS y sincronización.",
+        "extendedDescription": "Busca en OpenSubtitles, Podnapisi y SubDL, omite vídeos que ya incluyen pista integrada, descarga temporadas completas por lotes, previsualiza líneas y corrige deriva 23.976 ↔ 25 fps o desfases en milisegundos."
       },
       "repetitionRemover": {
         "title": "Caza de duplicados",
-        "description": "Detecta automáticamente copias multi-calidad (1080p, 4K…), sugiere la mejor versión y libera espacio.",
-        "extendedDescription": "Deje de desperdiciar un valioso espacio en el disco duro. Al analizar su biblioteca, CineRename detecta de manera inteligente si tiene varias versiones de la misma película o episodio (ej., una versión 720p y una versión 4K HDR). Sugiere conservar solo el archivo de mayor calidad y eliminar los duplicados."
+        "description": "Detecta duplicados exactos SHA-256 y multicalidad (1080p, 4K…) con papelera del sistema + Auditoría de episodios faltantes.",
+        "extendedDescription": "Recupera espacio sin riesgo y detecta huecos en tu biblioteca. CineRename identifica copias idénticas (SHA-256 parcial) y duplicados multicalidad enviándolos a la Papelera del sistema, mientras Auditoría comprueba episodios faltantes en línea y limpia residuos en un clic."
       },
       "multilingual": {
         "title": "Multilingüe, multiformato",
@@ -365,8 +365,8 @@
       },
       "blazingPreview": {
         "title": "Vista previa instantánea",
-        "description": "El Studio muestra en tiempo real el resultado exacto de cada renombrado. Sin sorpresas.",
-        "extendedDescription": "No más errores de cambio de nombre a ciegas. El panel interactivo Studio le muestra exactamente cómo se verán sus archivos antes de confirmar cualquier cambio en el disco. Vea el nombre antiguo junto con el nuevo nombre compatible con Plex antes de aplicar."
+        "description": "Vista previa en directo con edición en línea, herramientas por lotes, editor NFO y arte Fanart.tv.",
+        "extendedDescription": "Revisa cada nombre, carpeta, insignia MediaInfo y campo NFO antes de tocar un solo archivo. Ajusta títulos u orden de episodios en línea, descarga arte Fanart.tv y aplica con deshacer en 1 clic."
       },
       "optimizedPro": {
         "title": "Historial y deshacer en un clic",
@@ -536,11 +536,11 @@
   "roadmap": {
     "title": "Hoja de ruta CineRename",
     "items": {
-      "v10": "✅ v0.1 — Renombrado Studio + Historial + Deshacer",
-      "v11": "✅ v0.2 — OpenSubtitles + duplicados multi-calidad",
-      "v20": "🔜 v0.3 — Empaquetado de releases + actualización directa",
-      "v21": "🔜 v0.4 — Publicación en tiendas y gestores de paquetes",
-      "v22": "🔜 v0.5 — Mejoras de metadatos y subtítulos"
+      "v10": "✅ v0.1 — Studio de renombrado + Historial + Deshacer",
+      "v11": "✅ v0.2 — OpenSubtitles + duplicados multicalidad",
+      "v20": "✅ v0.3 — Paquetes multi-OS + actualizaciones directas firmadas",
+      "v21": "✅ v0.4 — Microsoft Store, Snap, Homebrew y Unraid",
+      "v22": "✅ v0.5 — Órdenes de episodios, NFO/Fanart.tv, Reflink, Auditoría, Podnapisi/SubDL y hooks"
     }
   },
   "faq": {
@@ -787,6 +787,34 @@
     "guideExtrasTrailers": {
       "title": "Extras, Making-of y Tráilers en Plex y Jellyfin",
       "description": "Cómo nombrar escenas eliminadas, featurettes, entrevistas y tráilers locales en Plex y Jellyfin sin generar películas duplicadas."
+    },
+    "embyRenamer": {
+      "title": "Renombrador Emby — Películas, series, NFO y refresh",
+      "description": "Renombra películas, series, anime y subtítulos para Emby con [tvdbid=...], editor NFO avanzado, Fanart.tv y actualización automática de Emby."
+    },
+    "kodiRenamer": {
+      "title": "Renombrador Kodi — Editor NFO avanzado y Fanart.tv",
+      "description": "Organiza películas, series y anime para Kodi con editor .nfo, arte Fanart.tv (clearlogo, discart), orden DVD y actualización JSON-RPC automática."
+    },
+    "infuseRenamer": {
+      "title": "Renombrador Infuse para Apple TV, iPad y Mac",
+      "description": "Renombra películas, series, anime y subtítulos para Firecore Infuse en SMB, NAS y WebDAV. Etiquetas MediaInfo HDR/DV y deshacer en 1 clic."
+    },
+    "subtitleTool": {
+      "title": "Conversor FPS de subtítulos .SRT gratis en línea",
+      "description": "Convierte el framerate de subtítulos .srt (23.976 ↔ 25 ↔ 24 fps) y ajusta desfases en ms 100 % local en tu navegador, sin subir archivos."
+    },
+    "guideDvdOrder": {
+      "title": "Orden DVD vs Emisión vs Absoluto en series (2026)",
+      "description": "Soluciona episodios desordenados en Plex, Jellyfin, Emby y Kodi eligiendo el orden TheTVDB DVD, Emisión, Absoluto o Alternativo."
+    },
+    "guideNfoFanart": {
+      "title": "Guía de archivos NFO y arte Fanart.tv (Kodi, Emby)",
+      "description": "Edita metadatos .nfo en línea y organiza arte local Fanart.tv (clearlogo, clearart, discart, banner) para Kodi, Emby y Jellyfin."
+    },
+    "guideReflinkAutomation": {
+      "title": "Automatización NAS sin duplicados: Reflink y hooks",
+      "description": "Conecta qBittorrent, SABnzbd, NZBGet, Deluge y rTorrent con clonado Reflink CoW, limpieza automática y alertas Telegram, ntfy y Gotify."
     }
   },
   "footer": {
@@ -859,32 +887,32 @@
         },
         "workflow": {
           "label": "Flujo de trabajo",
-          "cineRename": "Flujo fluido y guiado: renombramiento, subtítulos, duplicados e historial de deshacer en 1 clic.",
+          "cineRename": "Studio fluido con edición en línea, herramientas por lotes, editor NFO avanzado, Fanart.tv, subtítulos, duplicados y deshacer en 1 clic.",
           "filebot": "Flujo rígido y complejo, cambios a ciegas sin historial de deshacer accesible en caso de fallo."
         },
         "matching": {
           "label": "Identificación",
-          "cineRename": "Búsqueda inteligente multifuente (TheTVDB, TVmaze, AniList, Kitsu) con resolución guiada.",
+          "cineRename": "Emparejamiento multifuente (TheTVDB con orden Emisión/DVD/Absoluto/Alternativo, TVmaze, AniList, Kitsu, Jikan), resolución guiada y metadatos xattr.",
           "filebot": "Motor antiguo que a menudo requiere ajustes manuales o parámetros tediosos."
         },
         "templates": {
           "label": "Formatos de nombre",
-          "cineRename": "Presets listos para Plex, Jellyfin, Emby y Kodi, personalizables sin programar nada.",
+          "cineRename": "Plantillas de archivos y carpetas para Plex, Jellyfin, Emby, Kodi e Infuse, MediaInfo nativo y asistente IA opcional (Ollama/HTTPS).",
           "filebot": "Sintaxis Groovy compleja y engorrosa, orientada únicamente a usuarios técnicos."
         },
         "subtitles": {
           "label": "Subtítulos",
-          "cineRename": "Búsqueda OpenSubtitles integrada, vista previa, elección de idiomas, conversión y ajuste de desfase.",
+          "cineRename": "OpenSubtitles, Podnapisi y SubDL, detección de pistas integradas, descarga por lotes, vista previa, conversión FPS (23.976 ↔ 25 fps) y desfase.",
           "filebot": "Soporte básico e incómodo, sin vista previa visual ni sincronización integrada."
         },
         "duplicates": {
           "label": "Gestor de duplicados",
-          "cineRename": "Analizador de duplicados multicalidad (resolución, códecs, pistas de audio, subtítulos) con sugerencias inteligentes.",
+          "cineRename": "Detector exacto SHA-256 y multicalidad con Papelera del sistema + Auditoría en línea de episodios faltantes y limpieza de residuos.",
           "filebot": "Sin detector de duplicados integrado: obliga a clasificar a mano o usar software externo."
         },
         "automation": {
           "label": "Automatización",
-          "cineRename": "Carpetas vigiladas nativas, CLI moderno en Rust, planificador e integración limpia.",
+          "cineRename": "Carpetas vigiladas, clonado Reflink CoW, qBittorrent/SABnzbd/NZBGet/Deluge/rTorrent, actualización Emby/Kodi/Plex/Jellyfin y hooks Telegram/ntfy/Gotify/scripts.",
           "filebot": "Dependencia pesada de scripts AMC en terminal, difíciles de mantener y frágiles ante actualizaciones."
         },
         "nas": {
@@ -1010,28 +1038,28 @@
         },
         {
           "label": "Gestión de subtítulos",
-          "cineRename": "Búsqueda integrada en OpenSubtitles, vista previa, desfase temporal y sincronización.",
+          "cineRename": "Búsqueda en OpenSubtitles, Podnapisi y SubDL, detección de pistas integradas, descarga por lotes, conversión FPS y sincronización.",
           "competitor": "Búsqueda básica de subtítulos sin previsualización de texto ni ajuste temporal fino.",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "Detección de duplicados",
-          "cineRename": "Analizador multi-calidad comparando resoluciones, códecs y pistas de audio con sugerencias inteligentes.",
+          "cineRename": "Detector de duplicados exactos SHA-256 y multicalidad (Papelera OS) + Auditoría en línea de episodios faltantes.",
           "competitor": "Sin herramienta dedicada de comparación multi-calidad para limpiar versiones duplicadas.",
           "tone": "bad",
           "highlight": true
         },
         {
           "label": "Formatos Plex y Jellyfin",
-          "cineRename": "Preajustes oficiales estrictos listos para usar (carpetas, IDs TVDB) sin programar.",
+          "cineRename": "Perfiles Plex, Jellyfin, Emby, Kodi e Infuse (archivos + carpetas), editor NFO avanzado, Fanart.tv y orden DVD/Absoluto sin scripts.",
           "competitor": "Configuración manual de patrones complejos mediante una sintaxis intrincada de etiquetas.",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "Carpetas vigiladas y NAS",
-          "cineRename": "Supervisión nativa en tiempo real, CLI headless moderno, Docker optimizado y paquetes Synology.",
+          "cineRename": "Carpetas vigiladas, Reflink CoW, SABnzbd/NZBGet/Deluge/rTorrent, hooks Telegram/ntfy/Gotify, CLI headless y Docker.",
           "competitor": "Modo CLI restringido a la versión Pro de pago, mayor carga en servidores NAS modestos.",
           "tone": "warning",
           "highlight": false
@@ -1156,21 +1184,21 @@
         },
         {
           "label": "Subtítulos integrados",
-          "cineRename": "Búsqueda, descarga, calibración de sincronización y conversión de subtítulos en OpenSubtitles.",
+          "cineRename": "Búsqueda por lotes en OpenSubtitles, Podnapisi y SubDL, pistas integradas, conversión FPS y sincronización (sin Bazarr).",
           "competitor": "No incluido (requiere instalar y configurar un servicio independiente como Bazarr).",
           "tone": "bad",
           "highlight": false
         },
         {
           "label": "Limpieza de duplicados",
-          "cineRename": "Analizador multi-calidad inteligente para comparar códecs y resoluciones y eliminar duplicados.",
+          "cineRename": "Limpieza de duplicados SHA-256 y multicalidad (Papelera OS) + Auditoría en línea de episodios faltantes.",
           "competitor": "Sustituye archivos según perfiles automáticos sin herramienta de comparación visual interactiva.",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "Organización puntual",
-          "cineRename": "Ideal para organizar una carpeta desordenada, disco externo o memoria USB en un momento.",
+          "cineRename": "Ideal tanto para carpetas puntuales como para automatizar SABnzbd, NZBGet, Deluge, rTorrent y qBittorrent con Reflink CoW y hooks Telegram/ntfy/Gotify.",
           "competitor": "Incómodo para renombrados puntuales sin indexar por completo la serie en la base de datos.",
           "tone": "bad",
           "highlight": true
@@ -1288,21 +1316,21 @@
         },
         {
           "label": "Subtítulos automáticos",
-          "cineRename": "Búsqueda integrada en OpenSubtitles con vista previa, ajuste de desfase y descarga.",
+          "cineRename": "Búsqueda integrada en OpenSubtitles, Podnapisi y SubDL, pistas integradas, conversión FPS y sincronización.",
           "competitor": "No integrado (requiere instalar y configurar Bazarr de forma independiente).",
           "tone": "bad",
           "highlight": false
         },
         {
           "label": "Detección de duplicados",
-          "cineRename": "Analizador comparativo de resoluciones (4K, 1080p), tasas de bits y audio para hacer limpieza.",
+          "cineRename": "Detector exacto SHA-256 + multicalidad (4K, HDR, Dolby Vision, códecs) con envío seguro a la Papelera OS.",
           "competitor": "Sustitución automática según perfiles de calidad sin comparación visual interactiva.",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "Integración con Plex y Jellyfin",
-          "cineRename": "Genera la jerarquía exacta con identificadores TVDB para una indexación perfecta.",
+          "cineRename": "Perfiles Plex, Jellyfin, Emby, Kodi e Infuse, editor NFO avanzado, Fanart.tv y actualización automática de la biblioteca.",
           "competitor": "Excelente formato para películas, pero requiere configurar rutas raíz y perfiles.",
           "tone": "warning",
           "highlight": false
@@ -1955,7 +1983,7 @@
       "rows": [
         {
           "label": "Objetivo principal",
-          "cineRename": "Renombrado, organización, subtítulos y limpieza de duplicados rápidos y seguros.",
+          "cineRename": "Renombrado rápido y seguro, editor NFO enriquecido, arte Fanart.tv (clearlogo/clearart/discart), subtítulos, Auditoría y limpieza de duplicados en una sola app.",
           "competitor": "Edición manual de archivos NFO, actores y fanarts principalmente para Kodi.",
           "tone": "warning",
           "highlight": true
@@ -1969,14 +1997,14 @@
         },
         {
           "label": "Detección de duplicados",
-          "cineRename": "Herramienta de auditoría multi-calidad comparando resolución, tasa de bits y audio.",
+          "cineRename": "Detector exacto SHA-256 + multicalidad a Papelera OS y Auditoría en línea de episodios faltantes.",
           "competitor": "Sin comparador de duplicados integrado.",
           "tone": "bad",
           "highlight": true
         },
         {
           "label": "Gestión de subtítulos",
-          "cineRename": "Descarga desde OpenSubtitles, selección de idioma, conversión y desfase temporal.",
+          "cineRename": "Descarga por lotes en OpenSubtitles, Podnapisi y SubDL, pistas integradas, conversión FPS y sincronización.",
           "competitor": "Soporte escaso o nulo de subtítulos sincronizados.",
           "tone": "bad",
           "highlight": false
@@ -1997,7 +2025,7 @@
         },
         {
           "label": "Compatibilidad con servidores",
-          "cineRename": "Formatos y estructuras optimizados para Plex, Jellyfin, Emby y Kodi.",
+          "cineRename": "Perfiles optimizados, NFO y actualización automática para Plex, Jellyfin, Emby, Kodi e Infuse.",
           "competitor": "Especializado para Kodi, menos adaptable a las pautas de Plex y Jellyfin.",
           "tone": "warning",
           "highlight": false
@@ -2522,7 +2550,7 @@
   },
   "atAGlance": {
     "title": "CineRename de un vistazo",
-    "summary": "CineRename es la aplicación moderna que renombra y organiza automáticamente películas, series, anime y subtítulos para bibliotecas de Plex, Jellyfin, Emby y Kodi. Desarrollada en Rust como una alternativa rápida a FileBot y tinyMediaManager, procesa tus archivos directamente en local sin subirlos a internet, muestra una vista previa antes de tocar cualquier archivo y conserva un historial para deshacer con un solo clic. Funciona en Windows, macOS, Linux, NAS y Docker con prueba gratuita, con licencias Pro de 2 € al mes, 5 € al año o 40 € de por vida.",
+    "summary": "CineRename es el renombrador multimedia moderno que renombra y organiza automáticamente películas, series, anime y subtítulos para Plex, Jellyfin, Emby, Kodi e Infuse. Creado en Rust como alternativa rápida a FileBot y tinyMediaManager, procesa tus archivos 100 % en local sin subidas, muestra vista previa con edición en línea, editor NFO avanzado, Fanart.tv, clonado Reflink CoW y metadatos xattr, y mantiene historial para deshacer en 1 clic. Funciona en Windows, macOS, Linux, NAS y Docker. Plan gratuito incluido; Pro desde 2 €/mes, 5 €/año o 40 € de por vida.",
     "facts": [
       {
         "label": "Categoría",
@@ -2534,19 +2562,19 @@
       },
       {
         "label": "Fuentes de metadatos",
-        "value": "TheTVDB, TVmaze, AniList, Kitsu"
+        "value": "TheTVDB (orden Emisión, DVD, Absoluto y Alternativo), TVmaze, AniList, Kitsu, Jikan y Fanart.tv opcional (BYOK)"
       },
       {
         "label": "Subtítulos",
-        "value": "OpenSubtitles (primero la huella del archivo, después los metadatos)"
+        "value": "OpenSubtitles, Podnapisi y SubDL — búsqueda por huella/metadatos, conversión FPS, pistas integradas y descarga por lotes"
       },
       {
         "label": "Servidores multimedia",
-        "value": "Plex, Jellyfin, Emby, Kodi"
+        "value": "Plex, Jellyfin, Emby, Kodi e Infuse (con actualización automática de Plex, Jellyfin, Emby y Kodi)"
       },
       {
         "label": "Privacidad",
-        "value": "Procesamiento 100 % local: tus archivos de vídeo permanecen en tu ordenador y nunca se suben a internet"
+        "value": "Procesamiento 100 % local, cero subidas, llavero del sistema y exportación/importación JSON sin secretos"
       },
       {
         "label": "Precios",
@@ -2619,7 +2647,7 @@
       {
         "key": "metadata",
         "label": "Identificación automática de películas y series",
-        "cinerename": "Sí (TheTVDB, TVmaze, AniList, Kitsu)",
+        "cinerename": "Sí (TheTVDB Emisión/DVD/Absoluto/Alternativo, TVmaze, AniList, Kitsu, Jikan y Fanart.tv)",
         "filebot": "Sí (TheTVDB, TheMovieDB, AniDB)",
         "tinymediamanager": "Sí (TheMovieDB, TheTVDB)",
         "renameflow": "Sí (TMDB, TheTVDB, AniList)",
@@ -2629,7 +2657,7 @@
       {
         "key": "subtitles",
         "label": "Subtítulos automáticos",
-        "cinerename": "Sí (Búsqueda OpenSubtitles por hash de archivo + metadatos)",
+        "cinerename": "Sí (OpenSubtitles, Podnapisi y SubDL + conversión FPS y pistas integradas)",
         "filebot": "Sí (OpenSubtitles)",
         "tinymediamanager": "Sí (Solo versión Pro 12 €/año)",
         "renameflow": "Sí (Solo versión Pro)",
@@ -2639,7 +2667,7 @@
       {
         "key": "duplicates",
         "label": "Limpiador de vídeos duplicados",
-        "cinerename": "Sí (Detección multicálidad 4K/1080p, revisión segura y purga)",
+        "cinerename": "Sí (Duplicados SHA-256 + multicalidad 4K/1080p a Papelera OS + Auditoría faltantes)",
         "filebot": "No",
         "tinymediamanager": "Básico",
         "renameflow": "No",
@@ -2649,7 +2677,7 @@
       {
         "key": "watchFolders",
         "label": "Carpetas vigiladas en segundo plano",
-        "cinerename": "Sí (Vigilancia nativa en segundo plano con debouncer de estabilidad)",
+        "cinerename": "Sí (Carpetas vigiladas, Reflink CoW, SABnzbd/NZBGet/Deluge/rTorrent y hooks Telegram/ntfy/Gotify)",
         "filebot": "Sí (Requiere scripts Groovy complejos y CLI)",
         "tinymediamanager": "No",
         "renameflow": "No (Técnicamente imposible en el navegador)",
@@ -2980,6 +3008,24 @@
         "title": "Extras locales, Making-of y Tráilers",
         "description": "Organiza escenas eliminadas, featurettes, entrevistas y tráilers para que Plex y Jellyfin los muestren como extras y no como duplicados.",
         "readTime": "6 min de lectura"
+      },
+      "dvdOrder": {
+        "category": "Orden de episodios",
+        "title": "Orden DVD vs Emisión vs Absoluto",
+        "description": "Por qué Firefly o Futurama fallan en Plex/Kodi y cómo cambiar al orden TheTVDB correcto antes de renombrar.",
+        "readTime": "6 min"
+      },
+      "nfoFanart": {
+        "category": "NFO y Arte",
+        "title": "Guía de archivos NFO avanzados y Fanart.tv",
+        "description": "Edita .nfo en línea y añade clearlogo, clearart, banner y discart localmente para Kodi, Emby y Jellyfin.",
+        "readTime": "7 min"
+      },
+      "reflinkAutomation": {
+        "category": "NAS y Automatización",
+        "title": "Automatización sin duplicados: Reflink, clientes y hooks",
+        "description": "Mantén el seeding sin duplicar espacio usando Reflink CoW con SABnzbd, NZBGet, Deluge, rTorrent, qBittorrent y alertas Telegram/ntfy.",
+        "readTime": "8 min"
       }
     },
     "cheatSheet": {
@@ -3008,7 +3054,8 @@
       "badge": "Herramienta online gratis",
       "title": "Prueba tus nombres de Plex y Jellyfin en vivo",
       "subtitle": "Pega nombres desordenados y previsualiza al instante estructuras válidas para Plex, Jellyfin, Emby, Kodi o Infuse en tu navegador — 100 % local, sin subir nada.",
-      "button": "Abrir generador de nombres"
+      "button": "Abrir generador de nombres",
+      "subtitleToolButton": "Conversor FPS .srt"
     }
   },
   "guidePlexJellyfin": {
@@ -3753,24 +3800,39 @@
       },
       "rows": [
         {
-          "target": "TheTVDB / TVmaze / AniList / Kitsu",
-          "sent": "Título detectado, año, número de temporada/episodio e idioma",
-          "neverSent": "Bytes de vídeo, rutas completas, archivos personales o inventarios"
+          "target": "TheTVDB / TVmaze / AniList / Kitsu / Jikan",
+          "sent": "Título analizado, año, temporada/episodio, orden de episodios e idioma elegido",
+          "neverSent": "Bytes de vídeo, rutas completas, archivos personales o inventarios de biblioteca"
         },
         {
-          "target": "OpenSubtitles",
-          "sent": "Hash OpenSubtitles de 64 KB, tamaño de archivo, título e idioma",
-          "neverSent": "Flujos de vídeo, pistas de audio ni otros archivos del disco"
+          "target": "OpenSubtitles / Podnapisi / SubDL",
+          "sent": "Huella del archivo, tamaño, título e idioma solicitado (solo proveedores activados)",
+          "neverSent": "Flujos de vídeo, pistas de audio u otros archivos del disco"
+        },
+        {
+          "target": "Fanart.tv (BYOK opcional)",
+          "sent": "ID de TheTVDB/IMDb y tu propia clave API de Fanart.tv cuando activas arte extendido",
+          "neverSent": "Nombres de archivo, rutas locales o contenido de vídeo"
+        },
+        {
+          "target": "Hooks opcionales y servidores locales (Plex, Jellyfin, Emby, Kodi, Telegram, ntfy, Gotify)",
+          "sent": "Señal de actualización o resumen de renombrado solo a destinos que configures",
+          "neverSent": "Archivos multimedia ni secretos; la exportación JSON excluye secretos y desactiva scripts shell al importar"
+        },
+        {
+          "target": "Asistente IA opcional de plantillas (Ollama local o HTTPS)",
+          "sent": "Solo tu consulta de plantilla (cero tráfico si está desactivado; 100 % localhost con Ollama)",
+          "neverSent": "Vídeos, inventarios de biblioteca ni claves API"
         },
         {
           "target": "Lemon Squeezy (solo Pro)",
-          "sent": "Clave de licencia e identificador de dispositivo al activar",
-          "neverSent": "Nombres de películas, carpetas ni contenido de tu biblioteca"
+          "sent": "Clave de licencia e identificador de dispositivo en activación/validación",
+          "neverSent": "Nombres de archivos, carpetas o contenido de tu colección"
         },
         {
           "target": "GitHub Releases (Actualizador)",
           "sent": "Versión actual de la app, sistema operativo y arquitectura CPU",
-          "neverSent": "Datos personales, rutas locales ni credenciales"
+          "neverSent": "Datos personales, rutas de biblioteca ni credenciales"
         }
       ]
     },
@@ -4583,7 +4645,7 @@
         },
         {
           "label": "Precisión de metadatos",
-          "cineRename": "Emparejamiento determinista con TheTVDB, TVmaze, AniList, Kitsu, Jikan y MediaInfo.",
+          "cineRename": "Coincidencia determinista con TheTVDB (Emisión/DVD/Absoluto/Alternativo), TVmaze, AniList, Kitsu y Jikan + MediaInfo nativo, más asistente IA opcional (Ollama local/HTTPS) para crear plantillas.",
           "competitor": "Inferencia por LLM en la nube o configuración manual con Ollama.",
           "tone": "warn",
           "highlight": true
@@ -4604,13 +4666,13 @@
         },
         {
           "label": "Subtítulos y sincronización",
-          "cineRename": "Búsqueda en OpenSubtitles, visor integrado y renombrado automático .forced/.sdh.",
+          "cineRename": "Búsqueda por lotes en OpenSubtitles, Podnapisi y SubDL, pistas integradas, conversión FPS y sincronización .forced/.sdh.",
           "competitor": "Sin búsqueda ni sincronización de subtítulos multimedia.",
           "tone": "bad"
         },
         {
           "label": "Limpieza de duplicados multi-calidad",
-          "cineRename": "Detección de duplicados comparando 4K, HDR10, Dolby Vision y códecs con MediaInfo.",
+          "cineRename": "Detección exacta SHA-256 + grupos multicalidad (4K, HDR10, Dolby Vision) a Papelera OS y Auditoría de biblioteca.",
           "competitor": "No disponible.",
           "tone": "bad"
         },
@@ -4905,6 +4967,330 @@
       "ctaTitle": "Mantén tu biblioteca Jellyfin ordenada automáticamente",
       "ctaBody": "Prueba gratis en Linux, Docker, macOS o Windows; Pro desde 2 €/mes o 40 € de por vida.",
       "ctaButton": "Descargar CineRename gratis"
+    },
+    "emby": {
+      "breadcrumbLabel": "Renombrador Emby",
+      "badge": "Emby Media Server · Windows, macOS, Linux y Docker",
+      "h1": "Renombrador automático para Emby y organizador de biblioteca",
+      "subtitle": "Aplica las convenciones oficiales de Emby y [tvdbid=...], genera archivos NFO avanzados y arte Fanart.tv, y actualiza tu servidor Emby automáticamente tras cada lote.",
+      "directAnswerTitle": "Respuesta rápida: ¿cómo nombrar archivos para Emby?",
+      "directAnswerBody": "Emby recomienda Película (Año) [tvdbid=...]/Película (Año).mkv (con sufijos separados por guion para multiversión) y Serie (Año)/Season 01/Serie - S01E01 - Título.mkv. CineRename incluye un perfil dedicado para Emby con NFO enriquecido, Fanart.tv, subtítulos sincronizados y actualización automática.",
+      "primaryCta": "Descargar CineRename gratis",
+      "secondaryCta": "Ver precios (2 €/mes o 40 € de por vida)",
+      "examplesTitle": "Formatos oficiales de Emby automatizados por CineRename",
+      "examplesSubtitle": "Perfil Emby diseñado para el escáner, agrupación multiversión y metadatos locales.",
+      "colType": "Tipo de medio",
+      "colBefore": "Nombre original",
+      "colAfter": "Salida lista para Emby",
+      "examples": [
+        {
+          "type": "Película + ID TVDB",
+          "before": "Dune.Part.Two.2024.2160p.UHD.BluRay.x265.HDR10.mkv",
+          "after": "Movies/Dune Part Two (2024) [tvdbid=342186]/Dune Part Two (2024) - 2160p HDR10.mkv"
+        },
+        {
+          "type": "Película multiversión",
+          "before": "Blade.Runner.1982.Final.Cut.1080p.BluRay.REMUX.mkv",
+          "after": "Movies/Blade Runner (1982)/Blade Runner (1982) - Final Cut 1080p.mkv"
+        },
+        {
+          "type": "Episodio de serie",
+          "before": "Severance.S02E01.Hello.Ms.Cobel.1080p.WEB-DL.mkv",
+          "after": "TV Shows/Severance (2022) [tvdbid=371980]/Season 02/Severance - S02E01 - Hello, Ms. Cobel.mkv"
+        },
+        {
+          "type": "Subtítulo forzado",
+          "before": "Severance.S02E01.French.Forced.srt",
+          "after": "TV Shows/Severance (2022) [tvdbid=371980]/Season 02/Severance - S02E01 - Hello, Ms. Cobel.fr.forced.srt"
+        }
+      ],
+      "benefitsTitle": "Por qué los usuarios de Emby eligen CineRename",
+      "benefits": [
+        {
+          "title": "Perfil Emby dedicado y actualización automática",
+          "body": "Activa el perfil Emby en un clic para carpetas, sufijos multiversión y [tvdbid=...], y deja que CineRename actualice tu biblioteca Emby al terminar."
+        },
+        {
+          "title": "Editor NFO avanzado y arte Fanart.tv",
+          "body": "Edita campos NFO en línea desde Studio y descarga clearlogo, clearart, banner y discart con Fanart.tv (BYOK)."
+        },
+        {
+          "title": "Orden Emisión, DVD, Absoluto y Alternativo",
+          "body": "Corrige series cuyo orden DVD difiere de la emisión original eligiendo el orden exacto de TheTVDB antes de renombrar."
+        },
+        {
+          "title": "Reflink sin duplicar espacio y clientes de descarga",
+          "body": "Conecta qBittorrent, SABnzbd, NZBGet, Deluge o rTorrent y clona con Reflink CoW en APFS/Btrfs/XFS sin duplicar espacio en el NAS."
+        }
+      ],
+      "stepsTitle": "Organiza tu biblioteca Emby en 3 pasos",
+      "steps": [
+        {
+          "title": "Elige el perfil Emby",
+          "body": "Selecciona Emby en CineRename y añade opcionalmente la URL y clave API de tu servidor Emby para actualización automática."
+        },
+        {
+          "title": "Arrastra carpetas y revisa la vista previa",
+          "body": "Comprueba nombres, edita campos NFO en línea y verifica insignias MediaInfo 4K/HDR."
+        },
+        {
+          "title": "Aplica, actualiza Emby y conserva Deshacer en 1 clic",
+          "body": "CineRename organiza archivos, descarga subtítulos (OpenSubtitles, Podnapisi, SubDL), actualiza Emby y guarda historial completo."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes — Emby",
+      "faq": [
+        {
+          "q": "¿Puede CineRename actualizar mi servidor Emby automáticamente?",
+          "a": "Sí. Activa el hook de Emby con tu URL local y clave API para actualizar la biblioteca tras cada lote."
+        },
+        {
+          "q": "¿Admite agrupación multiversión de Emby?",
+          "a": "Sí. Con el perfil Emby y etiquetas MediaInfo puedes añadir sufijos como - 2160p HDR10 en la misma carpeta."
+        },
+        {
+          "q": "¿Funciona en Synology, Unraid o Docker junto a Emby?",
+          "a": "Sí. El contenedor Rust nativo funciona con Watch Folders y Reflink/hardlink en NAS x64 y ARM64."
+        }
+      ],
+      "relatedTitle": "Recursos relacionados para Emby",
+      "relatedLinks": [
+        {
+          "href": "/guides/kodi-emby-infuse-naming-guide",
+          "label": "Guía Kodi, Emby e Infuse"
+        },
+        {
+          "href": "/guides/nfo-files-fanart-kodi-jellyfin-emby",
+          "label": "Guía NFO y Fanart.tv"
+        },
+        {
+          "href": "/jellyfin-renamer",
+          "label": "Renombrador Jellyfin"
+        },
+        {
+          "href": "/tools/plex-naming-generator",
+          "label": "Generador de nombres gratis"
+        }
+      ],
+      "ctaTitle": "Consigue una biblioteca Emby impecable",
+      "ctaBody": "20 renombrados gratis el día 1 (luego 2/día), 100 % local y deshacer en 1 clic.",
+      "ctaButton": "Descargar CineRename gratis"
+    },
+    "kodi": {
+      "breadcrumbLabel": "Renombrador Kodi",
+      "badge": "Kodi Media Center · Editor NFO y Fanart.tv",
+      "h1": "Renombrador Kodi, editor NFO avanzado y organizador Fanart.tv",
+      "subtitle": "Renombra películas, series y anime para Kodi, edita archivos .nfo en línea, descarga arte Fanart.tv (clearlogo, clearart, discart, banner) y actualiza Kodi por JSON-RPC.",
+      "directAnswerTitle": "Respuesta rápida: ¿qué necesita Kodi para un escaneo local instantáneo?",
+      "directAnswerBody": "Kodi funciona al instante cuando cada película está en Película (Año)/Película (Año).mkv con su .nfo y arte local (poster.jpg, fanart.jpg, clearlogo.png, discart.png), y las series siguen Season 01 / Season 00 en orden Emisión o DVD. CineRename lo automatiza en Rust nativo sin Java.",
+      "primaryCta": "Descargar CineRename gratis",
+      "secondaryCta": "Ver precios (2 €/mes o 40 € de por vida)",
+      "examplesTitle": "Estructuras Kodi con NFO y arte creadas por CineRename",
+      "examplesSubtitle": "Metadatos locales limpios que Kodi carga al instante incluso sin conexión.",
+      "colType": "Tipo de medio",
+      "colBefore": "Nombre original",
+      "colAfter": "Salida lista para Kodi",
+      "examples": [
+        {
+          "type": "Película + NFO + Arte",
+          "before": "Interstellar.2014.2160p.REMUX.HDR.Atmos.mkv",
+          "after": "Movies/Interstellar (2014)/Interstellar (2014).mkv + Interstellar (2014).nfo + clearlogo.png"
+        },
+        {
+          "type": "Serie (Orden DVD)",
+          "before": "Firefly.S01E01.Serenity.1080p.BluRay.mkv",
+          "after": "TV Shows/Firefly (2002)/Season 01/Firefly - S01E01 - Serenity.mkv + .nfo"
+        },
+        {
+          "type": "Especial Temporada 00",
+          "before": "Sherlock.Special.The.Abominable.Bride.1080p.mkv",
+          "after": "TV Shows/Sherlock (2010)/Season 00/Sherlock - S00E01 - The Abominable Bride.mkv"
+        },
+        {
+          "type": "Subtítulo SDH",
+          "before": "Interstellar.2014.English.HI.srt",
+          "after": "Movies/Interstellar (2014)/Interstellar (2014).en.sdh.srt"
+        }
+      ],
+      "benefitsTitle": "Por qué los usuarios de Kodi eligen CineRename",
+      "benefits": [
+        {
+          "title": "Editor NFO enriquecido integrado",
+          "body": "Lee y edita títulos, sinopsis, valoraciones, géneros, reparto, estudios e IDs directamente en Studio sin herramientas Java pesadas."
+        },
+        {
+          "title": "Arte extendido de Fanart.tv (BYOK)",
+          "body": "Descarga automáticamente poster, fanart, clearlogo, clearart, banner y discart con tu clave Fanart.tv."
+        },
+        {
+          "title": "Actualización Kodi JSON-RPC automática",
+          "body": "Lanza VideoLibrary.Scan automáticamente tras renombrar (con o sin contraseña en LAN local)."
+        },
+        {
+          "title": "Orden DVD, subtítulos y Auditoría en línea",
+          "body": "Usa orden DVD/Absoluto/Alternativo, descarga subtítulos por lotes (OpenSubtitles, Podnapisi, SubDL) y detecta episodios faltantes."
+        }
+      ],
+      "stepsTitle": "Prepara tu biblioteca Kodi en 3 pasos",
+      "steps": [
+        {
+          "title": "Activa el perfil Kodi y opciones NFO",
+          "body": "Selecciona Kodi, activa la escritura NFO y añade si quieres tu clave Fanart.tv y dirección JSON-RPC."
+        },
+        {
+          "title": "Revisa nombres, orden y NFO en línea",
+          "body": "Arrastra tus carpetas a Studio, edita cualquier campo NFO en directo y selecciona orden DVD o Emisión."
+        },
+        {
+          "title": "Aplica y actualiza Kodi automáticamente",
+          "body": "CineRename guarda archivos, .nfo, arte y subtítulos sincronizados, refresca Kodi y mantiene Deshacer en 1 clic."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes — Kodi",
+      "faq": [
+        {
+          "q": "¿Puede CineRename sustituir a tinyMediaManager o MediaElch en Kodi?",
+          "a": "Sí: ofrece renombrado nativo ultrarrápido, editor NFO avanzado, Fanart.tv, subtítulos multifuente, limpieza de duplicados y deshacer en 1 clic sin Java."
+        },
+        {
+          "q": "¿La actualización de Kodi requiere contraseña?",
+          "a": "No es obligatoria: en redes domésticas de confianza sin credenciales funciona sin token, y también admite autenticación básica."
+        },
+        {
+          "q": "¿Soporta series en orden DVD?",
+          "a": "Sí. Cambia cualquier serie a orden DVD, Absoluto o Alternativo de TheTVDB antes de renombrar y generar los .nfo."
+        }
+      ],
+      "relatedTitle": "Recursos relacionados para Kodi",
+      "relatedLinks": [
+        {
+          "href": "/guides/nfo-files-fanart-kodi-jellyfin-emby",
+          "label": "Guía NFO y Fanart.tv"
+        },
+        {
+          "href": "/guides/dvd-order-vs-aired-order-tv-shows",
+          "label": "Guía Orden DVD vs Emisión"
+        },
+        {
+          "href": "/vs-tinymediamanager",
+          "label": "CineRename vs tinyMediaManager"
+        },
+        {
+          "href": "/vs-mediaelch",
+          "label": "CineRename vs MediaElch"
+        }
+      ],
+      "ctaTitle": "Organiza Kodi a velocidad nativa sin Java",
+      "ctaBody": "Motor Rust, editor NFO avanzado, Fanart.tv, subtítulos y deshacer en 1 clic.",
+      "ctaButton": "Descargar CineRename gratis"
+    },
+    "infuse": {
+      "breadcrumbLabel": "Renombrador Infuse",
+      "badge": "Firecore Infuse · Apple TV, iPad, iPhone y macOS",
+      "h1": "Renombrador Infuse para Apple TV, iPad y Mac",
+      "subtitle": "Mantén tus carpetas SMB, NAS, WebDAV o discos externos impecables para Firecore Infuse con un perfil dedicado, detección HDR/Dolby Vision y subtítulos sincronizados.",
+      "directAnswerTitle": "Respuesta rápida: ¿qué formato funciona mejor con Infuse?",
+      "directAnswerBody": "Infuse detecta al instante Película (Año).mkv y Serie (Año)/Season 01/Serie S01E01 - Título.mkv directamente sobre SMB/NFS/WebDAV sin servidor adicional. El perfil Infuse de CineRename organiza vídeos, anime y subtítulos .es/.en/.forced en segundos.",
+      "primaryCta": "Descargar CineRename gratis",
+      "secondaryCta": "Ver precios (2 €/mes o 40 € de por vida)",
+      "examplesTitle": "Estructuras listas para Infuse (Apple TV y Mac)",
+      "examplesSubtitle": "Nombrado limpio que Infuse reconoce a la primera en Apple TV 4K, iPad y macOS.",
+      "colType": "Tipo de medio",
+      "colBefore": "Nombre original",
+      "colAfter": "Salida lista para Infuse",
+      "examples": [
+        {
+          "type": "Película 4K Dolby Vision",
+          "before": "Spider.Man.Across.the.Spider.Verse.2023.2160p.DV.Atmos.mkv",
+          "after": "Movies/Spider-Man Across the Spider-Verse (2023)/Spider-Man Across the Spider-Verse (2023) [2160p DV].mkv"
+        },
+        {
+          "type": "Episodio de serie",
+          "before": "Andor.S01E01.Kassa.2160p.WEB-DL.HDR10.mkv",
+          "after": "TV Shows/Andor (2022)/Season 01/Andor S01E01 - Kassa.mkv"
+        },
+        {
+          "type": "Anime (Absoluto → Temporada)",
+          "before": "[SubsPlease] Frieren - 01 (1080p) [A1B2C3D4].mkv",
+          "after": "Anime/Frieren Beyond Journey's End (2023)/Season 01/Frieren Beyond Journey's End S01E01.mkv"
+        },
+        {
+          "type": "Subtítulo externo",
+          "before": "Andor.S01E01.French.srt",
+          "after": "TV Shows/Andor (2022)/Season 01/Andor S01E01 - Kassa.fr.srt"
+        }
+      ],
+      "benefitsTitle": "Diseñado para Infuse y el ecosistema Apple",
+      "benefits": [
+        {
+          "title": "Perfil Infuse dedicado en 1 clic",
+          "body": "Aplica plantillas de archivos y carpetas adaptadas a Infuse sobre SMB, NFS, WebDAV o almacenamiento local."
+        },
+        {
+          "title": "App nativa macOS Apple Silicon (sin Java)",
+          "body": "Ejecución nativa en M1–M4 e Intel con Homebrew, clonado APFS Reflink sin ocupar espacio extra y menos de 40 MB de RAM."
+        },
+        {
+          "title": "Subtítulos sincronizados y conversión FPS",
+          "body": "Descarga subtítulos desde OpenSubtitles, Podnapisi y SubDL, detecta pistas integradas, corrige deriva 23.976 ↔ 25 fps y renombra sidecars."
+        },
+        {
+          "title": "Limpieza de residuos y Auditoría",
+          "body": "Elimina archivos basura y carpetas vacías, limpia duplicados SHA-256 o 4K/1080p hacia la Papelera y detecta episodios faltantes."
+        }
+      ],
+      "stepsTitle": "Organiza tu biblioteca Infuse en 3 pasos",
+      "steps": [
+        {
+          "title": "Elige el perfil Infuse",
+          "body": "Activa el preajuste Infuse integrado en macOS, Windows, Linux o tu NAS Docker."
+        },
+        {
+          "title": "Arrastra tu carpeta SMB, NAS o local",
+          "body": "Revisa la vista previa con edición en línea e insignias MediaInfo integradas."
+        },
+        {
+          "title": "Aplica con Deshacer en 1 clic",
+          "body": "Renombra en lote, limpia residuos automáticamente y deja que Infuse actualice tu Apple TV."
+        }
+      ],
+      "faqTitle": "Preguntas frecuentes — Infuse",
+      "faq": [
+        {
+          "q": "¿Funciona sobre una carpeta NAS montada por SMB en Mac?",
+          "a": "Sí, tanto desde tu Mac/PC sobre SMB/NFS como ejecutando CineRename en Docker directamente en Synology, QNAP o Unraid."
+        },
+        {
+          "q": "¿Infuse detecta los subtítulos renombrados por CineRename?",
+          "a": "Sí. Cada .srt/.ass conserva el nombre exacto del vídeo junto al código de idioma ISO y etiquetas .forced/.sdh."
+        },
+        {
+          "q": "¿Convierte la numeración absoluta de anime para Infuse?",
+          "a": "Sí. Mapea episodios absolutos mediante AniList, Kitsu, Jikan y TheTVDB a temporadas que Infuse reconoce al instante."
+        }
+      ],
+      "relatedTitle": "Recursos relacionados para Infuse",
+      "relatedLinks": [
+        {
+          "href": "/guides/kodi-emby-infuse-naming-guide",
+          "label": "Guía Kodi, Emby e Infuse"
+        },
+        {
+          "href": "/download/macos",
+          "label": "Descargar CineRename para macOS"
+        },
+        {
+          "href": "/tools/subtitle-fps-converter",
+          "label": "Conversor FPS de subtítulos"
+        },
+        {
+          "href": "/tools/plex-naming-generator",
+          "label": "Generador de nombres gratis"
+        }
+      ],
+      "ctaTitle": "Disfruta una biblioteca Infuse impecable en Apple TV",
+      "ctaBody": "Velocidad nativa Rust, perfil Infuse, subtítulos sincronizados y deshacer en 1 clic.",
+      "ctaButton": "Descargar CineRename gratis"
     }
   },
   "guideMultiSpecials": {
@@ -5044,5 +5430,209 @@
     "subtitle": "Arrastra tu carpeta, previsualiza cada cambio y obtén 20 renombrados gratis el 1.er día (luego 2/día) — sin cuenta.",
     "button": "Descargar CineRename Gratis",
     "secondary": "Probar herramienta online"
+  },
+  "subtitleTool": {
+    "eyebrow": "Herramienta gratis · 100 % local",
+    "title": "Conversor FPS de subtítulos .SRT y ajuste de tiempo",
+    "subtitle": "Corrige subtítulos que se desincronizan progresivamente (25 fps PAL ↔ 23.976 fps Blu-ray NTSC / 24 fps Cine) o desplaza los tiempos en milisegundos — 100 % en tu navegador sin subir archivos.",
+    "homeLabel": "Inicio",
+    "toolsLabel": "Guías y Herramientas",
+    "privacyNote": "100 % en el navegador: tu archivo .srt nunca sale de tu dispositivo.",
+    "presetsLabel": "Conversiones rápidas en 1 clic",
+    "presets": {
+      "palToNtsc": "25 fps (PAL) → 23.976 fps (Blu-ray)",
+      "ntscToPal": "23.976 fps (Blu-ray) → 25 fps (PAL)",
+      "cinemaToNtsc": "24 fps (Cine) → 23.976 fps",
+      "shiftOnly": "Desplazar +1,5 s (+1500 ms)"
+    },
+    "sourceFpsLabel": "FPS origen del subtítulo",
+    "targetFpsLabel": "FPS destino del vídeo",
+    "offsetLabel": "Desfase constante opcional",
+    "offsetHint": "Positivo retrasa el subtítulo (ej. +1200), negativo lo adelanta (ej. -800).",
+    "uploadButton": "Cargar .srt",
+    "loadSampleButton": "Ejemplo",
+    "clearLabel": "Limpiar",
+    "inputLabel": "Subtítulo .SRT original",
+    "inputPlaceholder": "Pega aquí tu texto .srt o haz clic en «Cargar .srt»...",
+    "outputLabel": "Salida .SRT convertida",
+    "copyButton": "Copiar .SRT",
+    "copied": "¡Copiado!",
+    "downloadButton": "Descargar .SRT",
+    "cuesDetected": "líneas",
+    "previewTitle": "Comparación de tiempos en directo (primeras 8 entradas)",
+    "colBefore": "Tiempo original",
+    "colAfter": "Tiempo convertido",
+    "colText": "Texto del subtítulo",
+    "emptyWarning": "Pega bloques .srt válidos (con marcas 00:00:00,000 --> 00:00:02,000) o carga un archivo .srt.",
+    "cta": {
+      "title": "¿Necesitas conversión por lotes + OpenSubtitles, Podnapisi y SubDL?",
+      "subtitle": "CineRename descarga subtítulos por lotes, detecta pistas integradas, convierte FPS de forma nativa y sincroniza todo para Plex, Jellyfin, Emby, Kodi e Infuse.",
+      "button": "Descargar CineRename gratis",
+      "secondary": "Probar generador de nombres"
+    },
+    "faqTitle": "Preguntas frecuentes sobre conversión FPS",
+    "faq": [
+      {
+        "question": "¿Por qué mis subtítulos empiezan sincronizados y luego se desfasan cada vez más?",
+        "answer": "Una deriva progresiva indica casi siempre un desajuste de fotogramas entre el subtítulo (por ejemplo 25 fps PAL) y tu vídeo (normalmente 23.976 fps Blu-ray NTSC o 24 fps). Convertir los FPS reescala todos los tiempos proporcionalmente."
+      },
+      {
+        "question": "¿Cuándo usar conversión FPS vs desfase constante en ms?",
+        "answer": "Usa desfase constante si el retraso es igual al inicio y al final. Usa conversión FPS si el desfase aumenta con el tiempo — o combina ambos aquí."
+      },
+      {
+        "question": "¿Se sube mi archivo .srt a algún servidor?",
+        "answer": "No. Todo se procesa localmente en tu navegador con JavaScript; ningún archivo sale de tu equipo."
+      },
+      {
+        "question": "¿CineRename puede hacerlo por lotes para toda una temporada?",
+        "answer": "Sí. CineRename integra conversión FPS, desplazamiento, detección de pistas integradas y descarga por lotes desde OpenSubtitles, Podnapisi y SubDL."
+      }
+    ]
+  },
+  "guideDvdOrder": {
+    "title": "Orden DVD vs Orden de Emisión vs Absoluto para series TV (2026)",
+    "subtitle": "Evita títulos de episodios desfasados en rips de DVD/Blu-ray eligiendo el orden exacto de TheTVDB para Plex, Jellyfin, Emby y Kodi.",
+    "readTime": "6 min",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Corregir errores de detección en Plex y Jellyfin",
+    "nextGuideTitle": "Guía de archivos NFO y arte Fanart.tv",
+    "sections": [
+      {
+        "id": "why-orders-differ",
+        "title": "1. Por qué el orden de emisión rompe los rips DVD y Blu-ray",
+        "content": "Muchas cadenas emiten episodios fuera del orden de producción o dividen capítulos de forma distinta al DVD (Firefly, Futurama, Batman TAS). Si tus archivos vienen de DVD/Blu-ray pero renombras con orden de emisión, todos los títulos quedan desfasados.",
+        "examples": [
+          {
+            "bad": "Firefly - S01E01 - The Train Job.mkv (Orden emisión sobre rip DVD de Serenity)",
+            "good": "Firefly - S01E01 - Serenity.mkv (Orden DVD TheTVDB)",
+            "explanation": "Cambiar a Orden DVD alinea al instante los rips físicos con los episodios reales."
+          }
+        ]
+      },
+      {
+        "id": "four-thetvdb-orders",
+        "title": "2. Elegir entre Emisión, DVD, Absoluto y Alternativo",
+        "content": "CineRename v0.5.23 permite elegir los 4 órdenes de TheTVDB en Studio: Emisión (por defecto), DVD (ediciones físicas), Absoluto (001..N en anime fansub) y Alternativo (cortes oficiales de streaming).",
+        "codeBlocks": [
+          {
+            "title": "Alinear CineRename y tu servidor",
+            "code": "# 1. Selecciona el orden en CineRename ANTES de renombrar:\n#    Studio / Ajustes -> Orden de episodios -> Emisión | DVD | Absoluto | Alternativo\n# 2. Aplica el mismo orden a la serie en Plex, Jellyfin o Kodi."
+          }
+        ]
+      },
+      {
+        "id": "verify-and-audit",
+        "title": "3. Vista previa en línea y Auditoría de episodios faltantes",
+        "content": "Verifica cada título lado a lado en Studio, edita cualquier episodio en línea si hace falta y ejecuta la Auditoría de biblioteca para comprobar en línea si falta algún episodio en disco.",
+        "callout": {
+          "type": "tip",
+          "title": "Conserva el nombre original en xattr",
+          "text": "Activa los metadatos xattr / NTFS ADS en CineRename para mantener trazabilidad aunque migres de servidor."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Debo cambiar el orden para toda la biblioteca o por serie?",
+        "answer": "Siempre por serie: la mayoría funciona bien con orden de emisión y solo algunas requieren DVD, Absoluto o Alternativo."
+      },
+      {
+        "question": "¿Puedo deshacer si elegí el orden equivocado?",
+        "answer": "Sí, cada lote guarda historial completo con Deshacer en 1 clic."
+      }
+    ]
+  },
+  "guideNfoFanart": {
+    "title": "Guía de archivos NFO avanzados y arte Fanart.tv para Kodi, Emby y Jellyfin",
+    "subtitle": "Controla tus metadatos para siempre: edita archivos .nfo en línea y guarda clearlogo, clearart, discart y banner en tu disco local.",
+    "readTime": "7 min",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Guía Orden DVD vs Emisión",
+    "nextGuideTitle": "Guía Kodi, Emby e Infuse",
+    "sections": [
+      {
+        "id": "why-rich-nfo",
+        "title": "1. Por qué importan los archivos .NFO locales",
+        "content": "Los archivos .nfo compatibles con Kodi guardan título, sinopsis, nota, géneros, reparto, estudios e IDs junto al vídeo para que Kodi, Emby y Jellyfin escaneen al instante incluso sin conexión.",
+        "codeBlocks": [
+          {
+            "title": "Carpeta local completa con NFO y Fanart.tv",
+            "code": "Películas/\n  Dune Parte Dos (2024)/\n    Dune Parte Dos (2024) [2160p HDR10].mkv\n    Dune Parte Dos (2024) [2160p HDR10].nfo\n    poster.jpg\n    fanart.jpg\n    clearlogo.png\n    clearart.png\n    banner.jpg\n    discart.png"
+          }
+        ]
+      },
+      {
+        "id": "inline-nfo-editor",
+        "title": "2. Editar .NFO en línea sin programas Java pesados",
+        "content": "CineRename integra un editor NFO visual dentro de Studio para editar títulos, sinopsis, géneros, actores, estudios e IDs directamente antes de guardar el archivo XML."
+      },
+      {
+        "id": "fanart-tv-byok",
+        "title": "3. Descargar arte extendido con Fanart.tv (BYOK)",
+        "content": "Añade tu clave personal de Fanart.tv (guardada en el llavero del sistema) para bajar clearlogo, clearart, discart y banner automáticamente y actualizar Emby o Kodi al terminar.",
+        "callout": {
+          "type": "info",
+          "title": "Privacidad BYOK",
+          "text": "Tu clave Fanart.tv nunca se incluye en exportaciones JSON y solo se envía el ID de TheTVDB/IMDb."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Jellyfin y Emby leen los .nfo de Kodi?",
+        "answer": "Sí, ambos leen de forma nativa los .nfo de Kodi y priorizan las imágenes locales."
+      },
+      {
+        "question": "¿Necesito suscripción de pago en Fanart.tv?",
+        "answer": "No, una clave personal gratuita de Fanart.tv sirve para descargar el arte estándar."
+      }
+    ]
+  },
+  "guideReflinkAutomation": {
+    "title": "Automatización post-descarga sin duplicados: Reflink CoW, clientes y hooks",
+    "subtitle": "Integra qBittorrent, SABnzbd, NZBGet, Deluge y rTorrent con clonado Reflink CoW sin ocupar espacio extra, limpieza automática y alertas Telegram/ntfy/Gotify.",
+    "readTime": "8 min",
+    "lastUpdated": "Diciembre 2026",
+    "prevGuideTitle": "Guía Unraid y Docker",
+    "nextGuideTitle": "Guía de Anime: Absoluto vs Temporadas",
+    "sections": [
+      {
+        "id": "reflink-vs-hardlink",
+        "title": "1. Reflink CoW vs Hardlink vs Copia: cero espacio duplicado",
+        "content": "El clonado Reflink (Copy-on-Write) en APFS, Btrfs y XFS crea al instante una copia independiente que comparte los mismos bloques de disco: 0 bytes extra mientras sigues compartiendo tus torrents.",
+        "codeBlocks": [
+          {
+            "title": "Modo recomendado según sistema de archivos",
+            "code": "# APFS (macOS) / Btrfs (Synology, Linux) / XFS (Unraid):\nModo = Reflink (clonado CoW instantáneo, 0 bytes extra)\n# ext4 / NTFS en el mismo volumen:\nModo = Hardlink"
+          }
+        ]
+      },
+      {
+        "id": "download-clients",
+        "title": "2. Conectar qBittorrent, SABnzbd, NZBGet, Deluge y rTorrent",
+        "content": "CineRename consulta automáticamente descargas completadas, organiza carpetas, descarga subtítulos (OpenSubtitles, Podnapisi, SubDL) y elimina residuos (.txt, samples) y carpetas vacías."
+      },
+      {
+        "id": "post-rename-hooks",
+        "title": "3. Actualización de servidores y alertas Telegram, ntfy, Gotify",
+        "content": "Actualiza Plex, Jellyfin, Emby o Kodi automáticamente y recibe resúmenes por Telegram, ntfy, Gotify o scripts locales. La exportación JSON sin secretos protege tus credenciales y desactiva scripts shell al importar.",
+        "callout": {
+          "type": "tip",
+          "title": "Usa un único volumen padre en Docker",
+          "text": "Monta /data con /data/downloads y /data/media dentro para que Reflink y Hardlink sean instantáneos."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Qué pasa si mi disco no soporta Reflink?",
+        "answer": "CineRename detecta el soporte del sistema de archivos y permite usar Hardlink, Mover o Copiar de forma segura."
+      },
+      {
+        "question": "¿La exportación JSON incluye mis tokens de Telegram o clientes?",
+        "answer": "No. Todos los secretos se eliminan automáticamente y los hooks de script se importan desactivados."
+      }
+    ]
   }
 }

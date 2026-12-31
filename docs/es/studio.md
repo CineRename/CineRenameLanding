@@ -116,3 +116,26 @@ Selecciona una o más entradas y haz clic en **Calcular checksums** para generar
 | Seleccionar el archivo enfocado | <kbd>Espacio</kbd> | Igual |
 | Abrir la revisión del archivo enfocado | <kbd>Enter</kbd> | Igual |
 | Abrir el menú del archivo enfocado | <kbd>Menu</kbd> o <kbd>Shift</kbd> + <kbd>F10</kbd> | Igual |
+
+## Edición en línea, herramientas por lotes y orden de episodios
+
+Directamente en la lista de Studio puedes:
+
+- **Editar en línea** — ajusta título, año, temporada, episodio o título del episodio directamente en la fila.
+- **Aplicar herramientas por lotes** — buscar/reemplazar, desplazar numeración, forzar temporada o cambiar el **orden de episodios de TheTVDB** (**Emisión**, **DVD**, **Absoluto** o **Alternativo**) en varias filas a la vez.
+- **Análisis MediaInfo integrado** — CineRename lee de forma nativa las cabeceras MP4, MKV y WebM en Rust puro (sin binarios externos) para rellenar `{resolution}`, `{video_codec}`, `{audio_codec}`, `{dynamic_range}` y `{bit_depth}`.
+
+## Editor NFO avanzado y arte Fanart.tv
+
+Pulsa **NFO** en cualquier película o episodio para abrir el **Editor NFO avanzado**:
+
+- Lee y edita título, título de ordenación, sinopsis, valoración, géneros, reparto, estudios, duración e IDs antes de guardar el XML para Kodi, Emby y Jellyfin.
+- Con tu clave **Fanart.tv** (BYOK) en **Preferencias → Fuentes y subtítulos**, descarga también arte extendido (`clearlogo.png`, `clearart.png`, `banner.jpg`, `discart.png`).
+
+## Reflink CoW, metadatos xattr y limpieza automática
+
+Además de **Mover**, **Copiar**, **Hardlink** y **Symlink**, CineRename añade:
+
+- **Reflink (Copy-on-Write)** — clonado instantáneo sin espacio adicional en **APFS** (macOS), **Btrfs** (Linux / Synology) y **XFS** (Linux / Unraid).
+- **Metadatos xattr / NTFS ADS** — guarda opcionalmente el nombre original y los IDs en los atributos extendidos del archivo.
+- **Limpieza de residuos y carpetas vacías** — elimina opcionalmente residuos permitidos por lista blanca (`.url`, `.txt`, `sample`) y carpetas vacías tras mover archivos.

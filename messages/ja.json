@@ -305,18 +305,18 @@
       },
       "smartPresets": {
         "title": "スマート命名プリセット",
-        "description": "Plex、Jellyfin、Emby、Kodi — ワンクリックで各サーバー準拠の命名規則を適用します。",
-        "extendedDescription": "メディアサーバーごとに厳格な命名規則があります。Plex、Jellyfin、Emby、Kodiのいずれをお使いでも、サーバー種別を選ぶだけでシーズン、エピソード、公開年、フォルダ構成をサーバーが期待する形式へ自動整形します。"
+        "description": "Plex・Jellyfin・Emby・Kodi・Infuse — ワンクリックで公式ファイル名・フォルダテンプレートを適用。",
+        "extendedDescription": "各メディアサーバーの厳格な規則に対応。Plex・Jellyfin・Emby・Kodi・Infuse を選ぶだけで公式のファイル/フォルダ構成、エピソード順（放送/DVD/絶対/別順）、NFO、Fanart.tv アートワークを一括適用します。"
       },
       "fineTune": {
         "title": "細部まで柔軟にカスタマイズ",
-        "description": "命名フォーマット、優先言語、許容画質など — ワークフローに合わせて細部まで調整可能です。",
-        "extendedDescription": "ライブラリ整理を思い通りに制御できます。カスタムフォルダ構成（例：'Movies/Year/Title'）の定義、音声言語の優先順位設定、低画質ファイルの除外など、あなたのライブラリに合わせた正確なルールを構築できます。"
+        "description": "Studio インライン編集、一括ツール、内蔵 MediaInfo 解析、Reflink CoW、xattr、任意 AI テンプレート補助。",
+        "extendedDescription": "Studio 上でタイトル・シーズン・NFO を直接編集でき、外部ツール不要のネイティブ Rust で MP4/MKV/WebM コーデックを解析。Reflink CoW で容量を増やさず複製し、xattr 保存やローカル Ollama/HTTPS によるテンプレート作成も支援します。"
       },
       "xmlExport": {
         "title": "自動パイプラインモード",
-        "description": "フォルダをドロップするだけで、リネーム、字幕取得、最終ライブラリへの移動まで自動で完結します。",
-        "extendedDescription": "ダウンロード後の作業を自動化します。パイプラインモードでは一連の処理を連結できます。フォルダをドロップすると、CineRenameがメディアを識別し、OpenSubtitlesから一致する字幕を取得し、選択したプリセットでリネームしてNASや最終Plexライブラリへ移動します。"
+        "description": "フォルダ投入や SABnzbd・NZBGet・Deluge・rTorrent・qBittorrent 連携でリネーム・字幕取得・Emby/Kodi 更新・通知まで自動化。",
+        "extendedDescription": "ダウンロード後の工程を完全自動化。監視フォルダやダウンローダーから取り込み、Reflink/ハードリンク整理、字幕取得、不要ファイル/空フォルダ削除、Plex/Jellyfin/Emby/Kodi 更新、Telegram/ntfy/Gotify/スクリプト通知を実行します。"
       },
       "cli": {
         "title": "CLI・スケジューラ・NAS Docker",
@@ -325,13 +325,13 @@
       },
       "dryRunReport": {
         "title": "エクスポート可能なドライランレポート",
-        "description": "ファイルを1つも変更せずにリネームルールを安全にテストし、結果をCSV/JSON形式で出力できます。",
-        "extendedDescription": "複雑なメディア構成や慎重に作業したいユーザーに最適です。「ドライラン」シミュレーションを実行すれば、ディスク上のファイルに一切触れずに変更予定を確認できます。結果をCSVやJSONレポートとして出力し、変更内容の監査やオフライン確認に活用できます。"
+        "description": "CSV/JSON ドライラン出力とシークレットを除外した JSON 設定エクスポート/インポート。",
+        "extendedDescription": "ディスクを変更する前に CSV/JSON 形式でシミュレーション結果を確認可能。さらに API キーを除外した安全な JSON で複数マシンへ設定移行でき、インポート時は外部スクリプトフックも自動無効化されます。"
       },
       "watchFolders": {
         "title": "監視フォルダ（Watch Folders）",
-        "description": "ダウンロードフォルダを常時監視し、新しい動画ファイルが追加されると即座に自動取り込みします。",
-        "extendedDescription": "定型作業をCineRenameに安全に任せられます。監視フォルダやダウンロードクライアント連携を設定すれば、不確かな一致はドライランで確認しつつ、パイプライン有効時には準備完了ファイルをライブラリへ自動移動します。"
+        "description": "リアルタイム監視フォルダ＆ダウンロードクライアント連携（qBittorrent・SABnzbd・NZBGet・Deluge・rTorrent）。",
+        "extendedDescription": "新規ダウンロードを自動検知し、書き込み安定待機・Reflink/ハードリンク・自動クリーンアップ・リネーム後 Webhook 通知まで安全に実行します。"
       },
       "checksums": {
         "title": "チェックサム検証",
@@ -350,13 +350,13 @@
       },
       "audioVideoSync": {
         "title": "高精度な字幕マッチング",
-        "description": "OpenSubtitlesモジュール内蔵：ファイル指紋を最優先し、メタデータ補完、プレビュー、取得、命名まで一括対応。",
-        "extendedDescription": "2秒ズレた字幕に悩まされていませんか？CineRenameはOpenSubtitles APIを統合し、まずファイル指紋（ハッシュ）で検索し、見つからない場合はタイトルやメタデータIDで補完します。ダウンロード前に字幕内容をプレビューでき、タイミングのオフセットやドリフト補正も可能です。"
+        "description": "OpenSubtitles・Podnapisi・SubDL 対応：内蔵字幕の自動検出、一括取得、FPS変換、タイミング同期。",
+        "extendedDescription": "OpenSubtitles・Podnapisi・SubDL を横断検索し、すでに該当言語の内蔵字幕がある動画はスキップ。シーズン一括ダウンロードや 23.976 ↔ 25 fps 変換、ミリ秒単位のズレ補正もローカルで完結します。"
       },
       "repetitionRemover": {
         "title": "重複ハンター",
-        "description": "異なる画質（1080p、4Kなど）の重複コピーを自動検出し、最適なバージョンを提案して空き容量を確保します。",
-        "extendedDescription": "貴重なストレージ容量の無駄遣いを防ぎます。ライブラリ解析時に同一の映画やエピソードの複数バージョン（例：720p版と4K HDR版）をスマートに検出し、最高品質のファイルを残して重複ファイルを安全にアーカイブまたは削除できるよう提案します。"
+        "description": "SHA-256 完全一致＆多画質重複（ゴミ箱移動）とオンライン欠番エピソード監査を搭載。",
+        "extendedDescription": "部分 SHA-256 による完全一致コピーと 1080p/4K 重複を検出し安全に OS のゴミ箱へ移動。さらにライブラリ監査がオンラインで欠番エピソードを検出し、不要ファイルや空フォルダをワンクリック整理します。"
       },
       "multilingual": {
         "title": "多言語・マルチフォーマット対応",
@@ -365,8 +365,8 @@
       },
       "blazingPreview": {
         "title": "リアルタイム前後プレビュー",
-        "description": "スタジオ画面で各リネームの正確な結果をリアルタイム表示。想定外の変換は起こりません。",
-        "extendedDescription": "手探りのリネームによる失敗とは無縁です。スタジオ画面ではディスクへ書き込む前にファイルの最終状態を正確に確認できます。元のファイル名と新しいPlex準拠のファイル名を並べて比較してから適用できます。"
+        "description": "インライン編集・一括修正・NFO エディタ・Fanart.tv 対応のリアルタイム Studio プレビュー。",
+        "extendedDescription": "1バイトも変更する前に新旧ファイル名・フォルダ構成・MediaInfo バッジ・NFO 項目を確認。その場で修正し、Fanart.tv 素材を取得してワンクリック元に戻す付きで適用できます。"
       },
       "optimizedPro": {
         "title": "履歴管理とワンクリック元に戻す",
@@ -536,11 +536,11 @@
   "roadmap": {
     "title": "CineRename ロードマップ",
     "items": {
-      "v10": "✅ v0.1 — スタジオリネーム + 履歴 + 元に戻す",
-      "v11": "✅ v0.2 — OpenSubtitles + マルチ画質重複検出",
-      "v20": "🔜 v0.3 — リリースパッケージング + 直接アップデータチャンネル",
-      "v21": "🔜 v0.4 — ストアおよびパッケージマネージャ公開",
-      "v22": "🔜 v0.5 — メタデータと字幕照合の磨き込み"
+      "v10": "✅ v0.1 — Studio リネーム + 履歴 + 元に戻す",
+      "v11": "✅ v0.2 — OpenSubtitles + 多画質重複検出",
+      "v20": "✅ v0.3 — マルチOS パッケージ + 署名付き自動更新",
+      "v21": "✅ v0.4 — Microsoft Store・Snap・Homebrew・Unraid 公開",
+      "v22": "✅ v0.5 — 話数順・NFO/Fanart.tv・Reflink・監査・Podnapisi/SubDL・フック"
     }
   },
   "faq": {
@@ -787,6 +787,34 @@
     "guideExtrasTrailers": {
       "title": "Plex・Jellyfin 特典映像・予告編・ボーナス命名ガイド",
       "description": "メイキング、未公開シーン、特典映像、短編、予告編をフォルダ構成や接尾辞で正しく命名し、PlexとJellyfinのボーナス特典欄にきれいに表示する方法。"
+    },
+    "embyRenamer": {
+      "title": "Emby リネームツール — 映画・ドラマ・NFO・自動更新",
+      "description": "Emby 向けに映画・ドラマ・アニメ・字幕を自動整理。[tvdbid=...] フォルダ、NFO編集、Fanart.tv素材、Embyライブラリ自動更新に対応。"
+    },
+    "kodiRenamer": {
+      "title": "Kodi リネーム＆NFOエディタ・Fanart.tv 整理ツール",
+      "description": "Kodi 向けに映画・ドラマ・アニメを整理。内蔵.nfoエディタ、Fanart.tv（clearlogo/discart）、DVD話数順、JSON-RPC自動更新に対応。"
+    },
+    "infuseRenamer": {
+      "title": "Infuse リネームツール — Apple TV・iPad・Mac 対応",
+      "description": "Firecore Infuse（SMB/NAS/WebDAV）向けに映画・ドラマ・アニメ・外付け字幕を自動リネーム。MediaInfo HDR/DVタグとワンクリック復元対応。"
+    },
+    "subtitleTool": {
+      "title": "無料オンライン .SRT 字幕 FPS 変換＆タイミング調整",
+      "description": "ブラウザ完結・アップロード不要で .srt 字幕の FPS（23.976 ↔ 25 ↔ 24 fps）変換とミリ秒単位のズレ補正をローカル実行。"
+    },
+    "guideDvdOrder": {
+      "title": "ドラマ DVD順 vs 放送順 vs 絶対話数ガイド (2026)",
+      "description": "Plex・Jellyfin・Emby・Kodi の話数ズレを解消。TheTVDB の DVD順・放送順・絶対話数・別順の使い分けを解説。"
+    },
+    "guideNfoFanart": {
+      "title": "Kodi・Emby・Jellyfin 向け NFO編集＆Fanart.tv ガイド",
+      "description": "Studio で .nfo をインライン編集し、Fanart.tv の clearlogo・clearart・discart・banner をローカル整理する方法。"
+    },
+    "guideReflinkAutomation": {
+      "title": "容量消費ゼロの NAS 自動化：Reflink・ダウンローダー・フック",
+      "description": "qBittorrent・SABnzbd・NZBGet・Deluge・rTorrent を Reflink CoW、自動掃除、Telegram/ntfy/Gotify 通知と連携。"
     }
   },
   "footer": {
@@ -859,32 +887,32 @@
         },
         "workflow": {
           "label": "ワークフロー",
-          "cineRename": "リネーム、字幕取得、重複検出、ワンクリック元に戻すまでを一箇所で完結できるスムーズな設計。",
+          "cineRename": "インライン編集・一括ツール・NFO エディタ・Fanart.tv・字幕・重複整理・ワンクリック復元を 1 つの Studio に統合。",
           "filebot": "硬直的で複雑なワークフロー。変更確認がしづらく、ミスを簡単に元に戻す手段も乏しい。"
         },
         "matching": {
           "label": "メディア照合精度",
-          "cineRename": "マルチソース照合（TheTVDB、TVmaze、AniList、Kitsu）とガイド付き競合解決機能を搭載。",
+          "cineRename": "マルチソース照合（TheTVDB 放送/DVD/絶対/別順・TVmaze・AniList・Kitsu・Jikan）、ガイド付き競合解決、xattr メタデータ対応。",
           "filebot": "古い照合エンジンで、煩雑な手動介入やカスタムパラメータ指定が必要になることが多い。"
         },
         "templates": {
           "label": "命名フォーマット",
-          "cineRename": "Plex、Jellyfin、Emby、Kodi向けの即戦力プリセットを用意。コード不要で簡単に調整可能。",
+          "cineRename": "Plex・Jellyfin・Emby・Kodi・Infuse 向けのファイル＆フォルダテンプレート、内蔵 MediaInfo 解析、任意 Ollama/HTTPS AI 補助。",
           "filebot": "複雑なGroovyスクリプト構文が必要で、非エンジニアには難しく保守も大変。"
         },
         "subtitles": {
           "label": "字幕管理",
-          "cineRename": "OpenSubtitles検索、ライブプレビュー、言語選択、形式変換、タイミング補正ツールを内蔵。",
+          "cineRename": "OpenSubtitles・Podnapisi・SubDL 検索、内蔵字幕検出、一括ダウンロード、プレビュー、FPS 変換（23.976 ↔ 25 fps）＆ズレ補正。",
           "filebot": "必要最低限で使いづらい字幕処理。視覚的なプレビューやタイミング調整機能なし。"
         },
         "duplicates": {
           "label": "重複検出",
-          "cineRename": "解像度、コーデック、音声トラック、字幕を比較して最適解を提案するマルチ画質重複アナライザ。",
+          "cineRename": "SHA-256 完全一致＆多画質重複解析（OS ゴミ箱移動）に加え、オンライン欠番エピソード監査と不要ファイル自動削除を搭載。",
           "filebot": "重複管理機能なし。手動整理や別途サードパーティ製ツールの導入が必要。"
         },
         "automation": {
           "label": "自動化機能",
-          "cineRename": "ネイティブ監視フォルダ、最新のRust製CLI、スケジューラ、安定したバックグラウンド処理。",
+          "cineRename": "ネイティブ監視フォルダ、Reflink CoW、qBittorrent/SABnzbd/NZBGet/Deluge/rTorrent 連携、Emby/Kodi/Plex/Jellyfin 更新、Telegram/ntfy/Gotify/スクリプトフック。",
           "filebot": "アップデートで壊れやすい複雑なAMCコマンドラインスクリプトへの依存度が高い。"
         },
         "nas": {
@@ -1010,28 +1038,28 @@
         },
         {
           "label": "字幕管理",
-          "cineRename": "OpenSubtitles検索、ライブテキストプレビュー、タイミングオフセット補正、形式変換を統合。",
+          "cineRename": "OpenSubtitles・Podnapisi・SubDL 検索、内蔵字幕検出、一括ダウンロード、FPS 変換、タイミング補正を内蔵。",
           "competitor": "視覚的プレビューやリアルタイムのタイミング調整機能のない簡易検索のみ。",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "重複検出",
-          "cineRename": "解像度、コーデック、音声トラックを比較しスマートに提案するマルチ画質重複アナライザ。",
+          "cineRename": "SHA-256 完全一致＆多画質重複解析（ゴミ箱移動）とオンライン欠番エピソード監査。",
           "competitor": "冗長な動画バージョンを整理するための専用マルチ画質比較ツールなし。",
           "tone": "bad",
           "highlight": true
         },
         {
           "label": "Plex・Jellyfinプリセット",
-          "cineRename": "手動スクリプト不要で即座に使える厳格な標準規格（フォルダ構成、TVDB ID）を搭載。",
+          "cineRename": "Plex・Jellyfin・Emby・Kodi・Infuse 公式プリセット、NFO エディタ、Fanart.tv アートワーク、DVD/絶対話数順をスクリプト不要で適用。",
           "competitor": "複雑で冗長なトークン構文を使った手動パターン構築が必要。",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "監視フォルダとNAS",
-          "cineRename": "ネイティブリアルタイム監視、最新ヘッドレスCLI、最適化Dockerイメージ、Synologyビルドに対応。",
+          "cineRename": "リアルタイム監視フォルダ、Reflink CoW、SABnzbd/NZBGet/Deluge/rTorrent、Telegram/ntfy/Gotify 通知、ヘッドレス CLI＆Docker。",
           "competitor": "CLI実行はProサブスクリプション限定で、エントリークラスNASでは負荷が高い。",
           "tone": "warning",
           "highlight": false
@@ -1156,21 +1184,21 @@
         },
         {
           "label": "統合字幕機能",
-          "cineRename": "OpenSubtitles検索、タイミング補正、形式変換、同期機能を内蔵。",
+          "cineRename": "OpenSubtitles・Podnapisi・SubDL 一括検索、内蔵字幕検出、FPS 変換＆同期を内蔵（Bazarr 不要）。",
           "competitor": "非搭載（Bazarrなど別サービスの導入と設定が必要）。",
           "tone": "bad",
           "highlight": false
         },
         {
           "label": "重複動画クリーンアップ",
-          "cineRename": "解像度と音声コーデックを比較するインテリジェントなマルチ画質重複アナライザ。",
+          "cineRename": "SHA-256 完全一致＆多画質重複整理（ゴミ箱移動）＋オンライン欠番エピソード監査。",
           "competitor": "プロファイルに基づく自動アップグレードのみで、対話的な視覚比較ツールなし。",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "スポット的な単発リネーム",
-          "cineRename": "既存の雑多なフォルダ、外付けHDD、USBメモリの迅速な仕分けに最適。",
+          "cineRename": "単発フォルダ整理から SABnzbd・NZBGet・Deluge・rTorrent・qBittorrent 連携（Reflink CoW・Telegram/ntfy/Gotify フック）まで幅広く対応。",
           "competitor": "Sonarrのデータベースへ作品を完全に登録しない限り単発リネームが煩雑。",
           "tone": "bad",
           "highlight": true
@@ -1288,21 +1316,21 @@
         },
         {
           "label": "自動字幕取得",
-          "cineRename": "OpenSubtitles検索、プレビュー、タイミング同期、言語選択を内蔵。",
+          "cineRename": "OpenSubtitles・Podnapisi・SubDL 検索、内蔵字幕検出、FPS 変換＆タイミング同期を標準搭載。",
           "competitor": "ネイティブ非対応（別途Bazarrの導入と設定が必要）。",
           "tone": "bad",
           "highlight": false
         },
         {
           "label": "重複整理",
-          "cineRename": "解像度（4K、1080p）、ビットレート、音声トラックを比較するマルチ画質重複アナライザ。",
+          "cineRename": "SHA-256 完全一致＆多画質（4K・HDR・Dolby Vision・コーデック）解析と安全な OS ゴミ箱移動。",
           "competitor": "手動の視覚比較ツールはなく、品質カットオフに基づく自動ファイル置換のみ。",
           "tone": "warning",
           "highlight": false
         },
         {
           "label": "Plex・Jellyfin互換性",
-          "cineRename": "即座に一致するTVDB ID付きの完璧なフォルダ構成とファイル名を生成。",
+          "cineRename": "Plex・Jellyfin・Emby・Kodi・Infuse プリセット、NFO エディタ、Fanart.tv 素材、ライブラリ自動更新。",
           "competitor": "映画の整形は優秀だが、ルートフォルダやプロファイルの事前構築が必要。",
           "tone": "warning",
           "highlight": false
@@ -1955,7 +1983,7 @@
       "rows": [
         {
           "label": "主な目的",
-          "cineRename": "高速・安全なメディアリネーム、フォルダ構造化、字幕管理、重複クリーンアップ。",
+          "cineRename": "高速で安全なリネーム、NFO エディタ、Fanart.tv（clearlogo/clearart/discart）、字幕、欠番監査、重複整理を 1 アプリに統合。",
           "competitor": "主にKodi向けの詳細な手動NFO編集、俳優情報スクレイピング、ファンアート管理。",
           "tone": "warning",
           "highlight": true
@@ -1969,14 +1997,14 @@
         },
         {
           "label": "重複動画の検出",
-          "cineRename": "解像度、ビットレート、音声コーデックを比較するマルチ画質監査ツール。",
+          "cineRename": "SHA-256 完全一致＆多画質重複検出（OS ゴミ箱移動）とオンライン欠番エピソード監査。",
           "competitor": "重複比較ツールは内蔵されていません。",
           "tone": "bad",
           "highlight": true
         },
         {
           "label": "字幕管理",
-          "cineRename": "OpenSubtitlesダウンロード、言語選択、形式変換、タイミング補正に対応。",
+          "cineRename": "OpenSubtitles・Podnapisi・SubDL 一括取得、内蔵字幕検出、FPS 変換＆同期。",
           "competitor": "字幕同期のサポートは限定的または非対応。",
           "tone": "bad",
           "highlight": false
@@ -1997,7 +2025,7 @@
         },
         {
           "label": "メディアサーバー互換性",
-          "cineRename": "Plex、Jellyfin、Emby、Kodiに最適化された命名規則とフォルダ構成。",
+          "cineRename": "Plex・Jellyfin・Emby・Kodi・Infuse 向けの最適プリセット・NFO・ライブラリ自動更新。",
           "competitor": "Kodi向けに特化しており、PlexやJellyfinの厳格な規約への適応性は低め。",
           "tone": "warning",
           "highlight": false
@@ -2522,7 +2550,7 @@
   },
   "atAGlance": {
     "title": "CineRenameの概要",
-    "summary": "CineRenameはPlex、Jellyfin、Emby、Kodiライブラリ向けに映画、TVシリーズ、アニメ、字幕を自動でリネーム・整理する最新メディアリネーマーです。FileBotやtinyMediaManagerの高速な代替としてRustで構築されており、アップロードなしの100%ローカル処理、変更前プレビュー、ワンクリック元に戻す履歴を備えています。Windows、macOS、Linux、NAS、Dockerで動作します。無料プランのほか、Proライセンスは月額€2（2 EUR）、年額€5、または買い切り€40です。",
+    "summary": "CineRename は、Plex・Jellyfin・Emby・Kodi・Infuse 向けに映画・ドラマ・アニメ・字幕を自動でリネーム整理する次世代ツールです。FileBot や tinyMediaManager の高速な代替として Rust で開発され、動画アップロードなしの 100% ローカル処理、インライン編集付きライブプレビュー、NFOエディタ、Fanart.tv、Reflink CoW、xattrメタデータ、ワンクリック元に戻す機能を備えています。Windows・macOS・Linux・NAS・Docker 対応。無料枠あり、Pro は月額 €2・年額 €5・買い切り €40。",
     "facts": [
       {
         "label": "カテゴリ",
@@ -2534,19 +2562,19 @@
       },
       {
         "label": "メタデータソース",
-        "value": "TheTVDB、TVmaze、AniList、Kitsu"
+        "value": "TheTVDB（放送順・DVD順・絶対話数・別順）、TVmaze、AniList、Kitsu、Jikan、任意で Fanart.tv（BYOK）"
       },
       {
         "label": "字幕",
-        "value": "OpenSubtitles（ファイル指紋を優先し、メタデータで補完）"
+        "value": "OpenSubtitles・Podnapisi・SubDL — ハッシュ/メタデータ検索、FPS変換、内蔵字幕検出、一括ダウンロード"
       },
       {
         "label": "メディアサーバー",
-        "value": "Plex、Jellyfin、Emby、Kodi"
+        "value": "Plex・Jellyfin・Emby・Kodi・Infuse（Plex/Jellyfin/Emby/Kodi ライブラリ自動更新対応）"
       },
       {
         "label": "プライバシー",
-        "value": "100%ローカル処理：動画ファイルはPC内に留まり、アップロードされることはありません"
+        "value": "100% ローカル処理、動画アップロードなし、OSキーチェーン保存、シークレット除外の JSON 設定エクスポート/インポート"
       },
       {
         "label": "料金",
@@ -2619,7 +2647,7 @@
       {
         "key": "metadata",
         "label": "映画＆TV自動照合",
-        "cinerename": "対応（TheTVDB、TVmaze、AniList、Kitsu）",
+        "cinerename": "対応（TheTVDB 放送/DVD/絶対/別順・TVmaze・AniList・Kitsu・Jikan・Fanart.tv）",
         "filebot": "対応（TheTVDB、TheMovieDB、AniDB）",
         "tinymediamanager": "対応（TheMovieDB、TheTVDB）",
         "renameflow": "対応（TMDB、TheTVDB、AniList）",
@@ -2629,7 +2657,7 @@
       {
         "key": "subtitles",
         "label": "自動字幕取得",
-        "cinerename": "対応（ファイルハッシュ＋メタデータによるOpenSubtitles検索）",
+        "cinerename": "対応（OpenSubtitles・Podnapisi・SubDL＋FPS変換・内蔵字幕検出）",
         "filebot": "対応（OpenSubtitles）",
         "tinymediamanager": "対応（年額€12のPro版のみ）",
         "renameflow": "対応（Pro版のみ）",
@@ -2639,7 +2667,7 @@
       {
         "key": "duplicates",
         "label": "重複動画クリーナー",
-        "cinerename": "対応（4K/1080pマルチ画質検出、安全レビュー＆整理）",
+        "cinerename": "対応（SHA-256完全一致＋多画質4K/1080pゴミ箱移動＋欠番エピソード監査）",
         "filebot": "非対応",
         "tinymediamanager": "簡易的",
         "renameflow": "非対応",
@@ -2649,7 +2677,7 @@
       {
         "key": "watchFolders",
         "label": "バックグラウンド監視フォルダ",
-        "cinerename": "対応（安定化デバウンス付きネイティブ監視機能）",
+        "cinerename": "対応（監視フォルダ・Reflink CoW・SABnzbd/NZBGet/Deluge/rTorrent・Telegram/ntfy/Gotifyフック）",
         "filebot": "対応（複雑なGroovyスクリプトとCLIが必須）",
         "tinymediamanager": "非対応",
         "renameflow": "非対応（ブラウザ構造上、技術的に不可能）",
@@ -2984,6 +3012,24 @@
         "title": "ローカル特典映像、メイキング＆予告編ガイド",
         "description": "未公開シーン、特集映像、インタビュー、ローカル予告編を重複映画ではなく「ボーナス特典」としてPlexやJellyfinに表示させる整理法。",
         "readTime": "読了時間 6分"
+      },
+      "dvdOrder": {
+        "category": "話数順",
+        "title": "DVD順 vs 放送順 vs 絶対話数",
+        "description": "Firefly や Futurama が Plex/Kodi でズレる原因と、リネーム前に正しい TheTVDB 順へ切り替える方法。",
+        "readTime": "約6分"
+      },
+      "nfoFanart": {
+        "category": "NFO＆素材",
+        "title": "NFOファイル編集＆Fanart.tv アートワークガイド",
+        "description": ".nfo をインライン編集し、Kodi・Emby・Jellyfin 向けに clearlogo・clearart・banner・discart を整理。",
+        "readTime": "約7分"
+      },
+      "reflinkAutomation": {
+        "category": "NAS＆自動化",
+        "title": "容量消費ゼロの自動化：Reflink・クライアント・フック",
+        "description": "Reflink CoW で容量を増やさずシード継続。SABnzbd・NZBGet・Deluge・rTorrent・qBittorrent・Telegram/ntfy 連携。",
+        "readTime": "約8分"
       }
     },
     "cheatSheet": {
@@ -3012,7 +3058,8 @@
       "badge": "無料オンラインユーティリティ",
       "title": "Plex・Jellyfinファイル名をライブでテスト",
       "subtitle": "雑多なリリースファイル名を貼り付けるだけで、Plex、Jellyfin、Emby、Kodi、Infuse準拠のフォルダ構成をブラウザ上で即座にプレビュー — 100%ローカル処理、アップロードなし。",
-      "button": "命名ジェネレーターを開く"
+      "button": "命名ジェネレーターを開く",
+      "subtitleToolButton": "SRT FPS変換ツール"
     }
   },
   "guidePlexJellyfin": {
@@ -3757,24 +3804,39 @@
       },
       "rows": [
         {
-          "target": "TheTVDB / TVmaze / AniList / Kitsu",
-          "sent": "解析された作品タイトル、公開年、シーズン/話数、選択言語",
-          "neverSent": "動画データ本体、フルフォルダパス、個人ファイル、ライブラリ一覧"
+          "target": "TheTVDB / TVmaze / AniList / Kitsu / Jikan",
+          "sent": "解析されたタイトル・年・シーズン/話数・並び順・選択言語",
+          "neverSent": "動画データ・フルパス・個人ファイル・ライブラリ一覧"
         },
         {
-          "target": "OpenSubtitles",
-          "sent": "64 KB OpenSubtitles映画ハッシュ、ファイルサイズ、タイトル、要求言語",
-          "neverSent": "映像ストリーム、音声トラック、ディスク上の無関係なファイル"
+          "target": "OpenSubtitles / Podnapisi / SubDL",
+          "sent": "ファイルハッシュ・サイズ・タイトル・要求言語（有効化したソースのみ）",
+          "neverSent": "映像ストリーム・音声トラック・無関係なファイル"
         },
         {
-          "target": "Lemon Squeezy (Pro版のみ)",
-          "sent": "有効化・検証時のライセンスキーおよびデバイス識別子",
-          "neverSent": "メディアファイル名、フォルダ名、利用コンテンツ"
+          "target": "Fanart.tv（任意 BYOK）",
+          "sent": "拡張アートワーク有効時のみ TheTVDB/IMDb ID と自身の API キー",
+          "neverSent": "ファイル名・ローカルパス・動画内容"
         },
         {
-          "target": "GitHub Releases (アップデータ)",
-          "sent": "現在のアプリバージョン、OS、CPUアーキテクチャ",
-          "neverSent": "個人情報、ライブラリパス、認証情報全般"
+          "target": "任意フック＆ローカルサーバー（Plex・Jellyfin・Emby・Kodi・Telegram・ntfy・Gotify）",
+          "sent": "明示的に設定した宛先への更新通知またはリネーム要約のみ",
+          "neverSent": "動画ファイルや認証情報；JSON エクスポートはシークレットを含まず ShellCommand は無効でインポート"
+        },
+        {
+          "target": "任意 AI テンプレート補助（ローカル Ollama または HTTPS）",
+          "sent": "テンプレート作成プロンプトのみ（無効時は通信ゼロ；Ollama 時は 100% localhost）",
+          "neverSent": "動画ファイル・ライブラリ一覧・保存済み API キー"
+        },
+        {
+          "target": "Lemon Squeezy（Pro のみ）",
+          "sent": "有効化/検証時のライセンスキーとデバイス識別子",
+          "neverSent": "メディアファイル名・フォルダ名・利用内容"
+        },
+        {
+          "target": "GitHub Releases（アップデータ）",
+          "sent": "現在のバージョン・OS・CPU アーキテクチャ",
+          "neverSent": "個人情報・ライブラリパス・認証情報"
         }
       ]
     },
@@ -4587,7 +4649,7 @@
         },
         {
           "label": "メタデータ精度",
-          "cineRename": "TheTVDB、TVmaze、AniList、Kitsu、Jikan＋ローカルMediaInfoによる決定論的マッチング。",
+          "cineRename": "TheTVDB（放送/DVD/絶対/別順）・TVmaze・AniList・Kitsu・Jikan と内蔵 MediaInfo による確実な照合に加え、任意のローカル Ollama/HTTPS AI テンプレート補助も搭載。",
           "competitor": "LLM/AIベースのファイル名推論（クラウドAIまたはローカルOllama/LM Studio設定が必要）。",
           "tone": "warn",
           "highlight": true
@@ -4608,13 +4670,13 @@
         },
         {
           "label": "字幕＆サイドカー同期",
-          "cineRename": "OpenSubtitles検索、視覚的字幕インスペクタ、.forced/.sdhサイドカー自動同期。",
+          "cineRename": "OpenSubtitles・Podnapisi・SubDL 一括検索、内蔵字幕検出、FPS 変換、.forced/.sdh 同期。",
           "competitor": "字幕検索、ビジュアライザ、メディアサイドカー言語同期なし。",
           "tone": "bad"
         },
         {
           "label": "マルチ画質重複整理",
-          "cineRename": "MediaInfoで4K、HDR10、Dolby Vision、コーデックを比較する内蔵クラスタ検出。",
+          "cineRename": "SHA-256 完全一致＆多画質（4K/HDR10/Dolby Vision）検出（ゴミ箱移動）とライブラリ監査。",
           "competitor": "利用不可。",
           "tone": "bad"
         },
@@ -4909,6 +4971,330 @@
       "ctaTitle": "Jellyfinライブラリを常に自動で美しく維持",
       "ctaBody": "Linux、Docker、macOS、Windowsで無料体験可能 — Proは月額€2または買い切り€40から利用できます。",
       "ctaButton": "CineRenameを無料ダウンロード"
+    },
+    "emby": {
+      "breadcrumbLabel": "Emby リネーム",
+      "badge": "Emby Media Server · Windows・macOS・Linux・Docker",
+      "h1": "Emby メディア自動リネーム＆ライブラリ整理ツール",
+      "subtitle": "Emby 公式のフォルダ規則と [tvdbid=...] に対応。NFO 作成、Fanart.tv アートワーク取得、バッチ完了後の Emby ライブラリ自動更新まで自動化します。",
+      "directAnswerTitle": "結論：Emby に最適なファイル命名形式は？",
+      "directAnswerBody": "Emby は映画に タイトル (年) [tvdbid=...]/タイトル (年).mkv（複数バージョンはハイフン区切り）、ドラマに 作品名 (年)/Season 01/作品名 - S01E01 - サブタイトル.mkv を推奨しています。CineRename は専用 Emby プリセット、NFO、Fanart.tv、自動更新を標準搭載しています。",
+      "primaryCta": "CineRename を無料ダウンロード",
+      "secondaryCta": "料金を見る（月額 €2 / 買い切り €40）",
+      "examplesTitle": "CineRename で自動化する Emby 公式命名フォーマット",
+      "examplesSubtitle": "スキャナー・マルチバージョン統合・ローカル NFO に最適化。",
+      "colType": "メディア種別",
+      "colBefore": "元のファイル名",
+      "colAfter": "Emby 準拠の出力",
+      "examples": [
+        {
+          "type": "映画 + TVDB ID",
+          "before": "Dune.Part.Two.2024.2160p.UHD.BluRay.x265.HDR10.mkv",
+          "after": "Movies/Dune Part Two (2024) [tvdbid=342186]/Dune Part Two (2024) - 2160p HDR10.mkv"
+        },
+        {
+          "type": "マルチバージョン映画",
+          "before": "Blade.Runner.1982.Final.Cut.1080p.BluRay.REMUX.mkv",
+          "after": "Movies/Blade Runner (1982)/Blade Runner (1982) - Final Cut 1080p.mkv"
+        },
+        {
+          "type": "ドラマ話数",
+          "before": "Severance.S02E01.Hello.Ms.Cobel.1080p.WEB-DL.mkv",
+          "after": "TV Shows/Severance (2022) [tvdbid=371980]/Season 02/Severance - S02E01 - Hello, Ms. Cobel.mkv"
+        },
+        {
+          "type": "強制字幕",
+          "before": "Severance.S02E01.French.Forced.srt",
+          "after": "TV Shows/Severance (2022) [tvdbid=371980]/Season 02/Severance - S02E01 - Hello, Ms. Cobel.fr.forced.srt"
+        }
+      ],
+      "benefitsTitle": "Emby ユーザーが CineRename を選ぶ理由",
+      "benefits": [
+        {
+          "title": "専用 Emby プリセット＆ライブラリ自動更新",
+          "body": "フォルダ・マルチバージョン・[tvdbid=...] を一括適用し、リネーム直後に Emby を自動スキャンします。"
+        },
+        {
+          "title": "NFO エディタ＆Fanart.tv 素材",
+          "body": "Studio 内で NFO を直接編集し、Fanart.tv の clearlogo・clearart・banner・discart（BYOK）を取得できます。"
+        },
+        {
+          "title": "放送順・DVD順・絶対話数・別順に対応",
+          "body": "DVD 順と放送順が異なる作品も TheTVDB の並び順を切り替えて正確に整理できます。"
+        },
+        {
+          "title": "Reflink ゼロ重複＆ダウンローダー連携",
+          "body": "qBittorrent・SABnzbd・NZBGet・Deluge・rTorrent と連携し、APFS/Btrfs/XFS の Reflink CoW で容量消費ゼロで整理します。"
+        }
+      ],
+      "stepsTitle": "3 ステップで Emby ライブラリを整理",
+      "steps": [
+        {
+          "title": "Emby プリセットを選択",
+          "body": "設定で Emby を選び、必要に応じてローカル Emby URL と API キーを登録します。"
+        },
+        {
+          "title": "フォルダを投入してプレビュー確認",
+          "body": "新旧パス・NFO 項目・4K/HDR MediaInfo バッジを事前に確認できます。"
+        },
+        {
+          "title": "適用・Emby 更新・ワンクリック復元",
+          "body": "リネームと字幕同期（OpenSubtitles/Podnapisi/SubDL）後に Emby を自動更新します。"
+        }
+      ],
+      "faqTitle": "Emby リネーム FAQ",
+      "faq": [
+        {
+          "q": "リネーム後に Emby を自動更新できますか？",
+          "a": "はい。Emby フックにローカル URL と API キーを設定すれば自動スキャンされます。"
+        },
+        {
+          "q": "Emby のマルチバージョン映画統合に対応していますか？",
+          "a": "はい。Emby プリセットと MediaInfo タグで - 2160p HDR10 などのラベルを自動付与できます。"
+        },
+        {
+          "q": "Synology・Unraid・Docker で Emby と併用できますか？",
+          "a": "はい。x64/ARM64 NAS 向け軽量 Rust コンテナで監視フォルダと Reflink/ハードリンクが動作します。"
+        }
+      ],
+      "relatedTitle": "Emby 関連リソース",
+      "relatedLinks": [
+        {
+          "href": "/guides/kodi-emby-infuse-naming-guide",
+          "label": "Kodi・Emby・Infuse 命名ガイド"
+        },
+        {
+          "href": "/guides/nfo-files-fanart-kodi-jellyfin-emby",
+          "label": "NFO＆Fanart.tv ガイド"
+        },
+        {
+          "href": "/jellyfin-renamer",
+          "label": "Jellyfin リネームツール"
+        },
+        {
+          "href": "/tools/plex-naming-generator",
+          "label": "無料命名ジェネレーター"
+        }
+      ],
+      "ctaTitle": "Emby ライブラリを美しく自動化",
+      "ctaBody": "初日 20 件無料（以降毎日 2 件）、100% ローカル処理＆ワンクリック復元。",
+      "ctaButton": "CineRename を無料ダウンロード"
+    },
+    "kodi": {
+      "breadcrumbLabel": "Kodi リネーム",
+      "badge": "Kodi Media Center · NFO エディタ＆Fanart.tv",
+      "h1": "Kodi リネーム・NFO エディタ＆Fanart.tv 整理ツール",
+      "subtitle": "Kodi 向けに映画・ドラマ・アニメを整理し、.nfo のインライン編集、Fanart.tv アートワーク取得（clearlogo/clearart/discart/banner）、JSON-RPC 自動更新まで 1 つで完結。",
+      "directAnswerTitle": "結論：Kodi で最速・正確にローカル認識させるには？",
+      "directAnswerBody": "映画を タイトル (年)/タイトル (年).mkv と .nfo・ローカル画像（poster.jpg/fanart.jpg/clearlogo.png/discart.png）に揃え、ドラマを Season 01 / Season 00（放送順/DVD順）に整えることでオフラインでも高速認識します。CineRename は Java 不要のネイティブ Rust で自動化します。",
+      "primaryCta": "CineRename を無料ダウンロード",
+      "secondaryCta": "料金を見る（月額 €2 / 買い切り €40）",
+      "examplesTitle": "CineRename が生成する Kodi フォルダ・NFO・素材構成",
+      "examplesSubtitle": "オフラインでも即座に読み込まれるクリーンなローカルメタデータ。",
+      "colType": "メディア種別",
+      "colBefore": "元のファイル名",
+      "colAfter": "Kodi 準拠の出力",
+      "examples": [
+        {
+          "type": "映画 + NFO + 素材",
+          "before": "Interstellar.2014.2160p.REMUX.HDR.Atmos.mkv",
+          "after": "Movies/Interstellar (2014)/Interstellar (2014).mkv + Interstellar (2014).nfo + clearlogo.png"
+        },
+        {
+          "type": "ドラマ（DVD順）",
+          "before": "Firefly.S01E01.Serenity.1080p.BluRay.mkv",
+          "after": "TV Shows/Firefly (2002)/Season 01/Firefly - S01E01 - Serenity.mkv + .nfo"
+        },
+        {
+          "type": "シーズン 00 特別編",
+          "before": "Sherlock.Special.The.Abominable.Bride.1080p.mkv",
+          "after": "TV Shows/Sherlock (2010)/Season 00/Sherlock - S00E01 - The Abominable Bride.mkv"
+        },
+        {
+          "type": "SDH 字幕",
+          "before": "Interstellar.2014.English.HI.srt",
+          "after": "Movies/Interstellar (2014)/Interstellar (2014).en.sdh.srt"
+        }
+      ],
+      "benefitsTitle": "Kodi ユーザーが CineRename を選ぶ理由",
+      "benefits": [
+        {
+          "title": "Studio 内蔵 NFO エディタ",
+          "body": "タイトル・あらすじ・評価・ジャンル・キャスト・スタジオ・ID を重い Java ツールなしで直接編集。"
+        },
+        {
+          "title": "Fanart.tv 拡張アートワーク（BYOK）",
+          "body": "poster・fanart・clearlogo・clearart・banner・discart を自動取得して Kodi スキンを最適化。"
+        },
+        {
+          "title": "Kodi JSON-RPC 自動更新",
+          "body": "リネーム完了後に VideoLibrary.Scan を自動実行（LAN 内の認証なし構成にも対応）。"
+        },
+        {
+          "title": "DVD順・字幕一括取得・欠番監査",
+          "body": "TheTVDB DVD/絶対/別順、OpenSubtitles/Podnapisi/SubDL 一括字幕、オンライン欠番エピソード監査を搭載。"
+        }
+      ],
+      "stepsTitle": "3 ステップで Kodi ライブラリを構築",
+      "steps": [
+        {
+          "title": "Kodi プリセットと NFO を有効化",
+          "body": "Kodi プリセットと NFO 出力を選び、任意で Fanart.tv キーと JSON-RPC を設定。"
+        },
+        {
+          "title": "名前・話数順・NFO をインライン確認",
+          "body": "Studio でプレビュー確認し、必要に応じて DVD 順や NFO 項目を編集。"
+        },
+        {
+          "title": "適用＆Kodi 自動スキャン",
+          "body": "ファイル・.nfo・アートワーク・字幕を整え、Kodi を更新しつつワンクリック復元を保存。"
+        }
+      ],
+      "faqTitle": "Kodi リネーム FAQ",
+      "faq": [
+        {
+          "q": "tinyMediaManager や MediaElch の代わりになりますか？",
+          "a": "はい。Java 不要で高速リネーム・NFO 編集・Fanart.tv・複数字幕ソース・重複整理・ワンクリック復元を 40 MB 未満のメモリで実現します。"
+        },
+        {
+          "q": "Kodi の自動更新にパスワードは必須ですか？",
+          "a": "いいえ。信頼できるローカル LAN で認証なしの Kodi ならパスワード不要で更新でき、Basic 認証にも対応します。"
+        },
+        {
+          "q": "DVD 順のドラマにも対応していますか？",
+          "a": "はい。リネーム前に TheTVDB の DVD 順・絶対話数・別順へ切り替えられます。"
+        }
+      ],
+      "relatedTitle": "Kodi 関連リソース",
+      "relatedLinks": [
+        {
+          "href": "/guides/nfo-files-fanart-kodi-jellyfin-emby",
+          "label": "NFO＆Fanart.tv ガイド"
+        },
+        {
+          "href": "/guides/dvd-order-vs-aired-order-tv-shows",
+          "label": "DVD順 vs 放送順ガイド"
+        },
+        {
+          "href": "/vs-tinymediamanager",
+          "label": "CineRename vs tinyMediaManager"
+        },
+        {
+          "href": "/vs-mediaelch",
+          "label": "CineRename vs MediaElch"
+        }
+      ],
+      "ctaTitle": "Java 不要のネイティブ速度で Kodi を整理",
+      "ctaBody": "Rust エンジン、NFO エディタ、Fanart.tv、字幕同期＆ワンクリック復元。",
+      "ctaButton": "CineRename を無料ダウンロード"
+    },
+    "infuse": {
+      "breadcrumbLabel": "Infuse リネーム",
+      "badge": "Firecore Infuse · Apple TV・iPad・iPhone・macOS",
+      "h1": "Apple TV・iPad・Mac 向け Infuse メディアリネームツール",
+      "subtitle": "SMB・NAS・WebDAV・外付けドライブを Firecore Infuse 向けに美しく整理。専用 Infuse プリセット、HDR/Dolby Vision 検出、外付け字幕同期を搭載。",
+      "directAnswerTitle": "結論：Infuse に最適な命名規則は？",
+      "directAnswerBody": "Infuse はサーバー不要で SMB/NFS/WebDAV 上の 映画 (年).mkv や 作品名 (年)/Season 01/作品名 S01E01 - タイトル.mkv を直接解析します。CineRename の専用 Infuse プリセットが映画・ドラマ・アニメ・.ja/.en/.forced 字幕を数秒で整えます。",
+      "primaryCta": "CineRename を無料ダウンロード",
+      "secondaryCta": "料金を見る（月額 €2 / 買い切り €40）",
+      "examplesTitle": "Infuse 準拠のファイル＆フォルダ構成",
+      "examplesSubtitle": "Apple TV 4K・iPad・Mac の初回スキャンで正確にマッチ。",
+      "colType": "メディア種別",
+      "colBefore": "元のファイル名",
+      "colAfter": "Infuse 準拠の出力",
+      "examples": [
+        {
+          "type": "4K Dolby Vision 映画",
+          "before": "Spider.Man.Across.the.Spider.Verse.2023.2160p.DV.Atmos.mkv",
+          "after": "Movies/Spider-Man Across the Spider-Verse (2023)/Spider-Man Across the Spider-Verse (2023) [2160p DV].mkv"
+        },
+        {
+          "type": "ドラマ話数",
+          "before": "Andor.S01E01.Kassa.2160p.WEB-DL.HDR10.mkv",
+          "after": "TV Shows/Andor (2022)/Season 01/Andor S01E01 - Kassa.mkv"
+        },
+        {
+          "type": "アニメ（絶対 → シーズン）",
+          "before": "[SubsPlease] Frieren - 01 (1080p) [A1B2C3D4].mkv",
+          "after": "Anime/Frieren Beyond Journey's End (2023)/Season 01/Frieren Beyond Journey's End S01E01.mkv"
+        },
+        {
+          "type": "外付け字幕",
+          "before": "Andor.S01E01.French.srt",
+          "after": "TV Shows/Andor (2022)/Season 01/Andor S01E01 - Kassa.fr.srt"
+        }
+      ],
+      "benefitsTitle": "Infuse と Apple 環境に最適化",
+      "benefits": [
+        {
+          "title": "専用 Infuse プリセットをワンクリック適用",
+          "body": "SMB・NFS・WebDAV 向けに映画・ドラマ・Season 00・アニメを最適フォーマット。"
+        },
+        {
+          "title": "Apple Silicon ネイティブ macOS アプリ",
+          "body": "M1–M4 / Intel Mac ネイティブ動作、Homebrew 対応、APFS Reflink 容量ゼロ複製に対応。"
+        },
+        {
+          "title": "字幕同期＆FPS ドリフト補正",
+          "body": "OpenSubtitles・Podnapisi・SubDL 検索、内蔵字幕スキップ、23.976 ↔ 25 fps 変換を内蔵。"
+        },
+        {
+          "title": "不要ファイル掃除＆欠番監査",
+          "body": "ゴミファイルと空フォルダを自動削除し、SHA-256 / 4K 重複をゴミ箱へ安全移動します。"
+        }
+      ],
+      "stepsTitle": "3 ステップで Infuse 共有を整理",
+      "steps": [
+        {
+          "title": "Infuse プリセットを選択",
+          "body": "macOS・Windows・Linux・Docker NAS で内蔵 Infuse プリセットを有効化。"
+        },
+        {
+          "title": "SMB / NAS / ローカルフォルダを投入",
+          "body": "インライン編集と内蔵 MP4/MKV MediaInfo バッジで事前確認。"
+        },
+        {
+          "title": "ワンクリック復元付きで適用",
+          "body": "一括リネームと不要フォルダ整理を完了し、Apple TV の Infuse を即リフレッシュ。"
+        }
+      ],
+      "faqTitle": "Infuse リネーム FAQ",
+      "faq": [
+        {
+          "q": "Mac にマウントした SMB NAS 共有を直接整理できますか？",
+          "a": "はい。macOS/Windows から SMB/NFS 経由で整理できるほか、Synology/QNAP/Unraid 上の Docker でも動作します。"
+        },
+        {
+          "q": "CineRename で整理した外付け字幕は Infuse に認識されますか？",
+          "a": "はい。動画と同一のベース名に ISO 言語コードと .forced/.sdh フラグを正確に付与します。"
+        },
+        {
+          "q": "アニメの絶対話数を Infuse 用シーズン形式に変換できますか？",
+          "a": "はい。AniList・Kitsu・Jikan・TheTVDB を用いて標準シーズン/話数へ自動変換します。"
+        }
+      ],
+      "relatedTitle": "Infuse 関連リソース",
+      "relatedLinks": [
+        {
+          "href": "/guides/kodi-emby-infuse-naming-guide",
+          "label": "Kodi・Emby・Infuse 命名ガイド"
+        },
+        {
+          "href": "/download/macos",
+          "label": "macOS 版 CineRename をダウンロード"
+        },
+        {
+          "href": "/tools/subtitle-fps-converter",
+          "label": "字幕 FPS 変換ツール"
+        },
+        {
+          "href": "/tools/plex-naming-generator",
+          "label": "無料命名ジェネレーター"
+        }
+      ],
+      "ctaTitle": "Apple TV の Infuse ライブラリを完璧に",
+      "ctaBody": "Apple Silicon ネイティブ Rust、Infuse プリセット、字幕同期＆ワンクリック復元。",
+      "ctaButton": "CineRename を無料ダウンロード"
     }
   },
   "guideMultiSpecials": {
@@ -5058,5 +5444,209 @@
     "subtitle": "フォルダをドロップして変更内容をすべてプレビュー。初日20件の無料リネーム（その後1日2件）をアカウント不要で利用できます。",
     "button": "CineRenameを無料ダウンロード",
     "secondary": "オンラインテスターを試す"
+  },
+  "subtitleTool": {
+    "eyebrow": "無料ブラウザツール · 100% ローカル",
+    "title": "オンライン .SRT 字幕 FPS 変換＆タイミング調整ツール",
+    "subtitle": "再生が進むにつれてズレる字幕のフレームレート（25 fps PAL ↔ 23.976 fps Blu-ray / 24 fps 映画）を変換し、ミリ秒単位のオフセットも調整。ファイル送信なしの 100% ブラウザ処理。",
+    "homeLabel": "ホーム",
+    "toolsLabel": "ガイド＆ツール",
+    "privacyNote": "100% クライアント処理：.srt ファイルが外部へ送信されることはありません。",
+    "presetsLabel": "定番のワンクリック変換",
+    "presets": {
+      "palToNtsc": "25 fps (PAL) → 23.976 fps (Blu-ray)",
+      "ntscToPal": "23.976 fps (Blu-ray) → 25 fps (PAL)",
+      "cinemaToNtsc": "24 fps (映画) → 23.976 fps",
+      "shiftOnly": "+1.5 秒 (+1500 ms) ずらす"
+    },
+    "sourceFpsLabel": "変換元の字幕 FPS",
+    "targetFpsLabel": "対象動画の FPS",
+    "offsetLabel": "任意の固定オフセット",
+    "offsetHint": "正の値で遅らせ（例: +1200）、負の値で早めます（例: -800）。",
+    "uploadButton": ".srt を読み込む",
+    "loadSampleButton": "サンプル",
+    "clearLabel": "クリア",
+    "inputLabel": "元の .SRT 字幕",
+    "inputPlaceholder": ".srt のテキストを貼り付けるか「.srt を読み込む」をクリック...",
+    "outputLabel": "変換後の .SRT 出力",
+    "copyButton": ".SRT をコピー",
+    "copied": "コピーしました！",
+    "downloadButton": ".SRT をダウンロード",
+    "cuesDetected": "件",
+    "previewTitle": "タイムスタンプ比較プレビュー（先頭 8 件）",
+    "colBefore": "変換前",
+    "colAfter": "変換後",
+    "colText": "字幕テキスト",
+    "emptyWarning": "有効な .srt 形式（00:00:00,000 --> 00:00:02,000）を貼り付けるかファイルを読み込んでください。",
+    "cta": {
+      "title": "一括 FPS 同期＋OpenSubtitles・Podnapisi・SubDL が必要ですか？",
+      "subtitle": "CineRename アプリなら字幕の一括取得、内蔵字幕の検出、ネイティブ FPS 変換、Plex/Jellyfin/Emby/Kodi/Infuse 向け同期リネームを自動化できます。",
+      "button": "CineRename を無料ダウンロード",
+      "secondary": "命名ジェネレーターを試す"
+    },
+    "faqTitle": "字幕 FPS 変換 FAQ",
+    "faq": [
+      {
+        "question": "最初は合っているのに後半ほど字幕がズレるのはなぜですか？",
+        "answer": "徐々に広がるズレは字幕ソース（例：25 fps PAL）と動画（23.976 fps Blu-ray など）のフレームレート不一致が原因です。FPS 変換で全タイムスタンプを比例補正できます。"
+      },
+      {
+        "question": "FPS 変換と固定ミリ秒オフセットの使い分けは？",
+        "answer": "最初から最後まで一定のズレ（冒頭ロゴ差など）は固定オフセット、時間経過でズレが広がる場合は FPS 変換を使用します。同時併用も可能です。"
+      },
+      {
+        "question": "字幕ファイルはサーバーにアップロードされますか？",
+        "answer": "いいえ。すべてブラウザ内の JavaScript でローカル処理されます。"
+      },
+      {
+        "question": "CineRename アプリで 1 シーズンまとめて処理できますか？",
+        "answer": "はい。ネイティブ FPS 変換、タイミング補正、内蔵字幕検出、OpenSubtitles/Podnapisi/SubDL 一括検索を標準搭載しています。"
+      }
+    ]
+  },
+  "guideDvdOrder": {
+    "title": "ドラマ DVD順 vs 放送順 vs 絶対話数ガイド (2026)",
+    "subtitle": "Plex・Jellyfin・Emby・Kodi の話数ズレを解消。TheTVDB の DVD順・放送順・絶対話数・別順の使い分けを解説。",
+    "readTime": "約6分",
+    "lastUpdated": "2026年12月",
+    "prevGuideTitle": "Plex・Jellyfin の誤認識を修正する方法",
+    "nextGuideTitle": "NFOファイル編集＆Fanart.tv ガイド",
+    "sections": [
+      {
+        "id": "why-orders-differ",
+        "title": "1. 放送順だと DVD / Blu-ray リップの話数がズレる理由",
+        "content": "Firefly や Futurama など、テレビ放送順とディスク収録順が異なるドラマは珍しくありません。放送順のままリネームすると、最初の入れ替わり以降すべてのタイトルとあらすじがズレてしまいます。",
+        "examples": [
+          {
+            "bad": "Firefly - S01E01 - The Train Job.mkv（DVD リップに放送順を適用）",
+            "good": "Firefly - S01E01 - Serenity.mkv（TheTVDB DVD 順）",
+            "explanation": "DVD 順へ切り替えることでディスク収録話数と正しく一致します。"
+          }
+        ]
+      },
+      {
+        "id": "four-thetvdb-orders",
+        "title": "2. 放送順・DVD順・絶対話数・別順の使い分け",
+        "content": "CineRename v0.5.23 は TheTVDB の 4 つの並び順（放送・DVD・絶対・別順）を Studio から直接切り替えられます。",
+        "codeBlocks": [
+          {
+            "title": "CineRename とメディアサーバーの設定を揃える",
+            "code": "# 1. リネーム前に CineRename で並び順を選択：放送 | DVD | 絶対 | 別順\n# 2. Plex / Jellyfin / Kodi 側でも該当作品に同じ並び順を設定します。"
+          }
+        ]
+      },
+      {
+        "id": "verify-and-audit",
+        "title": "3. インライン確認と欠番エピソード監査",
+        "content": "Studio で話数タイトルを並べて確認し、必要に応じてインライン修正。完了後はライブラリ監査で欠番エピソードがないかオンラインチェックできます。",
+        "callout": {
+          "type": "tip",
+          "title": "xattr に元のファイル名を記録",
+          "text": "xattr / NTFS ADS を有効にすると、後からでも元のファイル情報を保持できます。"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "ライブラリ全体ではなく作品ごとに切り替えるべきですか？",
+        "answer": "はい、ほとんどのドラマは放送順で正しいため、該当作品だけ DVD 順・絶対話数・別順へ切り替えます。"
+      },
+      {
+        "question": "間違った並び順で実行しても戻せますか？",
+        "answer": "はい、履歴からワンクリックで元のファイル名へ復元できます。"
+      }
+    ]
+  },
+  "guideNfoFanart": {
+    "title": "Kodi・Emby・Jellyfin 向け NFO編集＆Fanart.tv ガイド",
+    "subtitle": "Studio で .nfo をインライン編集し、Fanart.tv の clearlogo・clearart・discart・banner をローカル整理する方法。",
+    "readTime": "約7分",
+    "lastUpdated": "2026年12月",
+    "prevGuideTitle": "DVD順 vs 放送順ガイド",
+    "nextGuideTitle": "Kodi・Emby・Infuse 命名ガイド",
+    "sections": [
+      {
+        "id": "why-rich-nfo",
+        "title": "1. ローカル .NFO サイドカーが強力な理由",
+        "content": "Kodi 互換の .nfo XML を動画の隣に保存しておくと、タイトル・あらすじ・評価・ジャンル・キャスト・スタジオ・ID を Kodi・Emby・Jellyfin がオフラインでも瞬時に読み込みます。",
+        "codeBlocks": [
+          {
+            "title": "NFO と Fanart.tv 素材を含む完全なフォルダ例",
+            "code": "Movies/\n  Dune Part Two (2024)/\n    Dune Part Two (2024) [2160p HDR10].mkv\n    Dune Part Two (2024) [2160p HDR10].nfo\n    poster.jpg\n    fanart.jpg\n    clearlogo.png\n    clearart.png\n    banner.jpg\n    discart.png"
+          }
+        ]
+      },
+      {
+        "id": "inline-nfo-editor",
+        "title": "2. 重い Java ツール不要で .NFO をインライン編集",
+        "content": "CineRename は Studio 内にビジュアル NFO エディタを内蔵。タイトル・並び替え名・あらすじ・ジャンル・俳優・スタジオ・ID をその場で編集して保存できます。"
+      },
+      {
+        "id": "fanart-tv-byok",
+        "title": "3. Fanart.tv（BYOK）で拡張アートワークを取得",
+        "content": "自身の Fanart.tv API キー（OS キーチェーンに安全保存）を登録すれば clearlogo・clearart・discart・banner を自動取得し、Emby や Kodi の更新まで自動化できます。",
+        "callout": {
+          "type": "info",
+          "title": "BYOK とプライバシー",
+          "text": "API キーは JSON エクスポートに含まれず、Fanart.tv には TheTVDB/IMDb ID のみ送信されます。"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Jellyfin や Emby も Kodi の .nfo を読み込めますか？",
+        "answer": "はい、どちらも Kodi 形式の .nfo とローカル画像をネイティブに優先読み込みします。"
+      },
+      {
+        "question": "Fanart.tv の有料プランは必要ですか？",
+        "answer": "いいえ、無料の個人 API キーで通常のアートワークを取得できます。"
+      }
+    ]
+  },
+  "guideReflinkAutomation": {
+    "title": "容量消費ゼロの NAS 自動化：Reflink・ダウンローダー・フック",
+    "subtitle": "qBittorrent・SABnzbd・NZBGet・Deluge・rTorrent を Reflink CoW、自動掃除、Telegram/ntfy/Gotify 通知と連携。",
+    "readTime": "約8分",
+    "lastUpdated": "2026年12月",
+    "prevGuideTitle": "Unraid・Docker 自動リネームガイド",
+    "nextGuideTitle": "アニメ命名：絶対話数 vs シーズン順",
+    "sections": [
+      {
+        "id": "reflink-vs-hardlink",
+        "title": "1. Reflink CoW vs ハードリンク vs コピー：容量消費ゼロ",
+        "content": "APFS（macOS）・Btrfs（Synology/Linux）・XFS（Unraid/Linux）での Reflink 複製は、同じディスクブロックを共有する独立ファイルを瞬時に作成します。シードを止めず追加容量は 0 バイトです。",
+        "codeBlocks": [
+          {
+            "title": "ファイルシステム別の推奨モード",
+            "code": "# APFS / Btrfs / XFS:\n転送モード = Reflink（瞬時 CoW 複製・追加容量 0 バイト）\n# 同一ボリュームの ext4 / NTFS:\n転送モード = Hardlink"
+          }
+        ]
+      },
+      {
+        "id": "download-clients",
+        "title": "2. qBittorrent・SABnzbd・NZBGet・Deluge・rTorrent 連携",
+        "content": "完了済みダウンロードを自動取得し、フォルダテンプレート適用・OpenSubtitles/Podnapisi/SubDL 字幕取得・不要ファイル（.txt・sample）や空フォルダの自動削除を実行します。"
+      },
+      {
+        "id": "post-rename-hooks",
+        "title": "3. サーバー自動更新と Telegram・ntfy・Gotify 通知フック",
+        "content": "Plex・Jellyfin・Emby・Kodi の自動更新や Telegram・ntfy・Gotify・ローカルスクリプト通知に対応。シークレット除外 JSON エクスポートで認証情報も安全です。",
+        "callout": {
+          "type": "tip",
+          "title": "Docker は単一の親ボリュームでマウント",
+          "text": "/data（配下に /data/downloads と /data/media）を単一マウントすると Reflink とハードリンクが瞬時に動作します。"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "Reflink 非対応のファイルシステムではどうなりますか？",
+        "answer": "自動で判別され、ハードリンク・移動・コピーへ安全に切り替えられます。"
+      },
+      {
+        "question": "設定 JSON をエクスポートするとパスワードやトークンが含まれますか？",
+        "answer": "いいえ。すべてのシークレットが自動除外され、ShellCommand フックはインポート時に無効化されます。"
+      }
+    ]
   }
 }

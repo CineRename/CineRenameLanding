@@ -104,3 +104,20 @@ Idéntico a Jellyfin (Emby y Jellyfin son forks del mismo código base históric
    - Jellyfin: `Mi Pelicula (2023) [tmdbid-12345]` o `[tvdbid-12345]`
    *(Nota: CineRename consulta TheTVDB/TVmaze para su propio motor interno, pero preserva y transfiere las etiquetas del tipo `{tmdb-...}` introducidas manualmente para forzar el emparejamiento por parte de Plex/Jellyfin).*
 4. Si el problema persiste, haz el Plex Dance (sacar el archivo de la biblioteca, escanear, volver a ponerlo, volver a escanear).
+
+## Configurar Infuse (Apple TV, iPad, iPhone y macOS)
+
+CineRename incluye un perfil dedicado para **Infuse**, calibrado para Firecore Infuse por SMB, NFS, WebDAV o disco local:
+
+- Películas: `Movies/Nombre (Año)/Nombre (Año) [2160p DV].mkv`
+- Series: `TV Shows/Serie (Año)/Season 01/Serie S01E01 - Título.mkv`
+- Subtítulos: archivos acompañantes con código de idioma ISO y sufijos `.forced` / `.sdh`.
+
+## Actualización automática de bibliotecas (Plex, Jellyfin, Emby y Kodi)
+
+En **Preferencias → Automatización → Hooks post-renombrado**, actualiza automáticamente tu servidor tras cada lote:
+
+- **Plex** — URL del servidor + `X-Plex-Token` (se desactiva automáticamente si se importa sin token).
+- **Jellyfin** — URL del servidor + clave API.
+- **Emby** — hook dedicado con URL de Emby + clave API.
+- **Kodi** — endpoint JSON-RPC `VideoLibrary.Scan` (autenticación opcional en LAN local de confianza).

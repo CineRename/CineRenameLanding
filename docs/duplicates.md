@@ -47,16 +47,19 @@ On each row of the cluster, **right-click** opens:
 | --- | --- | --- |
 | Scan the current Studio batch | <kbd>Ctrl</kbd> + <kbd>F</kbd> | <kbd>Cmd</kbd> + <kbd>F</kbd> |
 
-## Duplicate deletion
+## Exact SHA-256 duplicate matching
 
-When you choose to delete candidate files:
+In addition to multi-quality media clusters (e.g., 1080p vs 4K), CineRename computes fast **partial SHA-256 fingerprints** to spot byte-identical copies—even when they sit in different folders or carry completely different filenames. Exact matches are clearly badged in the cluster view so you can remove redundant copies with confidence.
 
-1. CineRename displays an explicit confirmation dialog (`Permanently delete this file? This cannot be undone.`).
-2. The file is permanently deleted from the filesystem (atomically unlinked if unchanged).
-3. **Irreversible operation**: files are not moved to the OS trash/recycle bin and duplicate removals are not tracked in the rename History.
+## Duplicate deletion (OS Trash & permanent delete)
 
-::: warning Permanent deletion
-Because duplicate candidate removal directly unlinks the file from storage rather than using the operating system trash, deleted files cannot be restored from the desktop trash or undone via History. Always double-check your selection before confirming.
+When you choose to clean up candidate files, CineRename lets you choose between:
+
+1. **Move to OS Trash (recommended)** — sends selected duplicates safely to the macOS Trash, Windows Recycle Bin, or Linux FreeDesktop Trash so you can restore them anytime.
+2. **Permanent delete** — atomically unlinks the file directly from storage (for example on network shares without a trash folder) after an explicit confirmation prompt.
+
+::: tip Safe by default
+Use **Move to OS Trash** whenever cleaning local drives. Permanent deletion remains irreversible and is not tracked in rename History, so always review your selection before confirming.
 :::
 
 ## Best practices

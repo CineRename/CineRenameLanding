@@ -47,16 +47,19 @@ En cada línea del clúster, el **clic derecho** abre:
 | --- | --- | --- |
 | Escanear el lote actual de Studio | <kbd>Ctrl</kbd> + <kbd>F</kbd> | <kbd>Cmd</kbd> + <kbd>F</kbd> |
 
-## Eliminación de duplicados
+## Detección exacta mediante SHA-256
 
-Cuando decides eliminar archivos candidatos:
+Además de los grupos multicalidad (p. ej. 1080p vs 4K), CineRename calcula **huellas SHA-256 parciales** rápidas para detectar copias idénticas byte a byte, incluso si están en carpetas distintas o tienen nombres diferentes.
 
-1. CineRename muestra un cuadro de diálogo de confirmación explícito (`¿Eliminar permanentemente este archivo? Esta acción no se puede deshacer.`).
-2. El archivo se elimina definitivamente del sistema de archivos (se desenlaza de forma atómica si no ha cambiado).
-3. **Operación irreversible**: los archivos no se envían a la papelera del sistema operativo y las eliminaciones de duplicados no se registran en el Historial de renombrado.
+## Eliminación de duplicados (Papelera del sistema o permanente)
 
-::: warning Eliminación permanente
-Dado que la eliminación de candidatos duplicados desenlaza directamente el archivo del almacenamiento en lugar de usar la papelera del sistema, los archivos eliminados no se pueden recuperar de la papelera ni deshacer desde el Historial. Revisa siempre con atención tu selección antes de confirmar.
+Al limpiar archivos candidatos, CineRename ofrece dos opciones:
+
+1. **Enviar a la Papelera del sistema (recomendado)** — mueve los duplicados de forma segura a la Papelera de macOS, Windows o Linux para poder restaurarlos si lo necesitas.
+2. **Eliminación permanente** — elimina directamente el archivo del almacenamiento (útil en recursos de red sin papelera) tras confirmación explícita.
+
+::: tip Seguro por defecto
+Usa **Enviar a la Papelera del sistema** en discos locales. La eliminación permanente es irreversible y no se guarda en el Historial de renombrado.
 :::
 
 ## Buenas prácticas

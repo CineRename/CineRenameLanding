@@ -48,7 +48,21 @@ export default function MediaServerLandingPage({
   schemas: Array<{ id: string; data: Record<string, unknown> }>;
 }) {
   const homeLabel =
-    locale === "fr" ? "Accueil" : locale === "es" ? "Inicio" : locale === "zh" ? "首页" : "Home";
+    locale === "fr"
+      ? "Accueil"
+      : locale === "es"
+      ? "Inicio"
+      : locale === "zh"
+      ? "首页"
+      : locale === "de"
+      ? "Startseite"
+      : locale === "pt"
+      ? "Início"
+      : locale === "it"
+      ? "Home"
+      : locale === "ja"
+      ? "ホーム"
+      : "Home";
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col">

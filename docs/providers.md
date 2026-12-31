@@ -100,3 +100,14 @@ npm run dist
 | **AniList** | No key required for the public API features used by CineRename |
 | **Kitsu** | No key required for the public API features used by CineRename |
 | **Jikan** | No key or account required for the public read-only endpoints used by CineRename; upstream data terms still apply |
+
+## Additional subtitle, artwork & AI providers
+
+CineRename also supports the following optional providers (all credentials are stored in your OS keychain and excluded from JSON exports):
+
+| Provider | Purpose | Key required? |
+| --- | --- | --- |
+| **Podnapisi** | Additional subtitle search & batch downloads | No |
+| **SubDL** | Multi-language subtitle search & batch downloads | Free personal API key |
+| **Fanart.tv** | Extended local artwork (`clearlogo`, `clearart`, `banner`, `discart`) | Personal API key (BYOK) |
+| **AI Template Assistant** | Draft Token / JavaScript templates via local **Ollama** or OpenAI-compatible HTTPS | None for local Ollama; optional API key for HTTPS |

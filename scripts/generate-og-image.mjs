@@ -128,6 +128,9 @@ const DEDICATED_CARDS = [
   // Media Server Landing Pages
   { slug: "plex-renamer", badge: "PLEX MEDIA SERVER", title: "Plex File Renamer", subtitle: "Official {edition-...}, {tvdb-...}, 4K HDR tags & 1-click Undo" },
   { slug: "jellyfin-renamer", badge: "JELLYFIN MEDIA SERVER", title: "Jellyfin Media Renamer", subtitle: "[tvdbid-...], multi-version grouping, .forced/.sdh & Docker Watch Folders" },
+  { slug: "emby-renamer", badge: "EMBY MEDIA SERVER", title: "Emby Media Renamer", subtitle: "Dedicated Emby preset, auto library refresh, rich NFO & Fanart.tv" },
+  { slug: "kodi-renamer", badge: "KODI MEDIA CENTER", title: "Kodi Media Renamer & NFO", subtitle: "Rich NFO editor, Fanart.tv artwork, DVD order & JSON-RPC refresh" },
+  { slug: "infuse-renamer", badge: "INFUSE · APPLE TV & MAC", title: "Infuse Media Renamer", subtitle: "Clean SMB/NAS folders, synced sidecar subtitles & HDR/DV tags" },
 
   // OS Download Pages
   { slug: "download-macos", badge: "MACOS · APPLE SILICON & INTEL", title: "CineRename for macOS", subtitle: "Native Rust arm64 & Intel · Homebrew Cask · Zero Java" },
@@ -141,14 +144,18 @@ const DEDICATED_CARDS = [
   { slug: "guide-multi-episode-specials", badge: "NAMING GUIDE", title: "Multi-Episodes & Specials (Season 00)", subtitle: "S01E01-E02 ranges, Season 00 specials & OVAs for Plex & Jellyfin" },
   { slug: "guide-extras-trailers", badge: "NAMING GUIDE", title: "Local Extras, Behind the Scenes & Trailers", subtitle: "Keep bonus features & trailers cleanly separated in Plex & Jellyfin" },
   { slug: "guide-fix-matches", badge: "TROUBLESHOOTING GUIDE", title: "Fix Wrong Plex & Jellyfin Matches", subtitle: "Provider IDs, release years, editions & clean folder structure" },
-  { slug: "guide-subtitles", badge: "SUBTITLE GUIDE", title: "Subtitle Naming for Plex & Jellyfin", subtitle: "ISO language codes, .forced, .sdh & automatic sidecar sync" },
+  { slug: "guide-dvd-order", badge: "EPISODE ORDER GUIDE", title: "DVD Order vs Aired vs Absolute", subtitle: "Fix Firefly, Futurama & multi-part TV shows in Plex, Jellyfin & Kodi" },
+  { slug: "guide-nfo-fanart", badge: "METADATA & ARTWORK GUIDE", title: "Rich NFO Files & Fanart.tv Artwork", subtitle: "Edit NFO metadata and fetch clearlogo, clearart & discart locally" },
+  { slug: "guide-subtitles", badge: "SUBTITLE GUIDE", title: "Subtitle Naming for Plex & Jellyfin", subtitle: "ISO language codes, .forced, .sdh, FPS sync & multi-source search" },
   { slug: "guide-kodi-emby-infuse", badge: "NAMING GUIDE", title: "Kodi, Emby & Infuse Naming Guide", subtitle: "One clean media structure that works across every player" },
-  { slug: "guide-duplicates", badge: "CLEANUP GUIDE", title: "Find & Remove Duplicate Movies", subtitle: "Detect multi-quality 4K/1080p clusters safely without losing files" },
+  { slug: "guide-duplicates", badge: "CLEANUP GUIDE", title: "Find & Remove Duplicate Movies", subtitle: "Exact SHA-256 & 4K/1080p quality detection with OS Trash safety" },
   { slug: "guide-cross-platform", badge: "WORKFLOW GUIDE", title: "Batch Rename on Mac, Win & Linux", subtitle: "Fast local bulk renaming with MediaInfo tags & 1-click Undo" },
   { slug: "guide-nas", badge: "NAS GUIDE", title: "Synology & QNAP Media Organization", subtitle: "Automate Plex & Jellyfin renaming on your NAS with low RAM" },
   { slug: "guide-unraid", badge: "DOCKER GUIDE", title: "Unraid & Docker Media Renamer", subtitle: "Automated 24/7 Watch Folders with official Unraid template" },
+  { slug: "guide-reflink-automation", badge: "AUTOMATION GUIDE", title: "Zero-Duplication NAS & Reflink", subtitle: "Reflink CoW, SABnzbd/NZBGet/Deluge/rTorrent & Telegram/ntfy hooks" },
   { slug: "guide-anime", badge: "ANIME GUIDE", title: "Anime Naming: Absolute vs Season", subtitle: "Convert fansub absolute numbering to Plex & Jellyfin seasons" },
   { slug: "tool-naming-generator", badge: "FREE ONLINE TOOL", title: "Plex & Jellyfin Filename Generator", subtitle: "Test movie, TV, anime & subtitle paths live in your browser" },
+  { slug: "tool-subtitle-fps", badge: "FREE ONLINE TOOL", title: "Subtitle FPS Converter & Shifter", subtitle: "Convert .srt 23.976 ↔ 25 fps & shift timing 100% locally in browser" },
   { slug: "about", badge: "ABOUT CINERENAME", title: "Built for Clean Media Libraries", subtitle: "Independent Rust software by Simon Deroche · Transparent & local" },
   { slug: "security", badge: "SECURITY & PRIVACY", title: "100% Local File Processing", subtitle: "Zero file uploads · SHA-256 & Minisign verified builds" },
 ];

@@ -135,6 +135,11 @@ const Footer = () => {
                 <Link href="/tools/plex-naming-generator" onClick={() => trackEvent("clic_lien_footer", { link: "naming-tool" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
                   {t("nav.namingTool")}
                 </Link>
+                <div className="mt-1.5 flex flex-wrap gap-x-2.5 gap-y-1 text-xs text-gray-500">
+                  <Link href="/tools/subtitle-fps-converter" onClick={() => trackEvent("clic_lien_footer", { link: "subtitle-fps-tool" })} className="hover:text-primary-400 transition-colors">
+                    {currentLocale === 'fr' ? 'Convertisseur FPS .srt' : currentLocale === 'es' ? 'Conversor FPS .srt' : currentLocale === 'zh' ? '字幕帧率转换器' : currentLocale === 'de' ? 'SRT-FPS-Konverter' : currentLocale === 'pt' ? 'Conversor FPS .srt' : currentLocale === 'it' ? 'Convertitore FPS .srt' : currentLocale === 'ja' ? 'SRT FPS変換ツール' : 'Subtitle FPS Converter'}
+                  </Link>
+                </div>
               </li>
               <li className="mb-3">
                 <Link href="/how-to-rename" onClick={() => trackEvent("clic_lien_footer", { link: "how-to-rename" })} className="text-muted-foreground hover:text-primary-400 text-sm transition-colors">
@@ -144,6 +149,12 @@ const Footer = () => {
                   <Link href="/plex-renamer" className="hover:text-primary-400 transition-colors">Plex</Link>
                   <span>·</span>
                   <Link href="/jellyfin-renamer" className="hover:text-primary-400 transition-colors">Jellyfin</Link>
+                  <span>·</span>
+                  <Link href="/emby-renamer" className="hover:text-primary-400 transition-colors">Emby</Link>
+                  <span>·</span>
+                  <Link href="/kodi-renamer" className="hover:text-primary-400 transition-colors">Kodi</Link>
+                  <span>·</span>
+                  <Link href="/infuse-renamer" className="hover:text-primary-400 transition-colors">Infuse</Link>
                 </div>
               </li>
               <li className="mb-3">
@@ -220,116 +231,204 @@ const Footer = () => {
         {/* Guides & Best Practices Section */}
         <div className="border-t border-border pt-8 mt-8 mb-8">
           <p className="font-semibold text-foreground text-sm mb-4">
-            {currentLocale === 'fr' ? 'Guides & Bonnes Pratiques' : currentLocale === 'es' ? 'Guías y Buenas Prácticas' : currentLocale === 'zh' ? '指南与最佳实践' : 'Guides & Best Practices'}
+            {currentLocale === 'fr' ? 'Guides & Bonnes Pratiques' : currentLocale === 'es' ? 'Guías y Buenas Prácticas' : currentLocale === 'zh' ? '指南与最佳实践' : currentLocale === 'de' ? 'Anleitungen & Best Practices' : currentLocale === 'pt' ? 'Guias e Boas Práticas' : currentLocale === 'it' ? 'Guide e Buone Pratiche' : currentLocale === 'ja' ? 'ガイド＆ベストプラクティス' : 'Guides & Best Practices'}
           </p>
           <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
             {[
               {
                 href: "/guides/plex-jellyfin-naming-conventions",
-                label:
-                  currentLocale === 'fr'
-                    ? "Conventions de Nommage Plex & Jellyfin"
-                    : currentLocale === 'es'
-                    ? "Convenciones de Nombres en Plex y Jellyfin"
-                    : currentLocale === 'zh'
-                    ? "Plex 与 Jellyfin 命名规范指南"
-                    : "Plex & Jellyfin Naming Conventions",
+                labels: {
+                  en: "Plex & Jellyfin Naming Conventions",
+                  fr: "Conventions de Nommage Plex & Jellyfin",
+                  es: "Convenciones de Nombres en Plex y Jellyfin",
+                  zh: "Plex 与 Jellyfin 命名规范指南",
+                  de: "Plex & Jellyfin Benennungsregeln",
+                  pt: "Convenções de Nomenclatura Plex & Jellyfin",
+                  it: "Convenzioni di Nomenclatura Plex & Jellyfin",
+                  ja: "Plex・Jellyfin 命名規則ガイド",
+                },
                 id: "guide-plex",
               },
               {
+                href: "/guides/plex-jellyfin-multi-episode-specials-season-00",
+                labels: {
+                  en: "Multi-Episodes (S01E01-E02) & Season 00 Specials",
+                  fr: "Multi-épisodes (S01E01-E02) & Spéciaux Saison 00",
+                  es: "Multiepisodios (S01E01-E02) y Especiales Temporada 00",
+                  zh: "多集文件与第 00 季特别篇命名指南",
+                  de: "Multi-Episoden (S01E01-E02) & Staffel 00 Specials",
+                  pt: "Multi-episódios (S01E01-E02) e Especiais Temporada 00",
+                  it: "Multi-episodio (S01E01-E02) e Speciali Stagione 00",
+                  ja: "マルチエピソード・シーズン00特別編ガイド",
+                },
+                id: "guide-multi-specials",
+              },
+              {
+                href: "/guides/plex-jellyfin-extras-trailers-local-assets",
+                labels: {
+                  en: "Local Extras, Behind the Scenes & Trailers",
+                  fr: "Bonus locaux, Making-of & Bandes-annonces",
+                  es: "Extras locales, Detrás de cámaras y Tráilers",
+                  zh: "本地花絮、幕后制作与预告片命名指南",
+                  de: "Lokale Extras, Making-of & Trailer",
+                  pt: "Extras Locais, Bastidores e Trailers",
+                  it: "Extra locali, Dietro le quinte e Trailer",
+                  ja: "特典映像・メイキング・予告編の整理ガイド",
+                },
+                id: "guide-extras-trailers",
+              },
+              {
                 href: "/guides/fix-wrong-plex-jellyfin-matches",
-                label:
-                  currentLocale === 'fr'
-                    ? "Corriger les Erreurs de Détection Plex & Jellyfin"
-                    : currentLocale === 'es'
-                    ? "Corregir Errores de Detección en Plex y Jellyfin"
-                    : currentLocale === 'zh'
-                    ? "修复 Plex 与 Jellyfin 刮削错配指南"
-                    : "Fix Wrong Plex & Jellyfin Matches",
+                labels: {
+                  en: "Fix Wrong Plex & Jellyfin Matches",
+                  fr: "Corriger les Erreurs de Détection Plex & Jellyfin",
+                  es: "Corregir Errores de Detección en Plex y Jellyfin",
+                  zh: "修复 Plex 与 Jellyfin 刮削错配指南",
+                  de: "Falsche Plex & Jellyfin Zuordnungen beheben",
+                  pt: "Corrigir Correspondências Erradas no Plex e Jellyfin",
+                  it: "Correggere Match Errati su Plex e Jellyfin",
+                  ja: "Plex・Jellyfin の誤認識を修正する方法",
+                },
                 id: "guide-fix-matches",
               },
               {
+                href: "/guides/dvd-order-vs-aired-order-tv-shows",
+                labels: {
+                  en: "DVD Order vs Aired Order vs Absolute Order",
+                  fr: "Ordre DVD vs Ordre Diffusion vs Absolu",
+                  es: "Orden DVD vs Emisión vs Absoluto",
+                  zh: "DVD 顺序 vs 播出顺序 vs 绝对集数指南",
+                  de: "DVD-Reihenfolge vs. Ausstrahlungs- vs. Absolutreihenfolge",
+                  pt: "Ordem DVD vs Exibição vs Absoluta",
+                  it: "Ordine DVD vs Trasmissione vs Assoluto",
+                  ja: "DVD順・放送順・絶対話数ガイド",
+                },
+                id: "guide-dvd-order",
+              },
+              {
+                href: "/guides/nfo-files-fanart-kodi-jellyfin-emby",
+                labels: {
+                  en: "Rich NFO Files & Fanart.tv Artwork Guide",
+                  fr: "Guide Fichiers NFO enrichis & Fanart.tv",
+                  es: "Guía de Archivos NFO y Arte Fanart.tv",
+                  zh: "Kodi/Emby/Jellyfin NFO 编辑与 Fanart.tv 指南",
+                  de: "NFO-Dateien & Fanart.tv Artwork-Leitfaden",
+                  pt: "Guia de Arquivos NFO e Arte Fanart.tv",
+                  it: "Guida File NFO e Artwork Fanart.tv",
+                  ja: "NFOファイル編集＆Fanart.tvアートワークガイド",
+                },
+                id: "guide-nfo-fanart",
+              },
+              {
                 href: "/guides/subtitle-naming-guide-plex-jellyfin",
-                label:
-                  currentLocale === 'fr'
-                    ? "Guide de Nommage des Sous-titres (.forced, .sdh)"
-                    : currentLocale === 'es'
-                    ? "Guía de Nombres de Subtítulos (.forced, .sdh)"
-                    : currentLocale === 'zh'
-                    ? "外挂字幕命名规范指南 (.forced / .sdh)"
-                    : "Subtitle File Naming Guide (.forced, .sdh)",
+                labels: {
+                  en: "Subtitle File Naming Guide (.forced, .sdh)",
+                  fr: "Guide de Nommage des Sous-titres (.forced, .sdh)",
+                  es: "Guía de Nombres de Subtítulos (.forced, .sdh)",
+                  zh: "外挂字幕命名规范指南 (.forced / .sdh)",
+                  de: "Untertitel-Benennung (.forced, .sdh)",
+                  pt: "Guia de Nomes de Legendas (.forced, .sdh)",
+                  it: "Guida Nomi Sottotitoli (.forced, .sdh)",
+                  ja: "字幕ファイル命名ガイド（.forced / .sdh）",
+                },
                 id: "guide-subtitles",
               },
               {
                 href: "/guides/kodi-emby-infuse-naming-guide",
-                label:
-                  currentLocale === 'fr'
-                    ? "Guide Kodi, Emby & Infuse (Apple TV)"
-                    : currentLocale === 'es'
-                    ? "Guía Kodi, Emby e Infuse (Apple TV)"
-                    : currentLocale === 'zh'
-                    ? "Kodi、Emby 与 Infuse (Apple TV) 命名指南"
-                    : "Kodi, Emby & Infuse (Apple TV) Naming Guide",
+                labels: {
+                  en: "Kodi, Emby & Infuse (Apple TV) Naming Guide",
+                  fr: "Guide Kodi, Emby & Infuse (Apple TV)",
+                  es: "Guía Kodi, Emby e Infuse (Apple TV)",
+                  zh: "Kodi、Emby 与 Infuse (Apple TV) 命名指南",
+                  de: "Kodi, Emby & Infuse (Apple TV) Leitfaden",
+                  pt: "Guia Kodi, Emby e Infuse (Apple TV)",
+                  it: "Guida Kodi, Emby e Infuse (Apple TV)",
+                  ja: "Kodi・Emby・Infuse (Apple TV) 命名ガイド",
+                },
                 id: "guide-kodi-emby-infuse",
               },
               {
                 href: "/guides/find-remove-duplicate-movies-plex-jellyfin",
-                label:
-                  currentLocale === 'fr'
-                    ? "Nettoyer les Doublons Vidéo (1080p vs 4K)"
-                    : currentLocale === 'es'
-                    ? "Limpiar Películas Duplicadas (1080p vs 4K)"
-                    : currentLocale === 'zh'
-                    ? "安全清理 1080p 与 4K 重复电影指南"
-                    : "Find & Clean Duplicate Movies (1080p vs 4K)",
+                labels: {
+                  en: "Find & Clean Duplicate Movies (1080p vs 4K)",
+                  fr: "Nettoyer les Doublons Vidéo (1080p vs 4K)",
+                  es: "Limpiar Películas Duplicadas (1080p vs 4K)",
+                  zh: "安全清理 1080p 与 4K 重复电影指南",
+                  de: "Doppelte Filme finden & bereinigen (1080p vs 4K)",
+                  pt: "Limpar Filmes Duplicados (1080p vs 4K)",
+                  it: "Pulire Film Duplicati (1080p vs 4K)",
+                  ja: "重複映画の検出・安全な整理（1080p vs 4K）",
+                },
                 id: "guide-duplicates",
               },
               {
                 href: "/guides/batch-rename-movies-tv-shows-mac-windows-linux",
-                label:
-                  currentLocale === 'fr'
-                    ? "Renommer en Lot sur Mac, Windows & Linux"
-                    : currentLocale === 'es'
-                    ? "Renombrar por Lotes en Mac, Windows y Linux"
-                    : currentLocale === 'zh'
-                    ? "Mac、Windows 与 Linux 批量重命名指南"
-                    : "Batch Rename on Mac, Windows & Linux",
+                labels: {
+                  en: "Batch Rename on Mac, Windows & Linux",
+                  fr: "Renommer en Lot sur Mac, Windows & Linux",
+                  es: "Renombrar por Lotes en Mac, Windows y Linux",
+                  zh: "Mac、Windows 与 Linux 批量重命名指南",
+                  de: "Stapel-Umbenennung auf Mac, Windows & Linux",
+                  pt: "Renomear em Lote no Mac, Windows e Linux",
+                  it: "Rinomina in Blocco su Mac, Windows e Linux",
+                  ja: "Mac・Windows・Linux 一括リネームガイド",
+                },
                 id: "guide-cross-platform",
               },
               {
                 href: "/guides/synology-qnap-nas-media-organization",
-                label:
-                  currentLocale === 'fr'
-                    ? "Organisation Médiathèque sur NAS Synology & QNAP"
-                    : currentLocale === 'es'
-                    ? "Organización Multimedia en NAS Synology y QNAP"
-                    : currentLocale === 'zh'
-                    ? "Synology 与 QNAP NAS 媒体库整理指南"
-                    : "Synology & QNAP NAS Media Organization",
+                labels: {
+                  en: "Synology & QNAP NAS Media Organization",
+                  fr: "Organisation Médiathèque sur NAS Synology & QNAP",
+                  es: "Organización Multimedia en NAS Synology y QNAP",
+                  zh: "Synology 与 QNAP NAS 媒体库整理指南",
+                  de: "Synology & QNAP NAS Mediathek-Organisation",
+                  pt: "Organização de Mídia em NAS Synology e QNAP",
+                  it: "Organizzazione Media su NAS Synology e QNAP",
+                  ja: "Synology・QNAP NAS メディア整理ガイド",
+                },
                 id: "guide-nas",
               },
               {
                 href: "/guides/unraid-docker-media-renamer",
-                label:
-                  currentLocale === 'fr'
-                    ? "Renommage Automatisé sur Unraid & Docker"
-                    : currentLocale === 'es'
-                    ? "Renombrado Automático en Unraid y Docker"
-                    : currentLocale === 'zh'
-                    ? "Unraid 与 Docker 自动重命名指南"
-                    : "Unraid & Docker Automated Media Renaming",
+                labels: {
+                  en: "Unraid & Docker Automated Media Renaming",
+                  fr: "Renommage Automatisé sur Unraid & Docker",
+                  es: "Renombrado Automático en Unraid y Docker",
+                  zh: "Unraid 与 Docker 自动重命名指南",
+                  de: "Unraid & Docker Automatisches Umbenennen",
+                  pt: "Renomeação Automática no Unraid e Docker",
+                  it: "Rinomina Automatica su Unraid e Docker",
+                  ja: "Unraid・Docker 自動リネームガイド",
+                },
                 id: "guide-unraid",
               },
               {
+                href: "/guides/post-download-automation-reflink-nas",
+                labels: {
+                  en: "Zero-Duplication Automation (Reflink & Hooks)",
+                  fr: "Automatisation Zéro Doublon (Reflink & Hooks)",
+                  es: "Automatización Sin Duplicados (Reflink y Hooks)",
+                  zh: "零空间占用自动化（Reflink 与通知钩子）",
+                  de: "Null-Duplikat-Automatisierung (Reflink & Hooks)",
+                  pt: "Automação Sem Duplicação (Reflink e Hooks)",
+                  it: "Automazione Zero Duplicati (Reflink e Hook)",
+                  ja: "容量消費ゼロの自動化（Reflink・通知フック）",
+                },
+                id: "guide-reflink-automation",
+              },
+              {
                 href: "/guides/anime-naming-absolute-vs-season",
-                label:
-                  currentLocale === 'fr'
-                    ? "Nommage Anime : Ordre Absolu vs Saisons"
-                    : currentLocale === 'es'
-                    ? "Nombrado de Anime: Orden Absoluto vs Temporadas"
-                    : currentLocale === 'zh'
-                    ? "动漫命名指南：绝对集数与季度顺序"
-                    : "Anime Naming: Absolute vs Season Order",
+                labels: {
+                  en: "Anime Naming: Absolute vs Season Order",
+                  fr: "Nommage Anime : Ordre Absolu vs Saisons",
+                  es: "Nombrado de Anime: Orden Absoluto vs Temporadas",
+                  zh: "动漫命名指南：绝对集数与季度顺序",
+                  de: "Anime-Benennung: Absolut vs. Staffeln",
+                  pt: "Nomes de Anime: Ordem Absoluta vs Temporadas",
+                  it: "Nomi Anime: Ordine Assoluto vs Stagioni",
+                  ja: "アニメ命名：絶対話数 vs シーズン順",
+                },
                 id: "guide-anime",
               },
             ].map((item) => (
@@ -340,7 +439,7 @@ const Footer = () => {
                   onClick={() => trackEvent("clic_lien_footer", { link: item.id })}
                   className="text-muted-foreground hover:text-primary-400 text-xs transition-colors block py-1"
                 >
-                  {item.label}
+                  {item.labels[currentLocale as keyof typeof item.labels] || item.labels.en}
                 </Link>
               </li>
             ))}

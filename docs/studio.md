@@ -116,3 +116,26 @@ Select one or more entries and click **Calculate checksums** to generate CRC32 /
 | Select the focused file | <kbd>Space</kbd> | Same |
 | Open the focused file review | <kbd>Enter</kbd> | Same |
 | Open the focused file menu | <kbd>Menu</kbd> or <kbd>Shift</kbd> + <kbd>F10</kbd> | Same |
+
+## Inline editing, batch tools & episode orders
+
+Directly inside the Studio table you can:
+
+- **Edit fields inline** — double-click or focus a row to adjust title, year, season, episode, or episode title without leaving the list.
+- **Apply batch tools** — run search & replace, shift episode numbers, apply a season override, or switch **TheTVDB episode order** (**Aired**, **DVD**, **Absolute**, or **Alternate**) across selected rows in one action.
+- **Built-in container MediaInfo probe** — CineRename inspects MP4, MKV, and WebM container headers directly in native Rust (no external `mediainfo` binary needed) to populate `{resolution}`, `{video_codec}`, `{audio_codec}`, `{dynamic_range}`, and `{bit_depth}`.
+
+## Rich NFO editor & Fanart.tv artwork
+
+Click the **NFO** action on any matched movie or episode row to open the **Rich NFO Editor**:
+
+- Read and modify existing `.nfo` sidecars (title, sort title, tagline, plot, rating, genres, cast, studios, runtime, and provider IDs) before writing clean Kodi/Emby/Jellyfin XML.
+- When a personal **Fanart.tv** API key (BYOK) is configured in **Preferences → Sources and subtitles**, CineRename can also fetch extended local artwork (`clearlogo.png`, `clearart.png`, `banner.jpg`, `discart.png`).
+
+## Reflink CoW, xattr metadata & automatic cleanup
+
+Alongside **Move**, **Copy**, **Hardlink**, and **Symlink**, CineRename supports:
+
+- **Reflink (Copy-on-Write)** — instant zero-space independent cloning on **APFS** (macOS), **Btrfs** (Linux / Synology), and **XFS** (Linux / Unraid). Ideal when keeping torrents seeding without doubling disk usage.
+- **xattr / NTFS ADS metadata** — optionally writes the original filename and match IDs to extended file attributes (macOS/Linux `xattr`, Windows NTFS alternate data streams) for later recovery or auditing.
+- **Allowlisted junk & empty-folder cleanup** — optionally cleans leftover release clutter (`.url`, `.txt`, `sample` files matching a strict allowlist) and removes empty source directories after moving files.

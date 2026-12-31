@@ -100,3 +100,14 @@ npm run dist
 | **AniList** | Pas de clé requise pour les usages publics de CineRename |
 | **Kitsu** | Pas de clé requise pour les usages publics de CineRename |
 | **Jikan** | Ni clé ni compte pour les lectures publiques utilisées par CineRename ; les conditions des données en amont restent applicables |
+
+## Fournisseurs additionnels (sous-titres, visuels & IA)
+
+CineRename prend également en charge ces services optionnels (tous les secrets restent dans le trousseau OS et sont exclus des exports JSON) :
+
+| Fournisseur | Rôle | Clé requise ? |
+| --- | --- | --- |
+| **Podnapisi** | Recherche et téléchargement par lot de sous-titres | Non |
+| **SubDL** | Recherche multilingue et téléchargement par lot | Clé API personnelle gratuite |
+| **Fanart.tv** | Visuels étendus (`clearlogo`, `clearart`, `banner`, `discart`) | Clé API personnelle (BYOK) |
+| **Assistant IA modèles** | Aide à la création de modèles via **Ollama** local ou HTTPS compatible OpenAI | Aucune pour Ollama local ; clé optionnelle en HTTPS |

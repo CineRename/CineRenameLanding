@@ -94,9 +94,13 @@ push("## Free tools, guides and trust pages", "");
 push(
   `- [Plex File Renamer](${SITE}/plex-renamer): automatic Plex naming ({edition-...}, {tvdb-...}, Season 00, 4K HDR MediaInfo, 1-click Undo)`,
   `- [Jellyfin Media Renamer](${SITE}/jellyfin-renamer): automatic Jellyfin naming ([tvdbid-...], multi-version grouping, .default/.forced/.sdh, Docker Watch Folders)`,
+  `- [Emby Media Renamer](${SITE}/emby-renamer): dedicated Emby naming profile, automatic Emby library refresh, rich NFO & Fanart.tv artwork`,
+  `- [Kodi Media Renamer](${SITE}/kodi-renamer): rich NFO editor, Fanart.tv extended artwork (clearlogo, clearart, discart, banner), Kodi refresh & DVD order`,
+  `- [Infuse (Apple TV & macOS) Renamer](${SITE}/infuse-renamer): dedicated Infuse naming profile over SMB/NAS/WebDAV with synced sidecar subtitles`,
   `- [Free online Plex & Jellyfin filename generator](${SITE}/tools/plex-naming-generator): client-side filename tester and CineRename template generator`,
+  `- [Free online Subtitle FPS converter & shifter](${SITE}/tools/subtitle-fps-converter): client-side .srt framerate conversion (23.976 ↔ 25 fps) and timestamp shifting`,
   `- [About CineRename](${SITE}/about): independent Rust + Tauri v2 + Svelte 5 media renamer by Simon Deroche`,
-  `- [Security and local-first privacy](${SITE}/security): zero-upload architecture, exact network traffic, SHA-256 & Minisign verification`,
+  `- [Security and local-first privacy](${SITE}/security): zero-upload architecture, exact network traffic, secret-free JSON export, SHA-256 & Minisign verification`,
   `- [How to rename movies and TV shows for Plex](${SITE}/how-to-rename)`,
   `- [Best FileBot alternatives](${SITE}/alternatives)`,
   `- [Guides index](${SITE}/guides)`,
@@ -104,12 +108,15 @@ push(
   `- [Multi-episode files (S01E01-E02) and TV Specials (Season 00)](${SITE}/guides/plex-jellyfin-multi-episode-specials-season-00)`,
   `- [Local extras, behind the scenes and trailers naming guide](${SITE}/guides/plex-jellyfin-extras-trailers-local-assets)`,
   `- [Fix wrong Plex & Jellyfin matches and unmatched episodes](${SITE}/guides/fix-wrong-plex-jellyfin-matches)`,
+  `- [DVD Order vs Aired Order vs Absolute Order for TV shows](${SITE}/guides/dvd-order-vs-aired-order-tv-shows)`,
+  `- [Rich NFO files & Fanart.tv artwork guide for Kodi, Emby & Jellyfin](${SITE}/guides/nfo-files-fanart-kodi-jellyfin-emby)`,
   `- [Subtitle file naming guide (.forced, .sdh & ISO codes)](${SITE}/guides/subtitle-naming-guide-plex-jellyfin)`,
   `- [Kodi, Emby & Infuse (Apple TV) naming and NFO guide](${SITE}/guides/kodi-emby-infuse-naming-guide)`,
   `- [Find and clean duplicate movies (1080p vs 4K) safely](${SITE}/guides/find-remove-duplicate-movies-plex-jellyfin)`,
   `- [Batch rename movies and TV shows on macOS, Windows & Linux](${SITE}/guides/batch-rename-movies-tv-shows-mac-windows-linux)`,
   `- [NAS media organization (Synology and QNAP)](${SITE}/guides/synology-qnap-nas-media-organization)`,
   `- [Unraid and Docker automated media renamer](${SITE}/guides/unraid-docker-media-renamer)`,
+  `- [Zero-duplication post-download automation (Reflink, SABnzbd, NZBGet, Deluge, rTorrent & hooks)](${SITE}/guides/post-download-automation-reflink-nas)`,
   `- [Anime naming: absolute vs season numbering](${SITE}/guides/anime-naming-absolute-vs-season)`,
   ""
 );
@@ -125,7 +132,17 @@ for (const file of readdirSync(docsDir).filter((f) => f.endsWith(".md")).sort())
 push("");
 
 push("## Languages and links", "");
-push(`- English: ${SITE}`, `- Français: ${SITE}/fr`, `- Español: ${SITE}/es`, `- 简体中文: ${SITE}/zh`, "");
+push(
+  `- English: ${SITE}`,
+  `- Français: ${SITE}/fr`,
+  `- Español: ${SITE}/es`,
+  `- Deutsch: ${SITE}/de`,
+  `- Português: ${SITE}/pt`,
+  `- Italiano: ${SITE}/it`,
+  `- 日本語: ${SITE}/ja`,
+  `- 简体中文: ${SITE}/zh`,
+  ""
+);
 push("## Contact and official channels", "");
 push(
   "- Email: cinerename@gmail.com",

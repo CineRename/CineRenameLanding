@@ -135,3 +135,26 @@ QuickJS 沙盒**不暴露任何 I/O API**：没有 `fetch`，没有 `require`，
 ::: warning 未暴露的字段
 某些媒体技术字段（整体码率，帧率，音频声道数）目前尚未暴露给 CineRename 的 JS 沙盒。如果您需要它们，请通过电子邮件与我们联系，可以将它们添加到 `RenameTemplateContext` 中。
 :::
+
+## 文件夹路径模板
+
+模板不仅支持文件名，还可以用 `/` 同时定义**目标文件夹结构**（内置安全路径规范化，防止目录穿越）：
+
+```text
+Movies/{title} ({year})/{title} ({year}) [{resolution} {dynamic_range}]
+TV Shows/{title} ({year})/Season {season}/{title} - S{season}E{episode} - {episode_title}
+```
+
+内置预设已涵盖 **Plex**、**Jellyfin**、**Emby**、**Kodi** 与 **Infuse** 的文件及目录布局。
+
+## 可选 AI 模板助手（Ollama / HTTPS）
+
+编写复杂 Token 或 JavaScript 模板时，可在**偏好设置 → 命名模板**中使用可选的 **AI 模板助手**：
+
+- **本地 Ollama** — 100% 运行在本地（如 `http://127.0.0.1:11434`），数据不离开本机。
+- **兼容 OpenAI 的 HTTPS 端点** — 可连接自有 HTTPS 服务，API 密钥加密存于系统钥匙串（绝不随 JSON 配置导出）。
+- 用自然语言描述想要的输出格式，实时预览并通过 QuickJS 沙箱校验后再保存。
+
+::: tip 完全可选
+AI 助手默认关闭，且绝不参与媒体匹配——媒体识别始终依赖确定性数据库（TheTVDB、TVmaze、AniList、Kitsu、Jikan）。
+:::

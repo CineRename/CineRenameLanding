@@ -116,3 +116,26 @@ CineRename 使用多通道启发式算法：
 | 选择当前聚焦的文件 | <kbd>Space</kbd> | 相同 |
 | 打开当前文件的检查窗口 | <kbd>Enter</kbd> | 相同 |
 | 打开当前文件菜单 | <kbd>Menu</kbd> 或 <kbd>Shift</kbd> + <kbd>F10</kbd> | 相同 |
+
+## 行内编辑、批量工具与剧集排序
+
+在 Studio 列表中即可直接完成以下操作：
+
+- **行内编辑** — 直接在行内修改标题、年份、季数、集数或分集标题，无需切换页面。
+- **批量工具** — 对选中文件一键执行查找替换、集数偏移、指定季数或切换 **TheTVDB 剧集顺序**（**播出**、**DVD**、**绝对编号**、**备用顺序**）。
+- **内置容器 MediaInfo 探测** — 原生 Rust 直接读取 MP4、MKV 与 WebM 容器头（无需安装外部 `mediainfo`），自动提取 `{resolution}`、`{video_codec}`、`{audio_codec}`、`{dynamic_range}` 与 `{bit_depth}`。
+
+## 增强 NFO 编辑器与 Fanart.tv 扩展图片
+
+点击任意电影或分集行的 **NFO** 按钮即可打开**增强 NFO 编辑器**：
+
+- 直接读取并编辑标题、排序名、标语、简介、评分、类型、演员、制片厂、时长与 ID，输出标准 Kodi/Emby/Jellyfin XML。
+- 在**偏好设置 → 元数据与字幕**中填入个人 **Fanart.tv** 密钥（BYOK）后，可自动获取 `clearlogo.png`、`clearart.png`、`banner.jpg` 与 `discart.png`。
+
+## Reflink 写时复制、xattr 元数据与自动清理
+
+除**移动**、**复制**、**硬链接**与**符号链接**外，CineRename 还支持：
+
+- **Reflink（写时复制）** — 在 **APFS**（macOS）、**Btrfs**（Linux / 群晖）与 **XFS**（Linux / Unraid）上实现零额外空间的瞬时独立克隆，保种不占双倍空间。
+- **xattr / NTFS ADS 元数据** — 可选将原始文件名与匹配 ID 写入文件扩展属性，便于后续溯源或恢复。
+- **杂项与空目录自动清理** — 可按严格白名单自动清理残留文件（如 `.url`、`.txt`、`sample`）并移除移动后遗留的空文件夹。

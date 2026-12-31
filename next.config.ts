@@ -108,7 +108,7 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    const docSlugs = '(auto-mode|changelog|checksums|cli|duplicates|export|getting-started|history|installation|media-servers|pro|providers|studio|subtitles|templates|troubleshooting|watch-folders)';
+    const docSlugs = '(audit|auto-mode|changelog|checksums|cli|duplicates|export|getting-started|history|installation|media-servers|pro|providers|studio|subtitles|templates|troubleshooting|watch-folders)';
     return [
       {
         source: '/en',

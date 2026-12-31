@@ -76,3 +76,10 @@ L'export inclut :
 ::: tip Automatisation
 Si vous utilisez la CLI (`cinerename`), vous pouvez forcer un rendu en JSON avec le flag `--json` pour récupérer toutes les métadonnées sur la sortie standard (`stdout`), ce qui équivaut à un export automatisé.
 :::
+
+## Export / import JSON des réglages sans secrets (Portabilité)
+
+Sauvegardez ou transférez toute votre configuration CineRename (profils, modèles de noms et dossiers, préférences d'ordre d'épisodes, dossiers surveillés et règles d'automatisation) depuis **Préférences → Portabilité** :
+
+- **Zéro fuite de secret** — clés API, mots de passe de clients de téléchargement, tokens Plex/Emby/Kodi/Telegram/Gotify/ntfy et clé d'assistant IA sont automatiquement exclus du fichier JSON exporté.
+- **Import sécurisé par défaut** — lors d'un import sur une autre machine, un hook Plex sans token local est désactivé proprement et les **hooks `ShellCommand` sont toujours importés désactivés** pour empêcher toute exécution involontaire.

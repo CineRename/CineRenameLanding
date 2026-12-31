@@ -325,6 +325,10 @@ export default defineConfig({
                                 "link": "/duplicates"
                         },
                         {
+                                "text": "Library Audit",
+                                "link": "/audit"
+                        },
+                        {
                                 "text": "Checksums",
                                 "link": "/checksums"
                         },
@@ -363,7 +367,7 @@ export default defineConfig({
                                 "link": "/providers"
                         },
                         {
-                                "text": "Plex / Jellyfin / Emby / Kodi",
+                                "text": "Plex / Jellyfin / Emby / Kodi / Infuse",
                                 "link": "/media-servers"
                         }
                 ]
@@ -447,6 +451,10 @@ export default defineConfig({
                                 "link": "/fr/duplicates"
                         },
                         {
+                                "text": "Audit de bibliothèque",
+                                "link": "/fr/audit"
+                        },
+                        {
                                 "text": "Checksums",
                                 "link": "/fr/checksums"
                         },
@@ -485,7 +493,7 @@ export default defineConfig({
                                 "link": "/fr/providers"
                         },
                         {
-                                "text": "Plex / Jellyfin / Emby / Kodi",
+                                "text": "Plex / Jellyfin / Emby / Kodi / Infuse",
                                 "link": "/fr/media-servers"
                         }
                 ]
@@ -569,6 +577,10 @@ export default defineConfig({
                                 "link": "/es/duplicates"
                         },
                         {
+                                "text": "Auditoría de biblioteca",
+                                "link": "/es/audit"
+                        },
+                        {
                                 "text": "Checksums",
                                 "link": "/es/checksums"
                         },
@@ -607,7 +619,7 @@ export default defineConfig({
                                 "link": "/es/providers"
                         },
                         {
-                                "text": "Plex / Jellyfin / Emby / Kodi",
+                                "text": "Plex / Jellyfin / Emby / Kodi / Infuse",
                                 "link": "/es/media-servers"
                         }
                 ]
@@ -691,6 +703,10 @@ export default defineConfig({
                                 "link": "/zh/duplicates"
                         },
                         {
+                                "text": "媒体库审计",
+                                "link": "/zh/audit"
+                        },
+                        {
                                 "text": "校验和",
                                 "link": "/zh/checksums"
                         },
@@ -729,7 +745,7 @@ export default defineConfig({
                                 "link": "/zh/providers"
                         },
                         {
-                                "text": "Plex / Jellyfin / Emby / Kodi",
+                                "text": "Plex / Jellyfin / Emby / Kodi / Infuse",
                                 "link": "/zh/media-servers"
                         }
                 ]

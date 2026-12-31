@@ -135,3 +135,26 @@ Para transformaciones que requieran un contexto global (numeración secuencial e
 ::: warning Símbolos no expuestos
 Algunos campos multimedia técnicos (bitrate global, framerate, canales de audio) aún no están expuestos al sandbox de JS en CineRename. Si los necesitas, contáctanos por correo electrónico — pueden añadirse a `RenameTemplateContext`.
 :::
+
+## Plantillas de carpetas (rutas completas)
+
+Las plantillas permiten definir tanto el **nombre del archivo** como la **estructura de carpetas** usando `/` (con normalización segura contra rutas relativas):
+
+```text
+Películas/{title} ({year})/{title} ({year}) [{resolution} {dynamic_range}]
+Series/{title} ({year})/Season {season}/{title} - S{season}E{episode} - {episode_title}
+```
+
+Incluye preajustes listos para **Plex**, **Jellyfin**, **Emby**, **Kodi** e **Infuse**.
+
+## Asistente de IA opcional para plantillas (Ollama / HTTPS)
+
+¿Necesitas ayuda para crear una plantilla de Tokens o JavaScript? En **Preferencias → Plantillas de nombres** dispones de un **asistente de IA opcional**:
+
+- **Ollama local** — funciona 100 % en tu propio equipo (p. ej. `http://127.0.0.1:11434`) sin enviar datos al exterior.
+- **Endpoint HTTPS compatible con OpenAI** — conecta tu propio proveedor HTTPS con clave API guardada en el llavero del sistema (nunca incluida en la exportación JSON).
+- Describe el formato deseado en lenguaje natural y valida el resultado en el sandbox QuickJS antes de guardarlo.
+
+::: tip Totalmente opcional
+El asistente de IA está desactivado por defecto y nunca participa en el emparejamiento de archivos, que siempre es determinista (TheTVDB, TVmaze, AniList, Kitsu, Jikan).
+:::

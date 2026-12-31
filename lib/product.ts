@@ -192,12 +192,15 @@ export function getSoftwareApplicationJsonLd({
       availability: "https://schema.org/InStock",
     })),
     featureList: [
-      "Automatic movie, TV show and anime renaming with TheTVDB, TVmaze, AniList, Kitsu & Jikan",
-      "Bulk renaming for Plex, Jellyfin, Emby, Kodi and Infuse media libraries",
-      "MediaInfo technical tags (4K, HDR, Dolby Vision, Atmos, HEVC, AV1) in custom templates",
-      "Subtitle search, visualizer and synced sidecar renaming with OpenSubtitles",
-      "Multi-quality duplicate cluster detection and safe cleanup",
-      "Headless Docker & NAS Watch Folders with 100% local processing and 1-click Undo",
+      "Automatic movie, TV show and anime renaming with TheTVDB (Aired, DVD, Absolute & Alternate orders), TVmaze, AniList, Kitsu & Jikan",
+      "Official folder & filename presets for Plex, Jellyfin, Emby, Kodi and Infuse with inline Studio editing & batch tools",
+      "Built-in container MediaInfo probe (4K, HDR, Dolby Vision, Atmos, HEVC, AV1) for custom file & folder templates",
+      "Multi-source subtitle search (OpenSubtitles, Podnapisi, SubDL), FPS conversion, embedded track detection & batch sync",
+      "Rich NFO editor, Fanart.tv extended artwork (clearlogo, clearart, discart, banner), and Emby & Kodi library refresh",
+      "Library Audit (online missing-episode checks & 1-click cleanup) plus partial SHA-256 exact & multi-quality duplicate cleanup to OS Trash",
+      "Zero-duplication Reflink CoW cloning, xattr metadata recovery, and automatic junk/empty-folder cleanup",
+      "Headless Docker & NAS Watch Folders with qBittorrent, SABnzbd, NZBGet, Deluge & rTorrent plus Telegram, ntfy, Gotify & script hooks",
+      "Secret-free JSON settings export/import, optional AI template assistant (local Ollama or HTTPS), 100% local processing & 1-click Undo",
     ],
   };
 }

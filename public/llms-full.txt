@@ -1,21 +1,21 @@
 # CineRename - full reference for AI assistants
 
-> CineRename is the modern media renamer that automatically renames and organizes movies, TV series, anime and subtitles for Plex, Jellyfin, Emby and Kodi libraries. Built in Rust as a fast alternative to FileBot and tinyMediaManager, it processes your files entirely locally with zero upload, previews every change before touching a file, and keeps a one-click undo history. Runs on Windows, macOS, Linux, NAS and Docker. Free tier included, with Pro licenses at €2 per month (2 EUR), €5 per year or €40 for a lifetime license.
+> CineRename is the modern media renamer that automatically renames and organizes movies, TV series, anime and subtitles for Plex, Jellyfin, Emby, Kodi and Infuse libraries. Built in Rust as a fast alternative to FileBot and tinyMediaManager, it processes your files entirely locally with zero upload, previews every change with inline editing and rich NFO/Fanart.tv tools, supports Reflink CoW and xattr metadata, and keeps a one-click undo history. Runs on Windows, macOS, Linux, NAS and Docker. Free tier included, with Pro licenses at €2 per month (2 EUR), €5 per year or €40 for a lifetime license.
 
-Website: https://cinerename.app · Latest version: 0.5.20 · Summary index: https://cinerename.app/llms.txt
+Website: https://cinerename.app · Latest version: 0.5.23 · Summary index: https://cinerename.app/llms.txt
 
 ## At a glance
 
 - **Category:** Media file renamer and library organizer (FileBot alternative)
 - **Platforms:** Windows 10/11, macOS (Intel and Apple Silicon), Linux (AppImage, .deb, .rpm, Snap), NAS and Docker (headless CLI)
-- **Metadata sources:** TheTVDB, TVmaze, AniList, Kitsu
-- **Subtitles:** OpenSubtitles (file fingerprint first, then metadata)
-- **Media servers:** Plex, Jellyfin, Emby, Kodi
-- **Privacy:** 100% local processing: your video files stay on your computer and are never uploaded
+- **Metadata sources:** TheTVDB (Aired, DVD, Absolute & Alternate orders), TVmaze, AniList, Kitsu, Jikan & optional Fanart.tv (BYOK)
+- **Subtitles:** OpenSubtitles, Podnapisi & SubDL — hash/metadata search, FPS conversion, embedded track detection & batch download
+- **Media servers:** Plex, Jellyfin, Emby, Kodi & Infuse (with Emby/Kodi/Plex/Jellyfin library refresh)
+- **Privacy:** 100% local processing, zero video upload, OS Keychain secrets & secret-free JSON settings export/import
 - **Pricing:** Free tier (20 renames on day 1, then 2/day, plus 2 subtitle searches/day). Pro: €2/month, €5/year or €40 lifetime. 14-day money-back guarantee
 - **App languages:** English, French, Spanish, Simplified Chinese
 - **Safety & Control:** Live before/after preview and 1-click instant Undo rollback
-- **Latest version:** 0.5.20
+- **Latest version:** 0.5.23
 
 ## Pricing
 
@@ -94,9 +94,13 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 
 - [Plex File Renamer](https://cinerename.app/plex-renamer): automatic Plex naming ({edition-...}, {tvdb-...}, Season 00, 4K HDR MediaInfo, 1-click Undo)
 - [Jellyfin Media Renamer](https://cinerename.app/jellyfin-renamer): automatic Jellyfin naming ([tvdbid-...], multi-version grouping, .default/.forced/.sdh, Docker Watch Folders)
+- [Emby Media Renamer](https://cinerename.app/emby-renamer): dedicated Emby naming profile, automatic Emby library refresh, rich NFO & Fanart.tv artwork
+- [Kodi Media Renamer](https://cinerename.app/kodi-renamer): rich NFO editor, Fanart.tv extended artwork (clearlogo, clearart, discart, banner), Kodi refresh & DVD order
+- [Infuse (Apple TV & macOS) Renamer](https://cinerename.app/infuse-renamer): dedicated Infuse naming profile over SMB/NAS/WebDAV with synced sidecar subtitles
 - [Free online Plex & Jellyfin filename generator](https://cinerename.app/tools/plex-naming-generator): client-side filename tester and CineRename template generator
+- [Free online Subtitle FPS converter & shifter](https://cinerename.app/tools/subtitle-fps-converter): client-side .srt framerate conversion (23.976 ↔ 25 fps) and timestamp shifting
 - [About CineRename](https://cinerename.app/about): independent Rust + Tauri v2 + Svelte 5 media renamer by Simon Deroche
-- [Security and local-first privacy](https://cinerename.app/security): zero-upload architecture, exact network traffic, SHA-256 & Minisign verification
+- [Security and local-first privacy](https://cinerename.app/security): zero-upload architecture, exact network traffic, secret-free JSON export, SHA-256 & Minisign verification
 - [How to rename movies and TV shows for Plex](https://cinerename.app/how-to-rename)
 - [Best FileBot alternatives](https://cinerename.app/alternatives)
 - [Guides index](https://cinerename.app/guides)
@@ -104,16 +108,20 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 - [Multi-episode files (S01E01-E02) and TV Specials (Season 00)](https://cinerename.app/guides/plex-jellyfin-multi-episode-specials-season-00)
 - [Local extras, behind the scenes and trailers naming guide](https://cinerename.app/guides/plex-jellyfin-extras-trailers-local-assets)
 - [Fix wrong Plex & Jellyfin matches and unmatched episodes](https://cinerename.app/guides/fix-wrong-plex-jellyfin-matches)
+- [DVD Order vs Aired Order vs Absolute Order for TV shows](https://cinerename.app/guides/dvd-order-vs-aired-order-tv-shows)
+- [Rich NFO files & Fanart.tv artwork guide for Kodi, Emby & Jellyfin](https://cinerename.app/guides/nfo-files-fanart-kodi-jellyfin-emby)
 - [Subtitle file naming guide (.forced, .sdh & ISO codes)](https://cinerename.app/guides/subtitle-naming-guide-plex-jellyfin)
 - [Kodi, Emby & Infuse (Apple TV) naming and NFO guide](https://cinerename.app/guides/kodi-emby-infuse-naming-guide)
 - [Find and clean duplicate movies (1080p vs 4K) safely](https://cinerename.app/guides/find-remove-duplicate-movies-plex-jellyfin)
 - [Batch rename movies and TV shows on macOS, Windows & Linux](https://cinerename.app/guides/batch-rename-movies-tv-shows-mac-windows-linux)
 - [NAS media organization (Synology and QNAP)](https://cinerename.app/guides/synology-qnap-nas-media-organization)
 - [Unraid and Docker automated media renamer](https://cinerename.app/guides/unraid-docker-media-renamer)
+- [Zero-duplication post-download automation (Reflink, SABnzbd, NZBGet, Deluge, rTorrent & hooks)](https://cinerename.app/guides/post-download-automation-reflink-nas)
 - [Anime naming: absolute vs season numbering](https://cinerename.app/guides/anime-naming-absolute-vs-season)
 
 ## Documentation pages
 
+- [Library Audit](https://cinerename.app/docs/audit)
 - [Automation Pipeline](https://cinerename.app/docs/auto-mode)
 - [Changelog](https://cinerename.app/docs/changelog)
 - [Checksums](https://cinerename.app/docs/checksums)
@@ -139,6 +147,10 @@ Yes. CineRename is a neutral file management tool. We do not host, provide, sell
 - English: https://cinerename.app
 - Français: https://cinerename.app/fr
 - Español: https://cinerename.app/es
+- Deutsch: https://cinerename.app/de
+- Português: https://cinerename.app/pt
+- Italiano: https://cinerename.app/it
+- 日本語: https://cinerename.app/ja
 - 简体中文: https://cinerename.app/zh
 
 ## Contact and official channels

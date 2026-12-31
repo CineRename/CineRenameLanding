@@ -100,3 +100,14 @@ npm run dist
 | **AniList** | No requiere clave para las funciones públicas usadas por CineRename |
 | **Kitsu** | No requiere clave para las funciones públicas usadas por CineRename |
 | **Jikan** | Sin clave ni cuenta para las lecturas públicas usadas por CineRename; siguen aplicándose las condiciones de los datos de origen |
+
+## Proveedores adicionales (subtítulos, arte e IA)
+
+CineRename admite además los siguientes proveedores opcionales (las credenciales se guardan en el llavero del sistema y se excluyen de las exportaciones JSON):
+
+| Proveedor | Uso | ¿Requiere clave? |
+| --- | --- | --- |
+| **Podnapisi** | Búsqueda y descarga por lotes de subtítulos | No |
+| **SubDL** | Búsqueda multilingüe y descarga por lotes | Clave API personal gratuita |
+| **Fanart.tv** | Arte extendido (`clearlogo`, `clearart`, `banner`, `discart`) | Clave API personal (BYOK) |
+| **Asistente IA plantillas** | Redacción de plantillas mediante **Ollama** local o HTTPS compatible OpenAI | No en Ollama local; clave opcional en HTTPS |

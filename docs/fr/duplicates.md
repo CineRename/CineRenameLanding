@@ -47,16 +47,19 @@ Sur chaque ligne du cluster, **clic droit** ouvre :
 | --- | --- | --- |
 | Scanner le lot Studio courant | <kbd>Ctrl</kbd> + <kbd>F</kbd> | <kbd>Cmd</kbd> + <kbd>F</kbd> |
 
-## Suppression des doublons
+## Détection exacte par empreinte SHA-256
 
-Lorsque vous choisissez de supprimer des fichiers candidats :
+En plus des clusters multi-qualités (ex. 1080p vs 4K), CineRename calcule des **empreintes SHA-256 partielles** rapides pour repérer les copies strictement identiques octet par octet — même dans des dossiers différents ou sous des noms différents.
 
-1. CineRename affiche une boîte de dialogue de confirmation explicite (`Supprimer définitivement ce fichier ? Cette action est irréversible.`).
-2. Le fichier est définitivement supprimé du système de fichiers (délié atomiquement s'il est inchangé).
-3. **Opération irréversible** : les fichiers ne vont pas dans la corbeille du système et les suppressions de doublons ne sont pas consignées dans l'Historique de renommage.
+## Suppression des doublons (Corbeille OS ou définitive)
 
-::: warning Suppression définitive
-Comme la suppression de doublons délie directement le fichier du stockage au lieu de le déplacer dans la corbeille du système d'exploitation, les fichiers supprimés ne peuvent être récupérés depuis la corbeille ni annulés depuis l'Historique. Vérifiez toujours soigneusement votre sélection avant de confirmer.
+Lorsque vous nettoyez les fichiers candidats, CineRename propose deux modes :
+
+1. **Déplacer vers la Corbeille OS (recommandé)** — envoie les doublons dans la Corbeille macOS, Windows ou Linux afin de pouvoir les restaurer facilement.
+2. **Suppression définitive** — supprime directement le fichier du disque (utile sur un partage réseau sans corbeille) après confirmation explicite.
+
+::: tip Sécurité par défaut
+Privilégiez **Déplacer vers la Corbeille OS** sur vos disques locaux. La suppression définitive reste irréversible et n'apparaît pas dans l'Historique de renommage : vérifiez toujours votre sélection avant de confirmer.
 :::
 
 ## Bonnes pratiques

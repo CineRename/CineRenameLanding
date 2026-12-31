@@ -103,3 +103,20 @@ CineRename 默认将动漫视为电视连续剧处理。特殊情况：
    - Jellyfin：`Mon Film (2023) [tmdbid-12345]` 或 `[tvdbid-12345]`
    *(注意：CineRename 为其内部引擎查询 TheTVDB/TVmaze，但它会保留并传递您手动输入的如 `{tmdb-...}` 这类的标签，以强制 Plex/Jellyfin 端进行匹配)。*
 4. 如果问题仍然存在，请执行 Plex Dance（将文件移出媒体库，扫描，放回文件，再次扫描）。
+
+## 配置 Infuse（Apple TV、iPad、iPhone 与 macOS）
+
+CineRename 内置专用 **Infuse** 预设，针对通过 SMB、NFS、WebDAV 或本地硬盘访问的 Firecore Infuse 优化：
+
+- 电影：`Movies/电影名 (年份)/电影名 (年份) [2160p DV].mkv`
+- 剧集：`TV Shows/剧名 (年份)/Season 01/剧名 S01E01 - 分集标题.mkv`
+- 字幕：自动保持同名旁挂文件并附带标准 ISO 语言码与 `.forced` / `.sdh` 标记。
+
+## 媒体库自动刷新（Plex、Jellyfin、Emby 与 Kodi）
+
+在**偏好设置 → 自动化 → 重命名后钩子**中，可在每批重命名完成后自动触发媒体库扫描：
+
+- **Plex** — 服务器地址 + `X-Plex-Token`（无令牌导入时自动禁用）。
+- **Jellyfin** — 服务器地址 + API 密钥。
+- **Emby** — 专用 Emby 刷新钩子（URL + API 密钥）。
+- **Kodi** — JSON-RPC `VideoLibrary.Scan`（受信任局域网内可免密，也支持认证）。

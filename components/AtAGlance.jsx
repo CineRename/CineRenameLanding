@@ -16,6 +16,10 @@ const COMPARISONS = [
   { href: '/vs-shoko-anime', label: 'Shoko Anime' },
   { href: '/vs-movie-renamer', label: 'Movie Renamer' },
   { href: '/vs-therenamer', label: 'theRenamer' },
+  { href: '/vs-mnamer', label: 'mnamer' },
+  { href: '/vs-renameflow', label: 'RenameFlow' },
+  { href: '/vs-grand-media-station', label: 'Grand Media Station' },
+  { href: '/vs-zush', label: 'Zush' },
 ];
 
 /**

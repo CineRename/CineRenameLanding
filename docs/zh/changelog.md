@@ -8,6 +8,18 @@ description: "CineRename 官方更新日志与版本历史记录：汇总 Window
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.23
+
+发布日期 2026-12-31.
+
+### 主要变化
+
+- 新增剧集排序选择（播出、DVD、绝对编号、备用顺序）、文件夹模板、Emby 与 Infuse 预设以及内置容器 MediaInfo 检测。
+- 新增 Studio 行内编辑与批量工具、写时复制 reflink、xattr 元数据恢复、残留杂项与空文件夹自动清理以及重复文件移至废纸篓。
+- 升级媒体库审计（在线缺失剧集检查与一键清理）和字幕功能（帧率转换、内嵌字幕检测、批量下载、Podnapisi 与 SubDL）。
+- 新增增强 NFO 编辑器、Fanart.tv 扩展图片、Emby 与 Kodi 媒体库刷新、新钩子（Telegram、ntfy、Gotify、本地脚本）以及 SABnzbd、NZBGet、Deluge 和 rTorrent 支持。
+- 新增不含密钥的 JSON 设置导出/导入以及可选的 AI 模板助手（本地 Ollama 或兼容 OpenAI 的 HTTPS 端点）。
+
 ## CineRename v0.5.22
 
 发布日期 2026-12-29.

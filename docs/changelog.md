@@ -8,6 +8,18 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.23
+
+Released on 2026-12-31.
+
+### Highlights
+
+- Added episode order selection (Aired, DVD, Absolute, Alternate), folder templates, Emby and Infuse profiles, and built-in container MediaInfo detection.
+- Added inline editing and batch tools in Studio, copy-on-write reflink support, xattr metadata recovery, automatic cleanup of leftover files and empty folders, and duplicate trash actions.
+- Upgraded Library Audit with online missing-episode checks and one-click cleanup, and expanded Subtitles with FPS conversion, embedded track detection, batch downloads, Podnapisi, and SubDL.
+- Added rich NFO editing, extended Fanart.tv artwork, Emby and Kodi library refresh, new post-rename hooks (Telegram, ntfy, Gotify, local scripts), and support for SABnzbd, NZBGet, Deluge, and rTorrent.
+- Added secret-free JSON settings export/import and an optional AI template assistant (local Ollama or OpenAI-compatible HTTPS endpoints).
+
 ## CineRename v0.5.22
 
 Released on 2026-12-29.

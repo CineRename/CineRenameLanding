@@ -8,6 +8,18 @@ Esta página enumera las versiones de CineRename de la más reciente a la más a
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.23
+
+Publicado el 2026-12-31.
+
+### Cambios destacados
+
+- Se añadió la selección de orden de episodios (emisión, DVD, absoluto, alternativo), plantillas de carpetas, perfiles Emby e Infuse y detección MediaInfo integrada.
+- Se añadieron edición en línea y herramientas por lotes en Studio, clonado reflink, metadatos xattr, limpieza automática de residuos y carpetas vacías y envío de duplicados a la papelera.
+- Se mejoró la Auditoría (episodios faltantes en línea y limpieza rápida) y Subtítulos (conversión de FPS, pistas integradas, descarga por lotes, Podnapisi y SubDL).
+- Se añadieron editor NFO avanzado, arte de Fanart.tv, actualización de Emby y Kodi, nuevos hooks (Telegram, ntfy, Gotify y scripts locales) y soporte para SABnzbd, NZBGet, Deluge y rTorrent.
+- Se añadió exportación e importación JSON de ajustes sin secretos y un asistente de IA opcional para plantillas (Ollama local o endpoints HTTPS compatibles con OpenAI).
+
 ## CineRename v0.5.22
 
 Publicado el 2026-12-29.

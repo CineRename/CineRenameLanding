@@ -8,6 +8,17 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.24
+
+Released on 2027-01-01.
+
+### Highlights
+
+- Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, Settings, and License).
+- Improved readability and accessibility with stronger contrast (including custom accent colors), clearer text sizing, and complete keyboard focus support.
+- Unified layouts, icons, tables, and dialogs across the app with cleaner, simpler labels.
+- Improved typography and punctuation rendering for Chinese localization.
+
 ## CineRename v0.5.23
 
 Released on 2026-12-31.

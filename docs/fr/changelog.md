@@ -8,6 +8,17 @@ Cette page liste les versions de CineRename de la plus récente à la plus ancie
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.24
+
+Publié le 2027-01-01.
+
+### Points importants
+
+- Refonte visuelle de l'interface avec des palettes sombre et claire plus sobres, des contours affinés et des alignements harmonisés sur tous les écrans (Studio, Historique, Sous-titres, Doublons, Audit, Paramètres et Licence).
+- Amélioration de la lisibilité et de l'accessibilité : contrastes renforcés (y compris avec les couleurs d'accent personnalisées), tailles de texte harmonisées et navigation clavier complétée.
+- Interface plus cohérente dans les listes, les tableaux, les fenêtres de dialogue et les icônes, avec des libellés simplifiés.
+- Meilleur rendu typographique pour l'interface en chinois.
+
 ## CineRename v0.5.23
 
 Publié le 2026-12-31.

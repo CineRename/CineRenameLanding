@@ -128,8 +128,7 @@
       "publishedAt": "2027-01-01T15:31:34.164Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
       "items": [
-        "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
-        "Improved responsive layout on the License screen for smaller windows.",
+        "Improved responsive layout on smaller windows.",
         "General stability and reliability improvements."
       ]
     },
@@ -141,7 +140,7 @@
       "publishedAt": "2027-01-01T13:31:12.234Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
       "items": [
-        "Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, Settings, and License).",
+        "Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, and Settings).",
         "Improved readability and accessibility with stronger contrast (including custom accent colors), clearer text sizing, and complete keyboard focus support.",
         "Unified layouts, icons, tables, and dialogs across the app with cleaner, simpler labels.",
         "Improved typography and punctuation rendering for Chinese localization."
@@ -194,7 +193,7 @@
       "publishedAt": "2026-12-27T18:56:50.250Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
       "items": [
-        "Improved plan presentation and pricing details in the app.",
+        "Improved interface clarity and layout across the application.",
         "Improved rename error handling on macOS."
       ]
     },
@@ -219,10 +218,9 @@
       "publishedAt": "2026-12-18T23:39:01.477Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
       "items": [
-        "Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).",
-        "Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).",
-        "Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.",
-        "Fixed Settings toggle alignment and delete button contrast in template presets."
+        "Fixed automatic metadata matching on fresh imports when no default source is set on the active preset.",
+        "Improved movie year detection and title search reliability for titles containing years or apostrophes.",
+        "Improved poster loading stability on large batches and polished Settings interface alignment."
       ]
     },
     {
@@ -233,7 +231,7 @@
       "publishedAt": "2026-12-08T13:03:45.092Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
       "items": [
-        "Updated features for the Free plan."
+        "General improvements and refinements across the application."
       ]
     },
     {
@@ -561,8 +559,7 @@
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
         "items": [
-          "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
-          "Improved responsive layout on the License screen for smaller windows.",
+          "Improved responsive layout on smaller windows.",
           "General stability and reliability improvements."
         ]
       },
@@ -574,7 +571,7 @@
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
         "items": [
-          "Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, Settings, and License).",
+          "Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, and Settings).",
           "Improved readability and accessibility with stronger contrast (including custom accent colors), clearer text sizing, and complete keyboard focus support.",
           "Unified layouts, icons, tables, and dialogs across the app with cleaner, simpler labels.",
           "Improved typography and punctuation rendering for Chinese localization."
@@ -627,7 +624,7 @@
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
         "items": [
-          "Improved plan presentation and pricing details in the app.",
+          "Improved interface clarity and layout across the application.",
           "Improved rename error handling on macOS."
         ]
       },
@@ -652,10 +649,9 @@
         "publishedAt": "2026-12-18T23:39:01.477Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
         "items": [
-          "Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).",
-          "Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).",
-          "Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.",
-          "Fixed Settings toggle alignment and delete button contrast in template presets."
+          "Fixed automatic metadata matching on fresh imports when no default source is set on the active preset.",
+          "Improved movie year detection and title search reliability for titles containing years or apostrophes.",
+          "Improved poster loading stability on large batches and polished Settings interface alignment."
         ]
       },
       {
@@ -666,7 +662,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "Updated features for the Free plan."
+          "General improvements and refinements across the application."
         ]
       },
       {
@@ -939,8 +935,7 @@
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
         "items": [
-          "Passage à CineRename Pro plus rapide directement depuis la fenêtre de mise à niveau.",
-          "Mise en page améliorée de l'écran Licence sur les fenêtres plus étroites.",
+          "Amélioration de la mise en page sur les fenêtres plus étroites.",
           "Améliorations générales de stabilité et de fiabilité."
         ]
       },
@@ -952,7 +947,7 @@
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
         "items": [
-          "Refonte visuelle de l'interface avec des palettes sombre et claire plus sobres, des contours affinés et des alignements harmonisés sur tous les écrans (Studio, Historique, Sous-titres, Doublons, Audit, Paramètres et Licence).",
+          "Refonte visuelle de l'interface avec des palettes sombre et claire plus sobres, des contours affinés et des alignements harmonisés sur tous les écrans (Studio, Historique, Sous-titres, Doublons, Audit et Paramètres).",
           "Amélioration de la lisibilité et de l'accessibilité : contrastes renforcés (y compris avec les couleurs d'accent personnalisées), tailles de texte harmonisées et navigation clavier complétée.",
           "Interface plus cohérente dans les listes, les tableaux, les fenêtres de dialogue et les icônes, avec des libellés simplifiés.",
           "Meilleur rendu typographique pour l'interface en chinois."
@@ -1005,7 +1000,7 @@
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
         "items": [
-          "Amélioration de la présentation des offres et des informations tarifaires dans l'application.",
+          "Amélioration de la clarté et de la mise en page de l'interface.",
           "Amélioration de la gestion des erreurs de renommage sur macOS."
         ]
       },
@@ -1030,10 +1025,9 @@
         "publishedAt": "2026-12-18T23:39:01.477Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
         "items": [
-          "Correction de la correspondance automatique des métadonnées à l'import lorsqu'aucun fournisseur n'est défini dans le preset actif ni dans les paramètres globaux (repli automatique vers une source compatible configurée comme TheTVDB ou TVmaze, tout en respectant les choix explicites).",
-          "Amélioration de l'analyse des années pour les titres contenant une année (ex. `Blade Runner 2049`, `1917`, `2001`), gestion des apostrophes dans la recherche TheTVDB et correction des années dans l'index intégré (`The Dark Knight`, `The Dark Knight Rises`).",
-          "Sérialisation de l'hydratation des affiches en arrière-plan avec des files d'attente asynchrones bornées pour éviter les échecs sur les gros lots.",
-          "Correction de l'alignement des interrupteurs dans les paramètres et du contraste du bouton Supprimer dans les presets."
+          "Correction de la reconnaissance automatique des métadonnées à l'import lorsqu'aucune source par défaut n'est définie sur le préréglage actif.",
+          "Amélioration de la détection des années et de la recherche pour les titres contenant une année ou une apostrophe.",
+          "Chargement plus fiable des affiches sur les gros lots et finitions visuelles dans les Paramètres."
         ]
       },
       {
@@ -1044,7 +1038,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "Changement des fonctionnalités pour le plan gratuit."
+          "Améliorations générales et ajustements dans l'application."
         ]
       },
       {
@@ -1317,8 +1311,7 @@
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
         "items": [
-          "Actualización más rápida a CineRename Pro directamente desde el aviso de mejora.",
-          "Diseño adaptable mejorado en la pantalla de Licencia para ventanas más estrechas.",
+          "Diseño adaptable mejorado para ventanas más estrechas.",
           "Mejoras generales de estabilidad y fiabilidad."
         ]
       },
@@ -1330,7 +1323,7 @@
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
         "items": [
-          "Renovación visual de la interfaz con paletas oscuras y claras más sobrias, bordes refinados y alineación uniforme en todas las pantallas (Studio, Historial, Subtítulos, Duplicados, Auditoría, Ajustes y Licencia).",
+          "Renovación visual de la interfaz con paletas oscuras y claras más sobrias, bordes refinados y alineación uniforme en todas las pantallas (Studio, Historial, Subtítulos, Duplicados, Auditoría y Ajustes).",
           "Mayor legibilidad y accesibilidad: contrastes mejorados (incluidos los colores de acento personalizados), tamaños de texto más claros y navegación completa por teclado.",
           "Presentación más coherente en listas, tablas, cuadros de diálogo e iconos, con etiquetas simplificadas.",
           "Mejor tipografía y puntuación para la interfaz en chino."
@@ -1383,7 +1376,7 @@
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
         "items": [
-          "Mejora en la presentación de los planes y precios dentro de la aplicación.",
+          "Mejora en la claridad y el diseño de la interfaz.",
           "Mejora en la gestión de errores de renombrado en macOS."
         ]
       },
@@ -1408,10 +1401,9 @@
         "publishedAt": "2026-12-18T23:39:01.477Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
         "items": [
-          "Se corrigió la búsqueda automática de metadatos al importar archivos cuando ni el preset activo ni los ajustes globales especifican un proveedor (usa automáticamente una fuente compatible configurada como TheTVDB o TVmaze respetando las elecciones explícitas).",
-          "Se mejoró el análisis de años en títulos de películas que contienen un año (por ejemplo `Blade Runner 2049`, `1917`, `2001`), el manejo de apóstrofos en TheTVDB y se corrigieron años en el índice integrado (`The Dark Knight`, `The Dark Knight Rises`).",
-          "Se serializó la carga de pósteres en segundo plano con colas asíncronas acotadas para evitar errores en lotes grandes.",
-          "Se corrigió la alineación de los interruptores en Ajustes y el contraste del botón Eliminar en los presets."
+          "Se corrigió la búsqueda automática de metadatos al importar cuando no hay una fuente predeterminada en el ajuste activo.",
+          "Mejora en la detección de años y la búsqueda de títulos con números o apóstrofos.",
+          "Carga más fiable de pósteres en lotes grandes y mejoras visuales en los Ajustes."
         ]
       },
       {
@@ -1422,7 +1414,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "Cambios en las funciones del plan gratuito."
+          "Mejoras generales y ajustes en la aplicación."
         ]
       },
       {
@@ -1695,8 +1687,7 @@
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
         "items": [
-          "支持从升级提示窗口更快捷地升级至 CineRename Pro。",
-          "优化了许可证页面在较窄窗口下的自适应布局。",
+          "优化了较窄窗口下的自适应布局。",
           "常规稳定性与可靠性改进。"
         ]
       },
@@ -1708,7 +1699,7 @@
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
         "items": [
-          "全面焕新界面视觉：提供更沉稳的深色与浅色配色、更精致的边框，并统一所有页面（工作区、历史记录、字幕、重复项、审计、设置与许可证）的间距与对齐。",
+          "全面焕新界面视觉：提供更沉稳的深色与浅色配色、更精致的边框，并统一所有页面（工作区、历史记录、字幕、重复项、审计与设置）的间距与对齐。",
           "提升可读性与无障碍体验：增强文字与控件对比度（含自定义强调色），优化字号层级，并补全键盘焦点导航。",
           "统一应用内的列表、表格、对话框与图标样式，并简化界面文案。",
           "优化中文界面的排版字体与标点显示效果。"
@@ -1761,7 +1752,7 @@
         "publishedAt": "2026-12-27T18:56:50.250Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.20",
         "items": [
-          "优化了应用内的方案与价格展示。",
+          "优化了应用界面的清晰度与布局。",
           "改进了 macOS 上的重命名错误处理。"
         ]
       },
@@ -1786,10 +1777,9 @@
         "publishedAt": "2026-12-18T23:39:01.477Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.18",
         "items": [
-          "修复了在当前预设与全局设置均未指定元数据提供商时，新导入文件无法自动匹配元数据的问题（自动回退到已配置的兼容源，如 TheTVDB 或 TVmaze，同时保留用户显式设置）。",
-          "改进了包含年份的电影标题解析（例如 `Blade Runner 2049`、`1917`、`2001`），修复了 TheTVDB 搜索中的撇号处理，并修正了内置索引中的年份（`The Dark Knight`、`The Dark Knight Rises`）。",
-          "串行化后台海报加载并使用有界异步命令队列，避免大批量导入时出现失败。",
-          "修复了设置页开关对齐问题以及模板预设中删除按钮的对比度。"
+          "修复了当前预设未指定默认数据源时新导入文件无法自动匹配元数据的问题。",
+          "改进了包含年份或撇号的电影与剧集标题的年份识别和搜索准确度。",
+          "提升大批量导入时海报加载的稳定性，并优化设置页面界面细节。"
         ]
       },
       {
@@ -1800,7 +1790,7 @@
         "publishedAt": "2026-12-08T13:03:45.092Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.17",
         "items": [
-          "免费版功能调整。"
+          "应用整体改进与细节优化。"
         ]
       },
       {

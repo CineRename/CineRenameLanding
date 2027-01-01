@@ -24,8 +24,7 @@ Publicado el 2027-01-01.
 
 ### Cambios destacados
 
-- Actualización más rápida a CineRename Pro directamente desde el aviso de mejora.
-- Diseño adaptable mejorado en la pantalla de Licencia para ventanas más estrechas.
+- Diseño adaptable mejorado para ventanas más estrechas.
 - Mejoras generales de estabilidad y fiabilidad.
 
 ## CineRename v0.5.24
@@ -34,7 +33,7 @@ Publicado el 2027-01-01.
 
 ### Cambios destacados
 
-- Renovación visual de la interfaz con paletas oscuras y claras más sobrias, bordes refinados y alineación uniforme en todas las pantallas (Studio, Historial, Subtítulos, Duplicados, Auditoría, Ajustes y Licencia).
+- Renovación visual de la interfaz con paletas oscuras y claras más sobrias, bordes refinados y alineación uniforme en todas las pantallas (Studio, Historial, Subtítulos, Duplicados, Auditoría y Ajustes).
 - Mayor legibilidad y accesibilidad: contrastes mejorados (incluidos los colores de acento personalizados), tamaños de texto más claros y navegación completa por teclado.
 - Presentación más coherente en listas, tablas, cuadros de diálogo e iconos, con etiquetas simplificadas.
 - Mejor tipografía y puntuación para la interfaz en chino.
@@ -75,7 +74,7 @@ Publicado el 2026-12-27.
 
 ### Cambios destacados
 
-- Mejora en la presentación de los planes y precios dentro de la aplicación.
+- Mejora en la claridad y el diseño de la interfaz.
 - Mejora en la gestión de errores de renombrado en macOS.
 
 ## CineRename v0.5.19
@@ -94,10 +93,9 @@ Publicado el 2026-12-18.
 
 ### Cambios destacados
 
-- Se corrigió la búsqueda automática de metadatos al importar archivos cuando ni el preset activo ni los ajustes globales especifican un proveedor (usa automáticamente una fuente compatible configurada como TheTVDB o TVmaze respetando las elecciones explícitas).
-- Se mejoró el análisis de años en títulos de películas que contienen un año (por ejemplo `Blade Runner 2049`, `1917`, `2001`), el manejo de apóstrofos en TheTVDB y se corrigieron años en el índice integrado (`The Dark Knight`, `The Dark Knight Rises`).
-- Se serializó la carga de pósteres en segundo plano con colas asíncronas acotadas para evitar errores en lotes grandes.
-- Se corrigió la alineación de los interruptores en Ajustes y el contraste del botón Eliminar en los presets.
+- Se corrigió la búsqueda automática de metadatos al importar cuando no hay una fuente predeterminada en el ajuste activo.
+- Mejora en la detección de años y la búsqueda de títulos con números o apóstrofos.
+- Carga más fiable de pósteres en lotes grandes y mejoras visuales en los Ajustes.
 
 ## CineRename v0.5.17
 
@@ -105,7 +103,7 @@ Publicado el 2026-12-08.
 
 ### Cambios destacados
 
-- Cambios en las funciones del plan gratuito.
+- Mejoras generales y ajustes en la aplicación.
 
 ## CineRename v0.5.16
 

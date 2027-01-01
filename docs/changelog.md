@@ -24,8 +24,7 @@ Released on 2027-01-01.
 
 ### Highlights
 
-- Faster upgrade to CineRename Pro directly from the upgrade prompt.
-- Improved responsive layout on the License screen for smaller windows.
+- Improved responsive layout on smaller windows.
 - General stability and reliability improvements.
 
 ## CineRename v0.5.24
@@ -34,7 +33,7 @@ Released on 2027-01-01.
 
 ### Highlights
 
-- Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, Settings, and License).
+- Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, and Settings).
 - Improved readability and accessibility with stronger contrast (including custom accent colors), clearer text sizing, and complete keyboard focus support.
 - Unified layouts, icons, tables, and dialogs across the app with cleaner, simpler labels.
 - Improved typography and punctuation rendering for Chinese localization.
@@ -75,7 +74,7 @@ Released on 2026-12-27.
 
 ### Highlights
 
-- Improved plan presentation and pricing details in the app.
+- Improved interface clarity and layout across the application.
 - Improved rename error handling on macOS.
 
 ## CineRename v0.5.19
@@ -94,10 +93,9 @@ Released on 2026-12-18.
 
 ### Highlights
 
-- Fixed automatic metadata matching on fresh imports when neither the active preset nor global settings specify a metadata provider (automatically falls back to a compatible configured source such as TheTVDB or TVmaze while respecting explicit choices).
-- Improved movie year parsing for titles containing years (e.g. `Blade Runner 2049`, `1917`, `2001`), apostrophe handling in TheTVDB searches, and corrected embedded seed release years (`The Dark Knight`, `The Dark Knight Rises`).
-- Serialized background poster hydration with bounded async command queues to prevent transient failures on large batches.
-- Fixed Settings toggle alignment and delete button contrast in template presets.
+- Fixed automatic metadata matching on fresh imports when no default source is set on the active preset.
+- Improved movie year detection and title search reliability for titles containing years or apostrophes.
+- Improved poster loading stability on large batches and polished Settings interface alignment.
 
 ## CineRename v0.5.17
 
@@ -105,7 +103,7 @@ Released on 2026-12-08.
 
 ### Highlights
 
-- Updated features for the Free plan.
+- General improvements and refinements across the application.
 
 ## CineRename v0.5.16
 

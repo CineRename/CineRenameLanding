@@ -84,7 +84,7 @@ The site is available in 8 languages: English (default), French (/fr), Spanish (
 - Platforms: Windows 10/11, macOS, Linux, NAS/Docker (headless CLI, WebUI/TUI)
 - Built with Rust and Tauri (desktop), Svelte 5 (interface)
 - Features: drag and drop (files, folders, ZIP/RAR/7z), Studio inline editing & batch tools, before/after preview, Plex/Jellyfin/Emby/Kodi/Infuse presets, folder templates, built-in MP4/MKV/WebM MediaInfo probe, episode orders (Aired/DVD/Absolute/Alternate), rich NFO editor, Fanart.tv extended artwork (BYOK), subtitles (OpenSubtitles, Podnapisi, SubDL, FPS conversion, embedded track detection, batch download), Library Audit (online missing episodes & 1-click cleanup), exact SHA-256 + multi-quality duplicate detection with OS Trash, Reflink CoW cloning, xattr/NTFS ADS metadata, junk & empty-folder cleanup, download clients (qBittorrent, SABnzbd, NZBGet, Deluge, rTorrent), post-rename hooks (Plex, Jellyfin, Emby, Kodi, Telegram, ntfy, Gotify, local scripts), watch folders, CLI and scheduler, secret-free JSON settings export/import, optional AI template assistant (local Ollama or OpenAI-compatible HTTPS), history with one-click undo
-- Pricing: free tier (20 renames on day 1, then 2/day, plus 2 subtitle searches/day); Pro €2/month, €5/year or €40 lifetime (taxes included); Pro license covers up to 20 concurrent devices
+- Pricing: free tier (10 renames on day 1, then 2/day, plus 2 subtitle searches/day); Pro €2/month, €5/year or €40 lifetime (taxes included); Pro license covers up to 20 concurrent devices
 - Contact: cinerename@gmail.com · X: https://x.com/CineRename · GitHub: https://github.com/CineRename · Product Hunt: https://www.producthunt.com/products/cinerename
 
 ## Optional

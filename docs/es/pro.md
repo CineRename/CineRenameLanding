@@ -4,7 +4,7 @@ description: "Licencia CineRename Pro: renombramientos y subtítulos ilimitados,
 
 # Licencia Pro y Premium
 
-CineRename se puede descargar de forma gratuita y usar **indefinidamente sin pagar**, con **20 renombrados gratis el 1.er día y luego 2/día** en Studio.
+CineRename se puede descargar de forma gratuita y usar **indefinidamente sin pagar**, con **10 renombrados gratis el 1.er día y luego 2/día** en Studio.
 
 Sin embargo, para los usuarios avanzados, los administradores de servidores NAS y aquellos que deseen automatizar todo su flujo de trabajo, ofrecemos una **Licencia Pro**.
 
@@ -12,7 +12,7 @@ Sin embargo, para los usuarios avanzados, los administradores de servidores NAS 
 
 | Funcionalidad | Versión Gratuita | Versión Pro |
 | --- | :---: | :---: |
-| Studio (renombrado manual) | ✅ 20 el 1.er día, luego 2 / día | ✅ Ilimitado |
+| Studio (renombrado manual) | ✅ 10 el 1.er día, luego 2 / día | ✅ Ilimitado |
 | Vista previa Antes / Después | ✅ | ✅ |
 | Metadatos TheTVDB / TVmaze | ✅ | ✅ |
 | Emparejamiento lineal (VOB/BDMV) | ✅ | ✅ |

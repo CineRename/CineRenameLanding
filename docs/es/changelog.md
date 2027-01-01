@@ -8,6 +8,16 @@ Esta página enumera las versiones de CineRename de la más reciente a la más a
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.26
+
+Publicado el 2027-01-01.
+
+### Cambios destacados
+
+- Se añade un catálogo local persistente con escaneo incremental para procesar solo los archivos nuevos o modificados.
+- Reutilización de identificaciones validadas y mayor velocidad en Studio y Auditoría para bibliotecas grandes y NAS.
+- Nuevos ajustes y estadísticas del catálogo local en Ajustes → Avanzado.
+
 ## CineRename v0.5.25
 
 Publicado el 2027-01-01.

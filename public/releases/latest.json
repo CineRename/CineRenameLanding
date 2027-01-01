@@ -1,116 +1,129 @@
 {
   "schemaVersion": 1,
   "productName": "CineRename",
-  "version": "0.5.25",
-  "tag": "v0.5.25",
-  "generatedAt": "2027-01-01T15:31:34.170Z",
-  "publishedAt": "2027-01-01T15:31:34.164Z",
-  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+  "version": "0.5.26",
+  "tag": "v0.5.26",
+  "generatedAt": "2027-01-01T23:26:48.617Z",
+  "publishedAt": "2027-01-01T23:26:48.613Z",
+  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
   "downloads": {
     "windowsExe": {
-      "file": "CineRename_0.5.25_x64-setup.exe",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_x64-setup.exe",
-      "size": 9986175
+      "file": "CineRename_0.5.26_x64-setup.exe",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_x64-setup.exe",
+      "size": 10066359
     },
     "windowsMsi": {
-      "file": "CineRename_0.5.25_x64_en-US.msi",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_x64_en-US.msi",
-      "size": 13697024
+      "file": "CineRename_0.5.26_x64_en-US.msi",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_x64_en-US.msi",
+      "size": 13803520
     },
     "windowsPortable": {
-      "file": "CineRename_0.5.25_portable_windows_x64.zip",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_portable_windows_x64.zip",
-      "size": 13354980
+      "file": "CineRename_0.5.26_portable_windows_x64.zip",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_portable_windows_x64.zip",
+      "size": 13457437
     },
     "macArmDmg": {
-      "file": "CineRename_0.5.25_aarch64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_aarch64.dmg",
-      "size": 14899579
+      "file": "CineRename_0.5.26_aarch64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_aarch64.dmg",
+      "size": 15018753
     },
     "macX64Dmg": {
-      "file": "CineRename_0.5.25_x64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_x64.dmg",
-      "size": 16335015
+      "file": "CineRename_0.5.26_x64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_x64.dmg",
+      "size": 16459557
     },
     "macArmPkg": {
-      "file": "CineRename_0.5.25_macos_arm64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_arm64.pkg",
-      "size": 12969382
+      "file": "CineRename_0.5.26_macos_arm64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_macos_arm64.pkg",
+      "size": 13081637
     },
     "macX64Pkg": {
-      "file": "CineRename_0.5.25_macos_x64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_x64.pkg",
-      "size": 14143890
+      "file": "CineRename_0.5.26_macos_x64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_macos_x64.pkg",
+      "size": 14268176
     },
     "macArmAppArchive": {
-      "file": "CineRename_0.5.25_macos_arm64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_arm64.app.tar.gz",
-      "size": 13295978
+      "file": "CineRename_0.5.26_macos_arm64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_macos_arm64.app.tar.gz",
+      "size": 13410650
     },
     "macX64AppArchive": {
-      "file": "CineRename_0.5.25_macos_x64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_x64.app.tar.gz",
-      "size": 14361444
+      "file": "CineRename_0.5.26_macos_x64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_macos_x64.app.tar.gz",
+      "size": 14485424
     },
     "linuxAppImage": {
-      "file": "CineRename_0.5.25_amd64.AppImage",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_amd64.AppImage",
-      "size": 89172472
+      "file": "CineRename_0.5.26_amd64.AppImage",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_amd64.AppImage",
+      "size": 89311736
     },
     "linuxDeb": {
-      "file": "CineRename_0.5.25_amd64.deb",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_amd64.deb",
-      "size": 14406294
+      "file": "CineRename_0.5.26_amd64.deb",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_amd64.deb",
+      "size": 14528814
     },
     "linuxRpm": {
-      "file": "CineRename-0.5.25-1.x86_64.rpm",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename-0.5.25-1.x86_64.rpm",
-      "size": 14406419
+      "file": "CineRename-0.5.26-1.x86_64.rpm",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename-0.5.26-1.x86_64.rpm",
+      "size": 14527072
     },
     "posixPortable": {
-      "file": "CineRename_0.5.25_portable_posix_x64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_portable_posix_x64.tar.xz",
-      "size": 10347492
+      "file": "CineRename_0.5.26_portable_posix_x64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_portable_posix_x64.tar.xz",
+      "size": 10436988
     },
     "nasX64": {
-      "file": "CineRename_0.5.25_nas_linux_x86_64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_nas_linux_x86_64.tar.xz",
-      "size": 7584672
+      "file": "CineRename_0.5.26_nas_linux_x86_64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_nas_linux_x86_64.tar.xz",
+      "size": 7640568
     },
     "nasArm64": {
-      "file": "CineRename_0.5.25_nas_linux_aarch64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_nas_linux_aarch64.tar.xz",
-      "size": 6871656
+      "file": "CineRename_0.5.26_nas_linux_aarch64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_nas_linux_aarch64.tar.xz",
+      "size": 6924612
     },
     "dockerX64": {
-      "file": "CineRename_0.5.25_docker_linux_amd64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_docker_linux_amd64.tar.gz",
-      "size": 72869050
+      "file": "CineRename_0.5.26_docker_linux_amd64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_docker_linux_amd64.tar.gz",
+      "size": 73019893
     },
     "dockerArm64": {
-      "file": "CineRename_0.5.25_docker_linux_arm64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_docker_linux_arm64.tar.gz",
-      "size": 70137409
+      "file": "CineRename_0.5.26_docker_linux_arm64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.26/CineRename_0.5.26_docker_linux_arm64.tar.gz",
+      "size": 70297281
     }
   },
   "changelog": {
-    "version": "v0.5.25",
-    "tag": "v0.5.25",
+    "version": "v0.5.26",
+    "tag": "v0.5.26",
     "badge": "Latest release",
-    "title": "CineRename 0.5.25",
-    "publishedAt": "2027-01-01T15:31:34.164Z",
-    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+    "title": "CineRename 0.5.26",
+    "publishedAt": "2027-01-01T23:26:48.613Z",
+    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
     "items": [
-      "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
-      "Improved responsive layout on the License screen for smaller windows.",
-      "General stability and reliability improvements."
+      "Added a local library catalog with incremental scanning so large libraries only process new or modified files.",
+      "Reuses validated identifications and speeds up Studio matching and Library Audit on large folders and NAS shares.",
+      "Added local catalog controls and statistics in Settings → Advanced."
     ]
   },
   "history": [
     {
+      "version": "v0.5.26",
+      "tag": "v0.5.26",
+      "badge": "Latest release",
+      "title": "CineRename 0.5.26",
+      "publishedAt": "2027-01-01T23:26:48.613Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
+      "items": [
+        "Added a local library catalog with incremental scanning so large libraries only process new or modified files.",
+        "Reuses validated identifications and speeds up Studio matching and Library Audit on large folders and NAS shares.",
+        "Added local catalog controls and statistics in Settings → Advanced."
+      ]
+    },
+    {
       "version": "v0.5.25",
       "tag": "v0.5.25",
-      "badge": "Latest release",
+      "badge": "Release",
       "title": "CineRename 0.5.25",
       "publishedAt": "2027-01-01T15:31:34.164Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
@@ -473,64 +486,77 @@
   ],
   "localizedChangelog": {
     "en": {
-      "version": "v0.5.25",
-      "tag": "v0.5.25",
+      "version": "v0.5.26",
+      "tag": "v0.5.26",
       "badge": "Latest release",
-      "title": "CineRename 0.5.25",
-      "publishedAt": "2027-01-01T15:31:34.164Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+      "title": "CineRename 0.5.26",
+      "publishedAt": "2027-01-01T23:26:48.613Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
       "items": [
-        "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
-        "Improved responsive layout on the License screen for smaller windows.",
-        "General stability and reliability improvements."
+        "Added a local library catalog with incremental scanning so large libraries only process new or modified files.",
+        "Reuses validated identifications and speeds up Studio matching and Library Audit on large folders and NAS shares.",
+        "Added local catalog controls and statistics in Settings → Advanced."
       ]
     },
     "fr": {
-      "version": "v0.5.25",
-      "tag": "v0.5.25",
+      "version": "v0.5.26",
+      "tag": "v0.5.26",
       "badge": "Derniere version",
-      "title": "CineRename 0.5.25",
-      "publishedAt": "2027-01-01T15:31:34.164Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+      "title": "CineRename 0.5.26",
+      "publishedAt": "2027-01-01T23:26:48.613Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
       "items": [
-        "Passage à CineRename Pro plus rapide directement depuis la fenêtre de mise à niveau.",
-        "Mise en page améliorée de l'écran Licence sur les fenêtres plus étroites.",
-        "Améliorations générales de stabilité et de fiabilité."
+        "Ajout d'un catalogue local persistant avec scan incrémental pour ne traiter que les fichiers nouveaux ou modifiés.",
+        "Réutilisation des identifications validées et accélération du Studio et de l'Audit sur les grandes bibliothèques et NAS.",
+        "Ajout des réglages et statistiques du catalogue local dans Paramètres → Avancé."
       ]
     },
     "es": {
-      "version": "v0.5.25",
-      "tag": "v0.5.25",
+      "version": "v0.5.26",
+      "tag": "v0.5.26",
       "badge": "Ultima version",
-      "title": "CineRename 0.5.25",
-      "publishedAt": "2027-01-01T15:31:34.164Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+      "title": "CineRename 0.5.26",
+      "publishedAt": "2027-01-01T23:26:48.613Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
       "items": [
-        "Actualización más rápida a CineRename Pro directamente desde el aviso de mejora.",
-        "Diseño adaptable mejorado en la pantalla de Licencia para ventanas más estrechas.",
-        "Mejoras generales de estabilidad y fiabilidad."
+        "Se añade un catálogo local persistente con escaneo incremental para procesar solo los archivos nuevos o modificados.",
+        "Reutilización de identificaciones validadas y mayor velocidad en Studio y Auditoría para bibliotecas grandes y NAS.",
+        "Nuevos ajustes y estadísticas del catálogo local en Ajustes → Avanzado."
       ]
     },
     "zh": {
-      "version": "v0.5.25",
-      "tag": "v0.5.25",
+      "version": "v0.5.26",
+      "tag": "v0.5.26",
       "badge": "最新版本",
-      "title": "CineRename 0.5.25",
-      "publishedAt": "2027-01-01T15:31:34.164Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+      "title": "CineRename 0.5.26",
+      "publishedAt": "2027-01-01T23:26:48.613Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
       "items": [
-        "支持从升级提示窗口更快捷地升级至 CineRename Pro。",
-        "优化了许可证页面在较窄窗口下的自适应布局。",
-        "常规稳定性与可靠性改进。"
+        "新增本地持久化媒体库目录与增量扫描，大型媒体库仅处理新增或修改的文件。",
+        "自动复用已验证的识别结果，显著提升大型文件夹与 NAS 在 Studio 和媒体库审计中的处理速度。",
+        "在设置 → 高级中新增本地目录管理选项与统计信息。"
       ]
     }
   },
   "localizedHistory": {
     "en": [
       {
+        "version": "v0.5.26",
+        "tag": "v0.5.26",
+        "badge": "Latest release",
+        "title": "CineRename 0.5.26",
+        "publishedAt": "2027-01-01T23:26:48.613Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
+        "items": [
+          "Added a local library catalog with incremental scanning so large libraries only process new or modified files.",
+          "Reuses validated identifications and speeds up Studio matching and Library Audit on large folders and NAS shares.",
+          "Added local catalog controls and statistics in Settings → Advanced."
+        ]
+      },
+      {
         "version": "v0.5.25",
         "tag": "v0.5.25",
-        "badge": "Latest release",
+        "badge": "Release",
         "title": "CineRename 0.5.25",
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
@@ -893,9 +919,22 @@
     ],
     "fr": [
       {
+        "version": "v0.5.26",
+        "tag": "v0.5.26",
+        "badge": "Derniere version",
+        "title": "CineRename 0.5.26",
+        "publishedAt": "2027-01-01T23:26:48.613Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
+        "items": [
+          "Ajout d'un catalogue local persistant avec scan incrémental pour ne traiter que les fichiers nouveaux ou modifiés.",
+          "Réutilisation des identifications validées et accélération du Studio et de l'Audit sur les grandes bibliothèques et NAS.",
+          "Ajout des réglages et statistiques du catalogue local dans Paramètres → Avancé."
+        ]
+      },
+      {
         "version": "v0.5.25",
         "tag": "v0.5.25",
-        "badge": "Derniere version",
+        "badge": "Version",
         "title": "CineRename 0.5.25",
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
@@ -1258,9 +1297,22 @@
     ],
     "es": [
       {
+        "version": "v0.5.26",
+        "tag": "v0.5.26",
+        "badge": "Ultima version",
+        "title": "CineRename 0.5.26",
+        "publishedAt": "2027-01-01T23:26:48.613Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
+        "items": [
+          "Se añade un catálogo local persistente con escaneo incremental para procesar solo los archivos nuevos o modificados.",
+          "Reutilización de identificaciones validadas y mayor velocidad en Studio y Auditoría para bibliotecas grandes y NAS.",
+          "Nuevos ajustes y estadísticas del catálogo local en Ajustes → Avanzado."
+        ]
+      },
+      {
         "version": "v0.5.25",
         "tag": "v0.5.25",
-        "badge": "Ultima version",
+        "badge": "Version",
         "title": "CineRename 0.5.25",
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
@@ -1623,9 +1675,22 @@
     ],
     "zh": [
       {
+        "version": "v0.5.26",
+        "tag": "v0.5.26",
+        "badge": "最新版本",
+        "title": "CineRename 0.5.26",
+        "publishedAt": "2027-01-01T23:26:48.613Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.26",
+        "items": [
+          "新增本地持久化媒体库目录与增量扫描，大型媒体库仅处理新增或修改的文件。",
+          "自动复用已验证的识别结果，显著提升大型文件夹与 NAS 在 Studio 和媒体库审计中的处理速度。",
+          "在设置 → 高级中新增本地目录管理选项与统计信息。"
+        ]
+      },
+      {
         "version": "v0.5.25",
         "tag": "v0.5.25",
-        "badge": "最新版本",
+        "badge": "版本",
         "title": "CineRename 0.5.25",
         "publishedAt": "2027-01-01T15:31:34.164Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",

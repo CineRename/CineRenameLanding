@@ -8,6 +8,16 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.26
+
+Released on 2027-01-01.
+
+### Highlights
+
+- Added a local library catalog with incremental scanning so large libraries only process new or modified files.
+- Reuses validated identifications and speeds up Studio matching and Library Audit on large folders and NAS shares.
+- Added local catalog controls and statistics in Settings → Advanced.
+
 ## CineRename v0.5.25
 
 Released on 2027-01-01.

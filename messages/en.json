@@ -65,7 +65,7 @@
     "macDetected": "Detected for your Mac",
     "macFirstLaunchTip": "First time on Mac? View permission guide",
     "recommendedBadge": "Recommended",
-    "linuxQuickTip": "AppImage runs on any distro (chmod +x) — or install via Snap below. Includes 20 free renames on day 1, then 2/day.",
+    "linuxQuickTip": "AppImage runs on any distro (chmod +x) — or install via Snap below. Includes 10 free renames on day 1, then 2/day.",
     "macModal": {
       "title": "First launch on macOS",
       "badge": "macOS Setup Guide",
@@ -443,7 +443,7 @@
   },
   "pricing": {
     "title": "Try free, go Pro when you're ready",
-    "subtitle": "CineRename offers a free tier with 20 free renames on day 1, then 2 renames and 2 subtitle searches per day, plus unlimited preview. Full and unlimited features are included in the Pro license.",
+    "subtitle": "CineRename offers a free tier with 10 free renames on day 1, then 2 renames and 2 subtitle searches per day, plus unlimited preview. Full and unlimited features are included in the Pro license.",
     "plans": {
       "free": {
         "title": "Free",
@@ -451,7 +451,7 @@
         "period": "forever",
         "billing": "No payment required",
         "features": [
-          "Rename (20 on day 1, then 2/day)",
+          "Rename (10 on day 1, then 2/day)",
           "Subtitle searches (2/day)",
           "Before/after preview"
         ],
@@ -922,7 +922,7 @@
         },
         "pricing": {
           "label": "Pricing",
-          "cineRename": "Free tier (20 on day 1, then 2/day), then affordable Pro license with an accessible lifetime plan.",
+          "cineRename": "Free tier (10 on day 1, then 2/day), then affordable Pro license with an accessible lifetime plan.",
           "filebot": "Expensive subscription or costly lifetime license for an aging app with very few UI improvements."
         }
       }
@@ -2364,7 +2364,7 @@
         },
         {
           "q": "Is there a limit on files in the free trial?",
-          "a": "The free version includes unlimited preview and 20 free renames on day 1, then 2/day, so you can thoroughly test the studio and batch renaming and experience its speed firsthand."
+          "a": "The free version includes unlimited preview and 10 free renames on day 1, then 2/day, so you can thoroughly test the studio and batch renaming and experience its speed firsthand."
         }
       ]
     },
@@ -2578,7 +2578,7 @@
       },
       {
         "label": "Pricing",
-        "value": "Free tier (20 renames on day 1, then 2/day, plus 2 subtitle searches/day). Pro: €2/month, €5/year or €40 lifetime. 14-day money-back guarantee"
+        "value": "Free tier (10 renames on day 1, then 2/day, plus 2 subtitle searches/day). Pro: €2/month, €5/year or €40 lifetime. 14-day money-back guarantee"
       },
       {
         "label": "App languages",
@@ -2809,7 +2809,7 @@
       "items": [
         {
           "q": "What is the best free alternative to FileBot?",
-          "a": "CineRename offers a generous free tier (20 free renames on day 1, then 2/day, plus 2 subtitle searches/day) with no time limit and no credit card required. It is the most modern, reliable and complete tool to test batch renaming on your media library."
+          "a": "CineRename offers a generous free tier (10 free renames on day 1, then 2/day, plus 2 subtitle searches/day) with no time limit and no credit card required. It is the most modern, reliable and complete tool to test batch renaming on your media library."
         },
         {
           "q": "Why are users switching away from FileBot in 2026?",
@@ -5077,7 +5077,7 @@
         }
       ],
       "ctaTitle": "Give Your Emby Server a Spotless Library",
-      "ctaBody": "Start with 20 free renames on day 1 (then 2/day), 100% local processing and instant 1-click Undo.",
+      "ctaBody": "Start with 10 free renames on day 1 (then 2/day), 100% local processing and instant 1-click Undo.",
       "ctaButton": "Download CineRename Free"
     },
     "kodi": {
@@ -5441,7 +5441,7 @@
   "guideCta": {
     "badge": "Free Desktop App",
     "title": "Apply these rules automatically in 1 click",
-    "subtitle": "Drop your folder, preview every rename, and get 20 free renames on day 1 (then 2/day) — no account required.",
+    "subtitle": "Drop your folder, preview every rename, and get 10 free renames on day 1 (then 2/day) — no account required.",
     "button": "Download CineRename Free",
     "secondary": "Try online tester"
   },

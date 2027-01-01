@@ -65,7 +65,7 @@
     "macDetected": "Detectado para o seu Mac",
     "macFirstLaunchTip": "Primeira vez no Mac? Veja o guia de permissões",
     "recommendedBadge": "Recomendado",
-    "linuxQuickTip": "O AppImage funciona em qualquer distro (chmod +x) — ou instale via Snap abaixo. Inclui 20 renomeações grátis no 1º dia, depois 2/dia.",
+    "linuxQuickTip": "O AppImage funciona em qualquer distro (chmod +x) — ou instale via Snap abaixo. Inclui 10 renomeações grátis no 1º dia, depois 2/dia.",
     "macModal": {
       "title": "Primeira abertura no macOS",
       "badge": "Guia de configuração no macOS",
@@ -443,7 +443,7 @@
   },
   "pricing": {
     "title": "Teste grátis e assine o Pro quando estiver pronto",
-    "subtitle": "O CineRename oferece um plano gratuito com 20 renomeações grátis no 1º dia, depois 2 renomeações e 2 buscas de legendas por dia, além de pré-visualização ilimitada. Os recursos completos e ilimitados estão incluídos na licença Pro.",
+    "subtitle": "O CineRename oferece um plano gratuito com 10 renomeações grátis no 1º dia, depois 2 renomeações e 2 buscas de legendas por dia, além de pré-visualização ilimitada. Os recursos completos e ilimitados estão incluídos na licença Pro.",
     "plans": {
       "free": {
         "title": "Grátis",
@@ -451,7 +451,7 @@
         "period": "para sempre",
         "billing": "Sem pagamento necessário",
         "features": [
-          "Renomeação (20 no 1º dia, depois 2/dia)",
+          "Renomeação (10 no 1º dia, depois 2/dia)",
           "Buscas de legendas (2/dia)",
           "Pré-visualização antes/depois"
         ],
@@ -922,7 +922,7 @@
         },
         "pricing": {
           "label": "Preços",
-          "cineRename": "Plano gratuito (20 no 1º dia, depois 2/dia) e licença Pro acessível com plano vitalício econômico.",
+          "cineRename": "Plano gratuito (10 no 1º dia, depois 2/dia) e licença Pro acessível com plano vitalício econômico.",
           "filebot": "Assinatura cara ou licença vitalícia onerosa para um aplicativo antigo com pouquíssimas melhorias de interface."
         }
       }
@@ -2364,7 +2364,7 @@
         },
         {
           "q": "Há limite de arquivos no teste gratuito?",
-          "a": "A versão gratuita inclui pré-visualização ilimitada e 20 renomeações grátis no 1º dia, depois 2/dia, para você testar o estúdio e a renomeação em lote e comprovar sua velocidade na prática."
+          "a": "A versão gratuita inclui pré-visualização ilimitada e 10 renomeações grátis no 1º dia, depois 2/dia, para você testar o estúdio e a renomeação em lote e comprovar sua velocidade na prática."
         }
       ]
     },
@@ -2578,7 +2578,7 @@
       },
       {
         "label": "Preços",
-        "value": "Plano gratuito (20 renomeações no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia). Pro: €2/mês, €5/ano ou €40 vitalício. Garantia de reembolso de 14 dias"
+        "value": "Plano gratuito (10 renomeações no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia). Pro: €2/mês, €5/ano ou €40 vitalício. Garantia de reembolso de 14 dias"
       },
       {
         "label": "Idiomas do aplicativo",
@@ -2809,7 +2809,7 @@
       "items": [
         {
           "q": "Qual é a melhor alternativa gratuita ao FileBot?",
-          "a": "O CineRename oferece um plano gratuito generoso (20 renomeações grátis no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia) sem limite de tempo e sem exigir cartão de crédito. É a ferramenta mais moderna, confiável e completa para testar renomeação em lote na sua biblioteca de mídia."
+          "a": "O CineRename oferece um plano gratuito generoso (10 renomeações grátis no 1º dia, depois 2/dia, mais 2 buscas de legendas/dia) sem limite de tempo e sem exigir cartão de crédito. É a ferramenta mais moderna, confiável e completa para testar renomeação em lote na sua biblioteca de mídia."
         },
         {
           "q": "Por que os usuários estão deixando o FileBot em 2026?",
@@ -5077,7 +5077,7 @@
         }
       ],
       "ctaTitle": "Deixe sua biblioteca Emby impecável",
-      "ctaBody": "20 renomeações grátis no 1º dia (depois 2/dia), 100% local e desfazer em 1 clique.",
+      "ctaBody": "10 renomeações grátis no 1º dia (depois 2/dia), 100% local e desfazer em 1 clique.",
       "ctaButton": "Baixar CineRename grátis"
     },
     "kodi": {
@@ -5441,7 +5441,7 @@
   "guideCta": {
     "badge": "App Desktop Gratuito",
     "title": "Aplique essas regras automaticamente em 1 clique",
-    "subtitle": "Arraste sua pasta, pré-visualize cada alteração e ganhe 20 renomeações grátis no 1º dia (depois 2/dia) — sem precisar de conta.",
+    "subtitle": "Arraste sua pasta, pré-visualize cada alteração e ganhe 10 renomeações grátis no 1º dia (depois 2/dia) — sem precisar de conta.",
     "button": "Baixar CineRename Grátis",
     "secondary": "Testar ferramenta online"
   },

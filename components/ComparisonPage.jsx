@@ -6,14 +6,14 @@ import { Link } from "@/i18n/routing";
 import { trackEvent } from "@/lib/tracking";
 
 const CTA_STRIP_SUBTITLE = {
-  en: "20 free renames on day 1, then 2/day · macOS, Windows & Linux · No account required",
-  fr: "20 renommages offerts le jour 1, puis 2/jour · macOS, Windows et Linux · Sans compte",
-  es: "20 renombrados gratis el día 1, luego 2/día · macOS, Windows y Linux · Sin cuenta",
-  zh: "首日免费重命名 20 次，之后每日 2 次 · 支持 macOS、Windows 和 Linux · 无需注册",
-  de: "20 kostenlose Umbenennungen am 1. Tag, danach 2/Tag · macOS, Windows & Linux · Kein Konto nötig",
-  pt: "20 renomeações grátis no 1º dia, depois 2/dia · macOS, Windows e Linux · Sem conta",
-  it: "20 rinomine gratis il giorno 1, poi 2/giorno · macOS, Windows e Linux · Nessun account richiesto",
-  ja: "初日20件無料、その後毎日2件無料 · macOS・Windows・Linux対応 · アカウント不要",
+  en: "10 free renames on day 1, then 2/day · macOS, Windows & Linux · No account required",
+  fr: "10 renommages offerts le jour 1, puis 2/jour · macOS, Windows et Linux · Sans compte",
+  es: "10 renombrados gratis el día 1, luego 2/día · macOS, Windows y Linux · Sin cuenta",
+  zh: "首日免费重命名 10 次，之后每日 2 次 · 支持 macOS、Windows 和 Linux · 无需注册",
+  de: "10 kostenlose Umbenennungen am 1. Tag, danach 2/Tag · macOS, Windows & Linux · Kein Konto nötig",
+  pt: "10 renomeações grátis no 1º dia, depois 2/dia · macOS, Windows e Linux · Sem conta",
+  it: "10 rinomine gratis il giorno 1, poi 2/giorno · macOS, Windows e Linux · Nessun account richiesto",
+  ja: "初日10件無料、その後毎日2件無料 · macOS・Windows・Linux対応 · アカウント不要",
 };
 
 const SIBLING_LINKS = {

@@ -65,7 +65,7 @@
     "macDetected": "Für deinen Mac erkannt",
     "macFirstLaunchTip": "Zum ersten Mal auf dem Mac? Berechtigungsanleitung ansehen",
     "recommendedBadge": "Empfohlen",
-    "linuxQuickTip": "AppImage läuft auf jeder Distribution (chmod +x) — oder unten per Snap installieren. Enthält 20 kostenlose Umbenennungen am 1. Tag, danach 2/Tag.",
+    "linuxQuickTip": "AppImage läuft auf jeder Distribution (chmod +x) — oder unten per Snap installieren. Enthält 10 kostenlose Umbenennungen am 1. Tag, danach 2/Tag.",
     "macModal": {
       "title": "Erster Start unter macOS",
       "badge": "macOS-Einrichtungsguide",
@@ -443,7 +443,7 @@
   },
   "pricing": {
     "title": "Kostenlos testen, bei Bedarf auf Pro wechseln",
-    "subtitle": "CineRename bietet eine kostenlose Stufe mit 20 kostenlosen Umbenennungen am 1. Tag, danach 2 Umbenennungen und 2 Untertitelsuchen pro Tag sowie unbegrenzter Vorschau. Alle unlimitierten Funktionen sind in der Pro-Lizenz enthalten.",
+    "subtitle": "CineRename bietet eine kostenlose Stufe mit 10 kostenlosen Umbenennungen am 1. Tag, danach 2 Umbenennungen und 2 Untertitelsuchen pro Tag sowie unbegrenzter Vorschau. Alle unlimitierten Funktionen sind in der Pro-Lizenz enthalten.",
     "plans": {
       "free": {
         "title": "Kostenlos",
@@ -451,7 +451,7 @@
         "period": "für immer",
         "billing": "Keine Zahlung erforderlich",
         "features": [
-          "Umbenennen (20 am 1. Tag, danach 2/Tag)",
+          "Umbenennen (10 am 1. Tag, danach 2/Tag)",
           "Untertitelsuchen (2/Tag)",
           "Vorher/Nachher-Vorschau"
         ],
@@ -922,7 +922,7 @@
         },
         "pricing": {
           "label": "Preise",
-          "cineRename": "Kostenlose Stufe (20 am 1. Tag, danach 2/Tag), danach günstige Pro-Lizenz mit erschwinglicher Lifetime-Option.",
+          "cineRename": "Kostenlose Stufe (10 am 1. Tag, danach 2/Tag), danach günstige Pro-Lizenz mit erschwinglicher Lifetime-Option.",
           "filebot": "Teures Abo oder kostspielige Lifetime-Lizenz für eine alternde App mit kaum UI-Weiterentwicklung."
         }
       }
@@ -2364,7 +2364,7 @@
         },
         {
           "q": "Gibt es in der kostenlosen Testversion ein Dateilimit?",
-          "a": "Die kostenlose Version bietet unbegrenzte Vorschau sowie 20 kostenlose Umbenennungen am 1. Tag, danach 2/Tag, damit du Studio und Stapel-Umbenennung gründlich testen und die Geschwindigkeit direkt erleben kannst."
+          "a": "Die kostenlose Version bietet unbegrenzte Vorschau sowie 10 kostenlose Umbenennungen am 1. Tag, danach 2/Tag, damit du Studio und Stapel-Umbenennung gründlich testen und die Geschwindigkeit direkt erleben kannst."
         }
       ]
     },
@@ -2578,7 +2578,7 @@
       },
       {
         "label": "Preise",
-        "value": "Kostenlose Stufe (20 Umbenennungen am 1. Tag, danach 2/Tag, plus 2 Untertitelsuchen/Tag). Pro: 2 €/Monat, 5 €/Jahr oder 40 € Lifetime. 14-Tage-Geld-zurück-Garantie"
+        "value": "Kostenlose Stufe (10 Umbenennungen am 1. Tag, danach 2/Tag, plus 2 Untertitelsuchen/Tag). Pro: 2 €/Monat, 5 €/Jahr oder 40 € Lifetime. 14-Tage-Geld-zurück-Garantie"
       },
       {
         "label": "App-Sprachen",
@@ -2809,7 +2809,7 @@
       "items": [
         {
           "q": "Was ist die beste kostenlose Alternative zu FileBot?",
-          "a": "CineRename bietet eine großzügige kostenlose Stufe (20 kostenlose Umbenennungen am 1. Tag, danach 2/Tag, plus 2 Untertitelsuchen/Tag) ohne Zeitlimit und ohne Kreditkarte. Es ist das modernste, zuverlässigste und vollständigste Tool, um Stapel-Umbenennungen in deiner Mediathek zu testen."
+          "a": "CineRename bietet eine großzügige kostenlose Stufe (10 kostenlose Umbenennungen am 1. Tag, danach 2/Tag, plus 2 Untertitelsuchen/Tag) ohne Zeitlimit und ohne Kreditkarte. Es ist das modernste, zuverlässigste und vollständigste Tool, um Stapel-Umbenennungen in deiner Mediathek zu testen."
         },
         {
           "q": "Warum steigen Nutzer 2026 von FileBot um?",
@@ -5077,7 +5077,7 @@
         }
       ],
       "ctaTitle": "Mache deine Emby-Bibliothek makellos",
-      "ctaBody": "20 kostenlose Umbenennungen am 1. Tag (danach 2/Tag), 100 % lokal und 1-Klick-Undo.",
+      "ctaBody": "10 kostenlose Umbenennungen am 1. Tag (danach 2/Tag), 100 % lokal und 1-Klick-Undo.",
       "ctaButton": "CineRename kostenlos laden"
     },
     "kodi": {
@@ -5441,7 +5441,7 @@
   "guideCta": {
     "badge": "Kostenlose Desktop-App",
     "title": "Wende diese Regeln automatisch mit 1 Klick an",
-    "subtitle": "Ordner hineinziehen, jede Umbenennung prüfen und 20 kostenlose Umbenennungen am 1. Tag (danach 2/Tag) nutzen — ohne Konto.",
+    "subtitle": "Ordner hineinziehen, jede Umbenennung prüfen und 10 kostenlose Umbenennungen am 1. Tag (danach 2/Tag) nutzen — ohne Konto.",
     "button": "CineRename kostenlos laden",
     "secondary": "Online-Tester ausprobieren"
   },

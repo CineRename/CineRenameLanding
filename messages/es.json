@@ -65,7 +65,7 @@
     "macDetected": "Detectado para tu Mac",
     "macFirstLaunchTip": "¿Primera vez en Mac? Ver guía de permisos",
     "recommendedBadge": "Recomendado",
-    "linuxQuickTip": "AppImage funciona en cualquier distro (chmod +x) — o instálalo vía Snap abajo. Incluye 20 renombrados gratis el 1.er día, luego 2/día.",
+    "linuxQuickTip": "AppImage funciona en cualquier distro (chmod +x) — o instálalo vía Snap abajo. Incluye 10 renombrados gratis el 1.er día, luego 2/día.",
     "macModal": {
       "title": "Primer inicio en macOS",
       "badge": "Guía de instalación para macOS",
@@ -443,7 +443,7 @@
   },
   "pricing": {
     "title": "Prueba gratis, pasa a Pro cuando estés listo",
-    "subtitle": "CineRename ofrece un plan gratuito con 20 renombrados gratis el 1.er día, luego 2 renombrados y 2 búsquedas de subtítulos al día, además de vista previa ilimitada. Las funciones completas e ilimitadas están en la licencia Pro.",
+    "subtitle": "CineRename ofrece un plan gratuito con 10 renombrados gratis el 1.er día, luego 2 renombrados y 2 búsquedas de subtítulos al día, además de vista previa ilimitada. Las funciones completas e ilimitadas están en la licencia Pro.",
     "plans": {
       "free": {
         "title": "Gratis",
@@ -451,7 +451,7 @@
         "period": "para siempre",
         "billing": "No requiere pago",
         "features": [
-          "Renombrado (20 el 1.er día, luego 2/día)",
+          "Renombrado (10 el 1.er día, luego 2/día)",
           "Búsquedas de subtítulos (2/día)",
           "Vista previa antes/después"
         ],
@@ -922,7 +922,7 @@
         },
         "pricing": {
           "label": "Precios",
-          "cineRename": "Plan gratuito (20 el 1.er día, luego 2/día) y licencias Pro asequibles con opción de por vida.",
+          "cineRename": "Plan gratuito (10 el 1.er día, luego 2/día) y licencias Pro asequibles con opción de por vida.",
           "filebot": "Precio elevado (suscripción o licencia perpetua cara) para un programa que apenas evoluciona."
         }
       }
@@ -2364,7 +2364,7 @@
         },
         {
           "q": "¿Hay límite de archivos en la versión de prueba?",
-          "a": "La versión gratuita incluye vista previa ilimitada y 20 renombrados gratis el 1.er día, luego 2/día, para probar a fondo el estudio y el renombrado por lotes antes de comprar una licencia."
+          "a": "La versión gratuita incluye vista previa ilimitada y 10 renombrados gratis el 1.er día, luego 2/día, para probar a fondo el estudio y el renombrado por lotes antes de comprar una licencia."
         }
       ]
     },
@@ -2578,7 +2578,7 @@
       },
       {
         "label": "Precios",
-        "value": "Versión gratuita (20 renombrados el 1.er día, luego 2/día, más 2 búsquedas de subtítulos/día). Pro: 2 €/mes, 5 €/año o 40 € de por vida. Garantía de devolución de 14 días"
+        "value": "Versión gratuita (10 renombrados el 1.er día, luego 2/día, más 2 búsquedas de subtítulos/día). Pro: 2 €/mes, 5 €/año o 40 € de por vida. Garantía de devolución de 14 días"
       },
       {
         "label": "Idiomas de la aplicación",
@@ -2809,7 +2809,7 @@
       "items": [
         {
           "q": "¿Cuál es la mejor alternativa gratuita a FileBot?",
-          "a": "CineRename ofrece una versión gratuita generosa (20 renombrados gratis el 1.er día, luego 2/día, más 2 búsquedas de subtítulos/día) sin límite de tiempo ni tarjeta. Es la alternativa más rápida y moderna para comprobar el resultado antes de adquirir la licencia Pro."
+          "a": "CineRename ofrece una versión gratuita generosa (10 renombrados gratis el 1.er día, luego 2/día, más 2 búsquedas de subtítulos/día) sin límite de tiempo ni tarjeta. Es la alternativa más rápida y moderna para comprobar el resultado antes de adquirir la licencia Pro."
         },
         {
           "q": "¿Por qué los usuarios sustituyen FileBot en 2026?",
@@ -5073,7 +5073,7 @@
         }
       ],
       "ctaTitle": "Consigue una biblioteca Emby impecable",
-      "ctaBody": "20 renombrados gratis el día 1 (luego 2/día), 100 % local y deshacer en 1 clic.",
+      "ctaBody": "10 renombrados gratis el día 1 (luego 2/día), 100 % local y deshacer en 1 clic.",
       "ctaButton": "Descargar CineRename gratis"
     },
     "kodi": {
@@ -5427,7 +5427,7 @@
   "guideCta": {
     "badge": "App de Escritorio Gratis",
     "title": "Aplica estas reglas automáticamente en 1 clic",
-    "subtitle": "Arrastra tu carpeta, previsualiza cada cambio y obtén 20 renombrados gratis el 1.er día (luego 2/día) — sin cuenta.",
+    "subtitle": "Arrastra tu carpeta, previsualiza cada cambio y obtén 10 renombrados gratis el 1.er día (luego 2/día) — sin cuenta.",
     "button": "Descargar CineRename Gratis",
     "secondary": "Probar herramienta online"
   },

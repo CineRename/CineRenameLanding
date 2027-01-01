@@ -65,7 +65,7 @@
     "macDetected": "Rilevato per il tuo Mac",
     "macFirstLaunchTip": "Prima volta su Mac? Vedi la guida ai permessi",
     "recommendedBadge": "Consigliato",
-    "linuxQuickTip": "AppImage funziona su qualsiasi distro (chmod +x) — oppure installa tramite Snap qui sotto. Include 20 rinomine gratuite il 1° giorno, poi 2/giorno.",
+    "linuxQuickTip": "AppImage funziona su qualsiasi distro (chmod +x) — oppure installa tramite Snap qui sotto. Include 10 rinomine gratuite il 1° giorno, poi 2/giorno.",
     "macModal": {
       "title": "Primo avvio su macOS",
       "badge": "Guida configurazione macOS",
@@ -443,7 +443,7 @@
   },
   "pricing": {
     "title": "Prova gratis, passa a Pro quando sei pronto",
-    "subtitle": "CineRename offre un piano gratuito con 20 rinomine gratuite il 1° giorno, poi 2 rinomine e 2 ricerche sottotitoli al giorno, oltre all'anteprima illimitata. Tutte le funzioni complete e illimitate sono incluse nella licenza Pro.",
+    "subtitle": "CineRename offre un piano gratuito con 10 rinomine gratuite il 1° giorno, poi 2 rinomine e 2 ricerche sottotitoli al giorno, oltre all'anteprima illimitata. Tutte le funzioni complete e illimitate sono incluse nella licenza Pro.",
     "plans": {
       "free": {
         "title": "Gratis",
@@ -451,7 +451,7 @@
         "period": "per sempre",
         "billing": "Nessun pagamento richiesto",
         "features": [
-          "Rinomina (20 il 1° giorno, poi 2/giorno)",
+          "Rinomina (10 il 1° giorno, poi 2/giorno)",
           "Ricerca sottotitoli (2/giorno)",
           "Anteprima prima/dopo"
         ],
@@ -922,7 +922,7 @@
         },
         "pricing": {
           "label": "Prezzi",
-          "cineRename": "Piano gratuito (20 il 1° giorno, poi 2/giorno), poi licenza Pro accessibile anche con piano a vita.",
+          "cineRename": "Piano gratuito (10 il 1° giorno, poi 2/giorno), poi licenza Pro accessibile anche con piano a vita.",
           "filebot": "Abbonamento costoso o licenza a vita onerosa per un'app datata con pochissimi miglioramenti all'interfaccia."
         }
       }
@@ -2364,7 +2364,7 @@
         },
         {
           "q": "C'è un limite ai file nella prova gratuita?",
-          "a": "La versione gratuita include anteprima illimitata e 20 rinomine gratuite il 1° giorno, poi 2/giorno, così puoi testare a fondo lo studio e la rinomina in blocco sperimentandone subito la velocità."
+          "a": "La versione gratuita include anteprima illimitata e 10 rinomine gratuite il 1° giorno, poi 2/giorno, così puoi testare a fondo lo studio e la rinomina in blocco sperimentandone subito la velocità."
         }
       ]
     },
@@ -2578,7 +2578,7 @@
       },
       {
         "label": "Prezzi",
-        "value": "Piano gratuito (20 rinomine il 1° giorno, poi 2/giorno, più 2 ricerche sottotitoli/giorno). Pro: €2/mese, €5/anno o €40 a vita. Garanzia di rimborso 14 giorni"
+        "value": "Piano gratuito (10 rinomine il 1° giorno, poi 2/giorno, più 2 ricerche sottotitoli/giorno). Pro: €2/mese, €5/anno o €40 a vita. Garanzia di rimborso 14 giorni"
       },
       {
         "label": "Lingue dell'app",
@@ -2809,7 +2809,7 @@
       "items": [
         {
           "q": "Qual è la migliore alternativa gratuita a FileBot?",
-          "a": "CineRename offre un piano gratuito generoso (20 rinomine gratuite il 1° giorno, poi 2/giorno, più 2 ricerche sottotitoli/giorno) senza limiti di tempo e senza carta di credito. È lo strumento più moderno, affidabile e completo per testare la rinomina in blocco sulla tua libreria."
+          "a": "CineRename offre un piano gratuito generoso (10 rinomine gratuite il 1° giorno, poi 2/giorno, più 2 ricerche sottotitoli/giorno) senza limiti di tempo e senza carta di credito. È lo strumento più moderno, affidabile e completo per testare la rinomina in blocco sulla tua libreria."
         },
         {
           "q": "Perché gli utenti stanno lasciando FileBot nel 2026?",
@@ -5077,7 +5077,7 @@
         }
       ],
       "ctaTitle": "Rendi impeccabile il tuo server Emby",
-      "ctaBody": "20 rinomine gratis il giorno 1 (poi 2/giorno), 100% locale e annullamento in 1 clic.",
+      "ctaBody": "10 rinomine gratis il giorno 1 (poi 2/giorno), 100% locale e annullamento in 1 clic.",
       "ctaButton": "Scarica CineRename gratis"
     },
     "kodi": {
@@ -5441,7 +5441,7 @@
   "guideCta": {
     "badge": "App Desktop Gratuita",
     "title": "Applica queste regole automaticamente in 1 clic",
-    "subtitle": "Trascina la tua cartella, controlla ogni rinomina in anteprima e ottieni 20 rinomine gratuite il 1° giorno (poi 2/giorno) — senza account.",
+    "subtitle": "Trascina la tua cartella, controlla ogni rinomina in anteprima e ottieni 10 rinomine gratuite il 1° giorno (poi 2/giorno) — senza account.",
     "button": "Scarica CineRename Gratis",
     "secondary": "Prova il tester online"
   },

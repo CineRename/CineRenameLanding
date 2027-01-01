@@ -1,117 +1,129 @@
 {
   "schemaVersion": 1,
   "productName": "CineRename",
-  "version": "0.5.24",
-  "tag": "v0.5.24",
-  "generatedAt": "2027-01-01T13:31:12.238Z",
-  "publishedAt": "2027-01-01T13:31:12.234Z",
-  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
+  "version": "0.5.25",
+  "tag": "v0.5.25",
+  "generatedAt": "2027-01-01T15:31:34.170Z",
+  "publishedAt": "2027-01-01T15:31:34.164Z",
+  "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
   "downloads": {
     "windowsExe": {
-      "file": "CineRename_0.5.24_x64-setup.exe",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_x64-setup.exe",
-      "size": 9985603
+      "file": "CineRename_0.5.25_x64-setup.exe",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_x64-setup.exe",
+      "size": 9986175
     },
     "windowsMsi": {
-      "file": "CineRename_0.5.24_x64_en-US.msi",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_x64_en-US.msi",
-      "size": 13692928
+      "file": "CineRename_0.5.25_x64_en-US.msi",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_x64_en-US.msi",
+      "size": 13697024
     },
     "windowsPortable": {
-      "file": "CineRename_0.5.24_portable_windows_x64.zip",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_portable_windows_x64.zip",
-      "size": 13352569
+      "file": "CineRename_0.5.25_portable_windows_x64.zip",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_portable_windows_x64.zip",
+      "size": 13354980
     },
     "macArmDmg": {
-      "file": "CineRename_0.5.24_aarch64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_aarch64.dmg",
-      "size": 14898661
+      "file": "CineRename_0.5.25_aarch64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_aarch64.dmg",
+      "size": 14899579
     },
     "macX64Dmg": {
-      "file": "CineRename_0.5.24_x64.dmg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_x64.dmg",
-      "size": 16336874
+      "file": "CineRename_0.5.25_x64.dmg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_x64.dmg",
+      "size": 16335015
     },
     "macArmPkg": {
-      "file": "CineRename_0.5.24_macos_arm64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_macos_arm64.pkg",
-      "size": 12971204
+      "file": "CineRename_0.5.25_macos_arm64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_arm64.pkg",
+      "size": 12969382
     },
     "macX64Pkg": {
-      "file": "CineRename_0.5.24_macos_x64.pkg",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_macos_x64.pkg",
-      "size": 14144596
+      "file": "CineRename_0.5.25_macos_x64.pkg",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_x64.pkg",
+      "size": 14143890
     },
     "macArmAppArchive": {
-      "file": "CineRename_0.5.24_macos_arm64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_macos_arm64.app.tar.gz",
-      "size": 13297925
+      "file": "CineRename_0.5.25_macos_arm64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_arm64.app.tar.gz",
+      "size": 13295978
     },
     "macX64AppArchive": {
-      "file": "CineRename_0.5.24_macos_x64.app.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_macos_x64.app.tar.gz",
-      "size": 14361409
+      "file": "CineRename_0.5.25_macos_x64.app.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_macos_x64.app.tar.gz",
+      "size": 14361444
     },
     "linuxAppImage": {
-      "file": "CineRename_0.5.24_amd64.AppImage",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_amd64.AppImage",
-      "size": 89180664
+      "file": "CineRename_0.5.25_amd64.AppImage",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_amd64.AppImage",
+      "size": 89172472
     },
     "linuxDeb": {
-      "file": "CineRename_0.5.24_amd64.deb",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_amd64.deb",
-      "size": 14399084
+      "file": "CineRename_0.5.25_amd64.deb",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_amd64.deb",
+      "size": 14406294
     },
     "linuxRpm": {
-      "file": "CineRename-0.5.24-1.x86_64.rpm",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename-0.5.24-1.x86_64.rpm",
-      "size": 14397952
+      "file": "CineRename-0.5.25-1.x86_64.rpm",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename-0.5.25-1.x86_64.rpm",
+      "size": 14406419
     },
     "posixPortable": {
-      "file": "CineRename_0.5.24_portable_posix_x64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_portable_posix_x64.tar.xz",
-      "size": 10344936
+      "file": "CineRename_0.5.25_portable_posix_x64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_portable_posix_x64.tar.xz",
+      "size": 10347492
     },
     "nasX64": {
-      "file": "CineRename_0.5.24_nas_linux_x86_64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_nas_linux_x86_64.tar.xz",
-      "size": 7584808
+      "file": "CineRename_0.5.25_nas_linux_x86_64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_nas_linux_x86_64.tar.xz",
+      "size": 7584672
     },
     "nasArm64": {
-      "file": "CineRename_0.5.24_nas_linux_aarch64.tar.xz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_nas_linux_aarch64.tar.xz",
-      "size": 6873636
+      "file": "CineRename_0.5.25_nas_linux_aarch64.tar.xz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_nas_linux_aarch64.tar.xz",
+      "size": 6871656
     },
     "dockerX64": {
-      "file": "CineRename_0.5.24_docker_linux_amd64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_docker_linux_amd64.tar.gz",
-      "size": 72864594
+      "file": "CineRename_0.5.25_docker_linux_amd64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_docker_linux_amd64.tar.gz",
+      "size": 72869050
     },
     "dockerArm64": {
-      "file": "CineRename_0.5.24_docker_linux_arm64.tar.gz",
-      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.24/CineRename_0.5.24_docker_linux_arm64.tar.gz",
-      "size": 70124967
+      "file": "CineRename_0.5.25_docker_linux_arm64.tar.gz",
+      "url": "https://github.com/CineRename/CineRename-Releases/releases/download/v0.5.25/CineRename_0.5.25_docker_linux_arm64.tar.gz",
+      "size": 70137409
     }
   },
   "changelog": {
-    "version": "v0.5.24",
-    "tag": "v0.5.24",
+    "version": "v0.5.25",
+    "tag": "v0.5.25",
     "badge": "Latest release",
-    "title": "CineRename 0.5.24",
-    "publishedAt": "2027-01-01T13:31:12.234Z",
-    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
+    "title": "CineRename 0.5.25",
+    "publishedAt": "2027-01-01T15:31:34.164Z",
+    "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
     "items": [
-      "Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, Settings, and License).",
-      "Improved readability and accessibility with stronger contrast (including custom accent colors), clearer text sizing, and complete keyboard focus support.",
-      "Unified layouts, icons, tables, and dialogs across the app with cleaner, simpler labels.",
-      "Improved typography and punctuation rendering for Chinese localization."
+      "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
+      "Improved responsive layout on the License screen for smaller windows.",
+      "General stability and reliability improvements."
     ]
   },
   "history": [
     {
+      "version": "v0.5.25",
+      "tag": "v0.5.25",
+      "badge": "Latest release",
+      "title": "CineRename 0.5.25",
+      "publishedAt": "2027-01-01T15:31:34.164Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+      "items": [
+        "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
+        "Improved responsive layout on the License screen for smaller windows.",
+        "General stability and reliability improvements."
+      ]
+    },
+    {
       "version": "v0.5.24",
       "tag": "v0.5.24",
-      "badge": "Latest release",
+      "badge": "Release",
       "title": "CineRename 0.5.24",
       "publishedAt": "2027-01-01T13:31:12.234Z",
       "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
@@ -461,68 +473,77 @@
   ],
   "localizedChangelog": {
     "en": {
-      "version": "v0.5.24",
-      "tag": "v0.5.24",
+      "version": "v0.5.25",
+      "tag": "v0.5.25",
       "badge": "Latest release",
-      "title": "CineRename 0.5.24",
-      "publishedAt": "2027-01-01T13:31:12.234Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
+      "title": "CineRename 0.5.25",
+      "publishedAt": "2027-01-01T15:31:34.164Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
       "items": [
-        "Refreshed the interface with calmer dark and light palettes, cleaner borders, and consistent spacing across all screens (Studio, History, Subtitles, Duplicates, Audit, Settings, and License).",
-        "Improved readability and accessibility with stronger contrast (including custom accent colors), clearer text sizing, and complete keyboard focus support.",
-        "Unified layouts, icons, tables, and dialogs across the app with cleaner, simpler labels.",
-        "Improved typography and punctuation rendering for Chinese localization."
+        "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
+        "Improved responsive layout on the License screen for smaller windows.",
+        "General stability and reliability improvements."
       ]
     },
     "fr": {
-      "version": "v0.5.24",
-      "tag": "v0.5.24",
+      "version": "v0.5.25",
+      "tag": "v0.5.25",
       "badge": "Derniere version",
-      "title": "CineRename 0.5.24",
-      "publishedAt": "2027-01-01T13:31:12.234Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
+      "title": "CineRename 0.5.25",
+      "publishedAt": "2027-01-01T15:31:34.164Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
       "items": [
-        "Refonte visuelle de l'interface avec des palettes sombre et claire plus sobres, des contours affinés et des alignements harmonisés sur tous les écrans (Studio, Historique, Sous-titres, Doublons, Audit, Paramètres et Licence).",
-        "Amélioration de la lisibilité et de l'accessibilité : contrastes renforcés (y compris avec les couleurs d'accent personnalisées), tailles de texte harmonisées et navigation clavier complétée.",
-        "Interface plus cohérente dans les listes, les tableaux, les fenêtres de dialogue et les icônes, avec des libellés simplifiés.",
-        "Meilleur rendu typographique pour l'interface en chinois."
+        "Passage à CineRename Pro plus rapide directement depuis la fenêtre de mise à niveau.",
+        "Mise en page améliorée de l'écran Licence sur les fenêtres plus étroites.",
+        "Améliorations générales de stabilité et de fiabilité."
       ]
     },
     "es": {
-      "version": "v0.5.24",
-      "tag": "v0.5.24",
+      "version": "v0.5.25",
+      "tag": "v0.5.25",
       "badge": "Ultima version",
-      "title": "CineRename 0.5.24",
-      "publishedAt": "2027-01-01T13:31:12.234Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
+      "title": "CineRename 0.5.25",
+      "publishedAt": "2027-01-01T15:31:34.164Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
       "items": [
-        "Renovación visual de la interfaz con paletas oscuras y claras más sobrias, bordes refinados y alineación uniforme en todas las pantallas (Studio, Historial, Subtítulos, Duplicados, Auditoría, Ajustes y Licencia).",
-        "Mayor legibilidad y accesibilidad: contrastes mejorados (incluidos los colores de acento personalizados), tamaños de texto más claros y navegación completa por teclado.",
-        "Presentación más coherente en listas, tablas, cuadros de diálogo e iconos, con etiquetas simplificadas.",
-        "Mejor tipografía y puntuación para la interfaz en chino."
+        "Actualización más rápida a CineRename Pro directamente desde el aviso de mejora.",
+        "Diseño adaptable mejorado en la pantalla de Licencia para ventanas más estrechas.",
+        "Mejoras generales de estabilidad y fiabilidad."
       ]
     },
     "zh": {
-      "version": "v0.5.24",
-      "tag": "v0.5.24",
+      "version": "v0.5.25",
+      "tag": "v0.5.25",
       "badge": "最新版本",
-      "title": "CineRename 0.5.24",
-      "publishedAt": "2027-01-01T13:31:12.234Z",
-      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
+      "title": "CineRename 0.5.25",
+      "publishedAt": "2027-01-01T15:31:34.164Z",
+      "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
       "items": [
-        "全面焕新界面视觉：提供更沉稳的深色与浅色配色、更精致的边框，并统一所有页面（工作区、历史记录、字幕、重复项、审计、设置与许可证）的间距与对齐。",
-        "提升可读性与无障碍体验：增强文字与控件对比度（含自定义强调色），优化字号层级，并补全键盘焦点导航。",
-        "统一应用内的列表、表格、对话框与图标样式，并简化界面文案。",
-        "优化中文界面的排版字体与标点显示效果。"
+        "支持从升级提示窗口更快捷地升级至 CineRename Pro。",
+        "优化了许可证页面在较窄窗口下的自适应布局。",
+        "常规稳定性与可靠性改进。"
       ]
     }
   },
   "localizedHistory": {
     "en": [
       {
+        "version": "v0.5.25",
+        "tag": "v0.5.25",
+        "badge": "Latest release",
+        "title": "CineRename 0.5.25",
+        "publishedAt": "2027-01-01T15:31:34.164Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+        "items": [
+          "Faster upgrade to CineRename Pro directly from the upgrade prompt.",
+          "Improved responsive layout on the License screen for smaller windows.",
+          "General stability and reliability improvements."
+        ]
+      },
+      {
         "version": "v0.5.24",
         "tag": "v0.5.24",
-        "badge": "Latest release",
+        "badge": "Release",
         "title": "CineRename 0.5.24",
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
@@ -872,9 +893,22 @@
     ],
     "fr": [
       {
+        "version": "v0.5.25",
+        "tag": "v0.5.25",
+        "badge": "Derniere version",
+        "title": "CineRename 0.5.25",
+        "publishedAt": "2027-01-01T15:31:34.164Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+        "items": [
+          "Passage à CineRename Pro plus rapide directement depuis la fenêtre de mise à niveau.",
+          "Mise en page améliorée de l'écran Licence sur les fenêtres plus étroites.",
+          "Améliorations générales de stabilité et de fiabilité."
+        ]
+      },
+      {
         "version": "v0.5.24",
         "tag": "v0.5.24",
-        "badge": "Derniere version",
+        "badge": "Version",
         "title": "CineRename 0.5.24",
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
@@ -1224,9 +1258,22 @@
     ],
     "es": [
       {
+        "version": "v0.5.25",
+        "tag": "v0.5.25",
+        "badge": "Ultima version",
+        "title": "CineRename 0.5.25",
+        "publishedAt": "2027-01-01T15:31:34.164Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+        "items": [
+          "Actualización más rápida a CineRename Pro directamente desde el aviso de mejora.",
+          "Diseño adaptable mejorado en la pantalla de Licencia para ventanas más estrechas.",
+          "Mejoras generales de estabilidad y fiabilidad."
+        ]
+      },
+      {
         "version": "v0.5.24",
         "tag": "v0.5.24",
-        "badge": "Ultima version",
+        "badge": "Version",
         "title": "CineRename 0.5.24",
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",
@@ -1576,9 +1623,22 @@
     ],
     "zh": [
       {
+        "version": "v0.5.25",
+        "tag": "v0.5.25",
+        "badge": "最新版本",
+        "title": "CineRename 0.5.25",
+        "publishedAt": "2027-01-01T15:31:34.164Z",
+        "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.25",
+        "items": [
+          "支持从升级提示窗口更快捷地升级至 CineRename Pro。",
+          "优化了许可证页面在较窄窗口下的自适应布局。",
+          "常规稳定性与可靠性改进。"
+        ]
+      },
+      {
         "version": "v0.5.24",
         "tag": "v0.5.24",
-        "badge": "最新版本",
+        "badge": "版本",
         "title": "CineRename 0.5.24",
         "publishedAt": "2027-01-01T13:31:12.234Z",
         "releaseUrl": "https://github.com/CineRename/CineRename-Releases/releases/tag/v0.5.24",

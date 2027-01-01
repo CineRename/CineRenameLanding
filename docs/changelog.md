@@ -8,6 +8,16 @@ This page lists CineRename releases in reverse chronological order. Downloads ar
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.25
+
+Released on 2027-01-01.
+
+### Highlights
+
+- Faster upgrade to CineRename Pro directly from the upgrade prompt.
+- Improved responsive layout on the License screen for smaller windows.
+- General stability and reliability improvements.
+
 ## CineRename v0.5.24
 
 Released on 2027-01-01.

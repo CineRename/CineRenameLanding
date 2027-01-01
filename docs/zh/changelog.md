@@ -8,6 +8,16 @@ description: "CineRename 官方更新日志与版本历史记录：汇总 Window
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.25
+
+发布日期 2027-01-01.
+
+### 主要变化
+
+- 支持从升级提示窗口更快捷地升级至 CineRename Pro。
+- 优化了许可证页面在较窄窗口下的自适应布局。
+- 常规稳定性与可靠性改进。
+
 ## CineRename v0.5.24
 
 发布日期 2027-01-01.

@@ -8,6 +8,16 @@ Cette page liste les versions de CineRename de la plus récente à la plus ancie
 
 <!-- CINERENAME_RELEASE_HISTORY_START -->
 
+## CineRename v0.5.25
+
+Publié le 2027-01-01.
+
+### Points importants
+
+- Passage à CineRename Pro plus rapide directement depuis la fenêtre de mise à niveau.
+- Mise en page améliorée de l'écran Licence sur les fenêtres plus étroites.
+- Améliorations générales de stabilité et de fiabilité.
+
 ## CineRename v0.5.24
 
 Publié le 2027-01-01.
